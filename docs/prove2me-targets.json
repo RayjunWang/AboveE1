@@ -1,0 +1,20 @@
+{
+  "theorems": {
+    "theoremA": {
+      "theorem_name": "HypersmoothCounterexamples.theoremA",
+      "preamble": "import Definitions.Def_Hypersmooth20261125\nimport Definitions.Def_QuadrantShifts20261125\n\nset_option autoImplicit false\n\nopen HypersmoothCounterexamples\n\n",
+      "formal_statement": "theorem HypersmoothCounterexamples.theoremA :\n    Continuous (planarShift (1,0)) ∧ Continuous (planarShift (0,1)) ∧\n    Function.Commute (planarShift (1,0)) (planarShift (0,1)) ∧\n    ¬ Hypersmooth PlanarRelation ∧\n    (∃ y : PlanarArrays,\n      Cardinal.mk {x : PlanarArrays // planarShift (1,0) x = y} = Cardinal.continuum) ∧\n    (∃ y : PlanarArrays,\n      Cardinal.mk {x : PlanarArrays // planarShift (0,1) x = y} = Cardinal.continuum) := by sorry\n",
+      "theorem_id": "b068768b-7f16-48f5-8804-34c8dba1709a",
+      "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+      "id_kind": "published_theorem"
+    },
+    "theoremB": {
+      "theorem_name": "HypersmoothCounterexamples.theoremB",
+      "preamble": "import Definitions.Def_Hypersmooth20261125\nimport Definitions.Def_QuadrantShifts20261125\n\nset_option autoImplicit false\n\nopen HypersmoothCounterexamples\n\n",
+      "formal_statement": "theorem HypersmoothCounterexamples.theoremB :\n    ∀ ℓ : ℕ, 3 ≤ ℓ → ¬ Hypersmooth (BinaryFreeRelation ℓ) := by sorry\n",
+      "theorem_id": "51d7d83d-d69c-45dd-8522-142ce352ef2c",
+      "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+      "id_kind": "published_theorem"
+    }
+  }
+}

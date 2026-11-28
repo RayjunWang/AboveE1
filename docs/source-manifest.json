@@ -1,0 +1,1692 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 88,
+    "sha256": "09636300a4f3ecef1c1649acf6c4fb4f055b1053dccfc6ff873d0dd7c5369ac9"
+  },
+  {
+    "path": ".github/workflows/lean.yml",
+    "bytes": 438,
+    "sha256": "cb40cfe849c25c8271ac69b65cf7394ab3b1f5c847ea12523826dc097b696f89"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 51,
+    "sha256": "6942bc7e3fb2e8da42df77b25d543f7984bbdaebdc213c143b4e7e5e8ec7a018"
+  },
+  {
+    "path": "ComparisonProof/AffineChartBasis.lean",
+    "bytes": 6904,
+    "sha256": "0c9aa495c65a737bb43bc919105238dd641ebd5330e7246a5887fda5a549f7a6"
+  },
+  {
+    "path": "ComparisonProof/AffineChartGeneration.lean",
+    "bytes": 7861,
+    "sha256": "4caa4350db298e42b7c75b6dcf189a5598d890c833fe25e8526c03303166c000"
+  },
+  {
+    "path": "ComparisonProof/AffineChartInteger.lean",
+    "bytes": 5351,
+    "sha256": "03be40f9755faffd73bd846cdb0876f2ed2a5eaa8e490d1b47a4715623392d3d"
+  },
+  {
+    "path": "ComparisonProof/AffineChartIntegralBasis.lean",
+    "bytes": 4241,
+    "sha256": "20ed7bc0b1f487425ab7f3cc33aa0c178f4beb7fb01175e2d08f5a740ae8ddab"
+  },
+  {
+    "path": "ComparisonProof/AffineChartPivot.lean",
+    "bytes": 7722,
+    "sha256": "0502aa432f68494026bf5b2a0a24892ff12c5377806dcbb7579f0fc624ba840e"
+  },
+  {
+    "path": "ComparisonProof/AffineChartRational.lean",
+    "bytes": 5963,
+    "sha256": "0e971ba07663e52bf0312b967a3a48d6ec64ef4d5353702bdd92191fa6579cf0"
+  },
+  {
+    "path": "ComparisonProof/AffineChartSubsequence.lean",
+    "bytes": 5592,
+    "sha256": "450c9a18cba87212a9b5ea0166669dbdd7d7f9889be700bcbbe7461cee9a1b1f"
+  },
+  {
+    "path": "ComparisonProof/AffineCharts.lean",
+    "bytes": 5273,
+    "sha256": "08dbae48ae566e7156b7e4d24d16d20051abf1c1ef84b4a7e4ce79b2deb09934"
+  },
+  {
+    "path": "ComparisonProof/BenchActionJumps.lean",
+    "bytes": 4777,
+    "sha256": "cb5f928745dca229cf6d7c8e6343ddd32b229b7f32e99bd7e0ed267b1f96b089"
+  },
+  {
+    "path": "ComparisonProof/BenchAdditiveWitnesses.lean",
+    "bytes": 2047,
+    "sha256": "c90d503637e9684a780e14af27f0b87afe9fd403409c3238aa83de6ec3defaa1"
+  },
+  {
+    "path": "ComparisonProof/BenchAlignedSchedule.lean",
+    "bytes": 6201,
+    "sha256": "ea4f2c6c99e75093ccee952568fe79857b6a3856c5c702ac071afa21b77a13a2"
+  },
+  {
+    "path": "ComparisonProof/BenchAxisColors.lean",
+    "bytes": 6602,
+    "sha256": "b0b53cb1cd4c43c45bc8ae19bff318bd63f0c70262760978f11ac03cd5057e7a"
+  },
+  {
+    "path": "ComparisonProof/BenchAxisPermutation.lean",
+    "bytes": 5681,
+    "sha256": "ae7a372a7daaf9792223847daea2ac04241800afa37d6c9a07f50f16cb3ba2fa"
+  },
+  {
+    "path": "ComparisonProof/BenchBernoulliObstruction.lean",
+    "bytes": 818,
+    "sha256": "f0d95db66d943583b81884e5e8ba9a05bac82ec3611db3a71fabe5a1ce9386b1"
+  },
+  {
+    "path": "ComparisonProof/BenchBernoulliTree.lean",
+    "bytes": 5669,
+    "sha256": "7689b26a975e8c5dedb779514155fd13189428e9219ff595ae2f81635ca7e293"
+  },
+  {
+    "path": "ComparisonProof/BenchBoundedApprox.lean",
+    "bytes": 11258,
+    "sha256": "3728739d3184cc965d5eeab2be905d35cc224e44c3335970969a3cb486348f81"
+  },
+  {
+    "path": "ComparisonProof/BenchBoundedShift.lean",
+    "bytes": 5303,
+    "sha256": "7c16825cade716113b5d175f84580b147e7dc18ce425bf4e16482b48344c54b7"
+  },
+  {
+    "path": "ComparisonProof/BenchBoundedStrict.lean",
+    "bytes": 9339,
+    "sha256": "0daf2a708fddbc77230e51e0a872bbb2285ab15da781884a7244a32607be066c"
+  },
+  {
+    "path": "ComparisonProof/BenchC0Forward.lean",
+    "bytes": 3567,
+    "sha256": "2c1bcfc27d6ad5b4f26a132a18c4a818178c13184847fe38a8cbdda719b20a56"
+  },
+  {
+    "path": "ComparisonProof/BenchCategory.lean",
+    "bytes": 4160,
+    "sha256": "7328903f684bea98b5e1701833c587b6ec025495ea882a150aee0b30256c0223"
+  },
+  {
+    "path": "ComparisonProof/BenchCofinalFinite.lean",
+    "bytes": 9611,
+    "sha256": "8f2a5b69d7347f11564f3f55627f1107e1235c57d3b830ea123d83fe88e987de"
+  },
+  {
+    "path": "ComparisonProof/BenchConditionalCrops.lean",
+    "bytes": 4391,
+    "sha256": "2a8816a4783b9b8715a1269b46977b46ee682772449799d24e77b2d6324ba633"
+  },
+  {
+    "path": "ComparisonProof/BenchCountableFiber.lean",
+    "bytes": 9779,
+    "sha256": "b45772807f7adefd5a043933afceb712f9ac72a801e4a3df97583910e22dc452"
+  },
+  {
+    "path": "ComparisonProof/BenchCountablePower.lean",
+    "bytes": 7297,
+    "sha256": "d56407c2f3af7c69c176a70f8f80955c9d20714baf46b1ae961cbacce6aa7988"
+  },
+  {
+    "path": "ComparisonProof/BenchCountableSets.lean",
+    "bytes": 9065,
+    "sha256": "ddb1c5f3f7caf36717f1b6306cede49b764fa3c55f804c91e82c14480d318103"
+  },
+  {
+    "path": "ComparisonProof/BenchCube.lean",
+    "bytes": 4341,
+    "sha256": "0f4279027a2841ea4a18b1d0de43683412a13df0245c1e2a7c3625f76b60d91f"
+  },
+  {
+    "path": "ComparisonProof/BenchDiagonalDirection.lean",
+    "bytes": 3400,
+    "sha256": "eb0d3941708043cfc89c9cd6f8b365ab1263bc608a7dbd870a85a9dfcc2a8213"
+  },
+  {
+    "path": "ComparisonProof/BenchDiagonalDomain.lean",
+    "bytes": 3533,
+    "sha256": "0f157adf831b7d94ad86ff01d3f8ffc744e3425bf873a31d989774cb0f4706bc"
+  },
+  {
+    "path": "ComparisonProof/BenchDiagonalEndpoint.lean",
+    "bytes": 2904,
+    "sha256": "1947e775800ef95f0a58799049afd17151d8f77186d50c186293a576798ea488"
+  },
+  {
+    "path": "ComparisonProof/BenchDiagonalRows.lean",
+    "bytes": 7089,
+    "sha256": "4e839611eff9aec03c21dfcb86ecf988b40a629b8b4fd8156bf22d7fd1794acd"
+  },
+  {
+    "path": "ComparisonProof/BenchE3.lean",
+    "bytes": 11536,
+    "sha256": "b1c84c01ffb32e9eb60c43c25fb2fa4c81d55de604f39780b8533d1da7ad8db7"
+  },
+  {
+    "path": "ComparisonProof/BenchFiniteCycles.lean",
+    "bytes": 3822,
+    "sha256": "485b0e87fd7123a0e13865cfb368218cc4734aa94c391178898e7741f0eec461"
+  },
+  {
+    "path": "ComparisonProof/BenchFoundations.lean",
+    "bytes": 4030,
+    "sha256": "d72a69c37307a3be8505e9fab3978f790d310378d82f47923152c66c33ec0b21"
+  },
+  {
+    "path": "ComparisonProof/BenchFreeBernoulli.lean",
+    "bytes": 9503,
+    "sha256": "456ec7dbc4dbadeeb5f0e8c2c6d987e19c00af5a1baeba3023a13d53e27abf55"
+  },
+  {
+    "path": "ComparisonProof/BenchFreeCones.lean",
+    "bytes": 5195,
+    "sha256": "a7b164b4d6cdaef9cfdd942dbf6bc56de2c2638aaa5b5e2868188da130177f8f"
+  },
+  {
+    "path": "ComparisonProof/BenchGreedyMarkers.lean",
+    "bytes": 5123,
+    "sha256": "7580ec29751846172896f7e7285ede26d0c18ecdf0236bce856c72068a2e7ceb"
+  },
+  {
+    "path": "ComparisonProof/BenchHarmonicBlocks.lean",
+    "bytes": 10863,
+    "sha256": "3ffd06cc279baaca3d33457c061ae90c914a3dae9348159d910bf4e25cfa51d0"
+  },
+  {
+    "path": "ComparisonProof/BenchHarmonicReverse.lean",
+    "bytes": 4965,
+    "sha256": "cb86b8cd8dbb677803663d51f051617a4f043493be77271a63dbf1b672b5edde"
+  },
+  {
+    "path": "ComparisonProof/BenchHorizontalWalk.lean",
+    "bytes": 8569,
+    "sha256": "c2a36406a20f7b80522365e47d22eb5a1bac06cdda6b67440ed281ebfabdd932"
+  },
+  {
+    "path": "ComparisonProof/BenchInvariantCover.lean",
+    "bytes": 4576,
+    "sha256": "b35e7d63735c2fceee6d3b713c21d326079e5ed31d88d9e1b780ae71a77ea327"
+  },
+  {
+    "path": "ComparisonProof/BenchJumpLower.lean",
+    "bytes": 2747,
+    "sha256": "39b0366e82a036adaa7c9bb26a4c9758fe8a934388ee4d5dca254977b4f8184f"
+  },
+  {
+    "path": "ComparisonProof/BenchJumpQuotient.lean",
+    "bytes": 4187,
+    "sha256": "1617cf455f4ba7359bbf30bb9eda654b005c90ba8df883dfda998dfa6f8f58c7"
+  },
+  {
+    "path": "ComparisonProof/BenchLpForward.lean",
+    "bytes": 4385,
+    "sha256": "d6ed4bfb89b3da233dab26daaebe2662c800b47bcef4268dad382b1c591d2634"
+  },
+  {
+    "path": "ComparisonProof/BenchMeasureAccuracy.lean",
+    "bytes": 3099,
+    "sha256": "15907b31b64d55161e7bc6b94aea2e124c8b8e6bcc7d0c92ae3cacbd918d73a8"
+  },
+  {
+    "path": "ComparisonProof/BenchMeasureForward.lean",
+    "bytes": 10613,
+    "sha256": "0704466be29a43d00b58e466fc148932344c34c7d6200611c9262749d194a771"
+  },
+  {
+    "path": "ComparisonProof/BenchMeasureLower.lean",
+    "bytes": 3218,
+    "sha256": "2c7fe11c7fbc44e90f1177c27ca238d46484d1c9fd49b67004db00e7c22c5a16"
+  },
+  {
+    "path": "ComparisonProof/BenchMeasureTV.lean",
+    "bytes": 8353,
+    "sha256": "ebbcde154ac688080275147d60c801a4fab8ca2f13e7945da193ef329a8fd74d"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedBadColors.lean",
+    "bytes": 12094,
+    "sha256": "18bb4736e7a982e34c2b4ee79855ef906042d6c90cbd2a060f7e60835abe8028"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedCrops.lean",
+    "bytes": 7400,
+    "sha256": "eff39a7aac28cfc4de307d81868892a1bf29390f59bd1a3751d18ab5895fe584"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedEndpoint.lean",
+    "bytes": 7071,
+    "sha256": "5049492db3c355da19250fee0c10453ff19dad1c8684896530c76be6b0bc6716"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedEnumeration.lean",
+    "bytes": 10833,
+    "sha256": "0e3715dbe006327ba59bc62e02bdeddea3b024a395c7d820aab6014c01196cea"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedOrdinary.lean",
+    "bytes": 7194,
+    "sha256": "840673513a188718a10f8dfe1385e46ecc4f56b6ee963e67e8a45401b7775adc"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedRadius.lean",
+    "bytes": 7646,
+    "sha256": "a36df672861f46a6797ea03bcebea17d5a4afddedc5c2090d7cc96133484243f"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedRecords.lean",
+    "bytes": 5712,
+    "sha256": "164e51b4018f5163f562f3d152e8ee9a27069496e9ff6475a7e677524c6afdf3"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedScheduler.lean",
+    "bytes": 9218,
+    "sha256": "6831fa614fbeddae4eb87c4de13b6b51a6d210cc6a214fa93bdbfa5c3f0f1803"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedWide.lean",
+    "bytes": 8734,
+    "sha256": "3a7b7cd4b2a0875f3d094362f8c6500c5457b767b34d3a393ddca259d37e8a2e"
+  },
+  {
+    "path": "ComparisonProof/BenchMixedWords.lean",
+    "bytes": 7460,
+    "sha256": "a6a580cdf886b221a4137981a9631ced9d3e9b1e8a139ae3181b7bd350a9c5a3"
+  },
+  {
+    "path": "ComparisonProof/BenchObservationColors.lean",
+    "bytes": 6693,
+    "sha256": "072145e5ce873e358d285e93df46369384b0f28e9b129fd92867f9bb9d84bd7c"
+  },
+  {
+    "path": "ComparisonProof/BenchObservationStrata.lean",
+    "bytes": 9113,
+    "sha256": "f1752364efe3123723c0e72af808fd3ce80ce3292b2d9ce64597ea5e2257e04d"
+  },
+  {
+    "path": "ComparisonProof/BenchOneMap.lean",
+    "bytes": 17395,
+    "sha256": "5d51a76d9990670e3975c9dca529a271f6ce8fb5453085cdc3ecd16e51936d35"
+  },
+  {
+    "path": "ComparisonProof/BenchOneMapLag.lean",
+    "bytes": 13516,
+    "sha256": "8d6e097c0a6837208a1d10bd6729bba10fd8c9c60846762420f99fe0544256c3"
+  },
+  {
+    "path": "ComparisonProof/BenchOrbitAverages.lean",
+    "bytes": 10204,
+    "sha256": "ddbf18c18c85044631d797bfd1f4bcafee891c15dd291354a9835d0f26657458"
+  },
+  {
+    "path": "ComparisonProof/BenchOtherArrows.lean",
+    "bytes": 3601,
+    "sha256": "98067375a736188b3af106b74616dae93a31a0cfdea803fd5313757dca0650ab"
+  },
+  {
+    "path": "ComparisonProof/BenchPeriodDepth.lean",
+    "bytes": 5375,
+    "sha256": "180404e5fa228b684be54c7cdf0212be61de6618cc272615ad011d98dc37ad49"
+  },
+  {
+    "path": "ComparisonProof/BenchPeriodSaturation.lean",
+    "bytes": 3103,
+    "sha256": "886e9731013e43adf4708ffccc50191193712a7ffb7844706c77f36004e742ea"
+  },
+  {
+    "path": "ComparisonProof/BenchPhaseColors.lean",
+    "bytes": 8689,
+    "sha256": "4bb344330db339a3a6a0ecc00fb969c0cff3c0fd6a88acfdb571dadbc89676d8"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarAbsorb.lean",
+    "bytes": 16017,
+    "sha256": "f8d54e65b42b99ab909a6b3f95e4307528cd28b421e08240b44510c67f2e7a02"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarBasics.lean",
+    "bytes": 4058,
+    "sha256": "21d8dc9c375c042c6e64f0803237ad4a46a931933d73a1ef5352004e28c7a454"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarBlocks.lean",
+    "bytes": 9226,
+    "sha256": "ef0226dc15b56cbe201c44fddedc4383f9eb5e22aa63917e6faaa99ff288f814"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarChartTransfer.lean",
+    "bytes": 5718,
+    "sha256": "3248e2c1f4cd780e094baa907752b6996c5b5f59487ce17e431de1b20a5a26fd"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarCode.lean",
+    "bytes": 4882,
+    "sha256": "4beb59568d438e161249c0e45cab01bf0ba4304243de3a6711e4f63837274fa3"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarCriterion.lean",
+    "bytes": 5670,
+    "sha256": "628a6cba1e48502b6e66cbc35eb8171ca5f2893eb637677df122c62f2e3e2954"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarMarkerFusion.lean",
+    "bytes": 10468,
+    "sha256": "9c21d2eff238c08d288256f9b97fa831280ffb29fc35b55f6717c7b9e72b2b12"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarMarkerPacking.lean",
+    "bytes": 2386,
+    "sha256": "e65ad117ab7baa52b8a1178e14e57ddcd33d5fe5adae7cd5dacb7b0399d3f3a6"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarMarkerSync.lean",
+    "bytes": 8316,
+    "sha256": "197cde8add0a8701bda16a93de0d144b96e73db33f609cf9b27e5cbf86576db3"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarMarkers.lean",
+    "bytes": 11055,
+    "sha256": "32a072e984dd0e2309edf812faf91d485febe8b071c4a2dfdb68ed45a1024827"
+  },
+  {
+    "path": "ComparisonProof/BenchPlanarTrajectory.lean",
+    "bytes": 4961,
+    "sha256": "da30c4927a7a7bc9fe13404fdba355bb043c0f5a27a19fa0864f4a49f20ab2e7"
+  },
+  {
+    "path": "ComparisonProof/BenchPower.lean",
+    "bytes": 6635,
+    "sha256": "bb35e6de6f98e3607a0052abd79d7fdce773a13ae320902d2b6e158f2340fa74"
+  },
+  {
+    "path": "ComparisonProof/BenchPowerReading.lean",
+    "bytes": 3112,
+    "sha256": "981fceeb9b0a3fa52c7f775d9c01de4ba4156fb2e29f218705a3f0e473b6bce8"
+  },
+  {
+    "path": "ComparisonProof/BenchQuadrantAverage.lean",
+    "bytes": 6356,
+    "sha256": "f4521de7ccdf8756e54bd70eb11edca951a7d563caecfb5b833ef6919f7dd67a"
+  },
+  {
+    "path": "ComparisonProof/BenchRankOne.lean",
+    "bytes": 11669,
+    "sha256": "3bb3e9f3c1c7f9be70a3bb2bf98d6e3315f72c39d795e1980217d664f07889e3"
+  },
+  {
+    "path": "ComparisonProof/BenchRankOneLag.lean",
+    "bytes": 11203,
+    "sha256": "813fffeac9900bd89239af159fa8e510da089445ed7ca8536b80b42b634a38a4"
+  },
+  {
+    "path": "ComparisonProof/BenchRayColors.lean",
+    "bytes": 7607,
+    "sha256": "b8948159db306b58056f4d02aec3fa7f851f20db14b4bc6830d19bf51764890c"
+  },
+  {
+    "path": "ComparisonProof/BenchRowEnds.lean",
+    "bytes": 3893,
+    "sha256": "047e21bac4d430bbdded36ce47087a5c369448b1ffef10c27d447f10e7c161c9"
+  },
+  {
+    "path": "ComparisonProof/BenchRowFusion.lean",
+    "bytes": 11369,
+    "sha256": "62bfe5508ddd54470299da26a74cffac515fb538a9f75a50b5cab76bff7d6b25"
+  },
+  {
+    "path": "ComparisonProof/BenchRowWalk.lean",
+    "bytes": 7887,
+    "sha256": "0b3777576f1d992e5274d0047ee160e545ecd5af98dad281d12dbdff9c307180"
+  },
+  {
+    "path": "ComparisonProof/BenchRowWalkAction.lean",
+    "bytes": 3277,
+    "sha256": "94391e45c87981c4ecc5c611d26e7a28da2b814614b92b582935b02fb5fd2f16"
+  },
+  {
+    "path": "ComparisonProof/BenchRowWalkAligned.lean",
+    "bytes": 4513,
+    "sha256": "7ae683755445c648f007ab67cf30f3a8f3b3a4cdc198ef3a5bf941457614f1af"
+  },
+  {
+    "path": "ComparisonProof/BenchRowWalkIntersection.lean",
+    "bytes": 2277,
+    "sha256": "250ff4e2890f4f7425a6f0055c6b7d1a558d7daf5c1a6e442feb64a5ba09585a"
+  },
+  {
+    "path": "ComparisonProof/BenchSaturationProjection.lean",
+    "bytes": 3303,
+    "sha256": "e597dc9374d86b1d2ef56eb6b946d3a054a1907c1fea5f8ffaa81b2084a8f348"
+  },
+  {
+    "path": "ComparisonProof/BenchScaledAlignment.lean",
+    "bytes": 5613,
+    "sha256": "1978f3739b7c75234fd974029c9c2ecaeb7ab44b5359b172e09336c071886c0b"
+  },
+  {
+    "path": "ComparisonProof/BenchScaledCrops.lean",
+    "bytes": 2448,
+    "sha256": "c7f909d3c71a176a6cd83e6b8ba64273cff42211e5b5149bde5ade5c181e52fb"
+  },
+  {
+    "path": "ComparisonProof/BenchScaledSection.lean",
+    "bytes": 6082,
+    "sha256": "15f35af5e79774422174f4b532ed2025713932ad05794aec4ab3853d901abbf5"
+  },
+  {
+    "path": "ComparisonProof/BenchSchneiderAssembly.lean",
+    "bytes": 4424,
+    "sha256": "f11591881ca867b5f8422ada5f092bb4a38f84fcdf4504ba1a4a5bb72b6364d7"
+  },
+  {
+    "path": "ComparisonProof/BenchSchneiderConclusion.lean",
+    "bytes": 2547,
+    "sha256": "380166728209abd9dacc531aedfbb093a08b8429f7b21c9cb42435640c6592a7"
+  },
+  {
+    "path": "ComparisonProof/BenchSchneiderCropAssembly.lean",
+    "bytes": 8888,
+    "sha256": "4ab7898c70292c62db6e87772a0878286ba011ae9491a95ed475b5549a52a674"
+  },
+  {
+    "path": "ComparisonProof/BenchSchneiderCropDirection.lean",
+    "bytes": 5156,
+    "sha256": "580b4c67be47b3418d21d6090ba30a9070541b7f456e07532bece2ec2162a350"
+  },
+  {
+    "path": "ComparisonProof/BenchSchneiderDirection.lean",
+    "bytes": 6337,
+    "sha256": "51ff38bfc657857155de03d5cfdd997b265fda53a3fed82145ccf12d1ba3af17"
+  },
+  {
+    "path": "ComparisonProof/BenchShiftFamilies.lean",
+    "bytes": 7363,
+    "sha256": "3434cdbcf1a94a828016332798cc3e438834d7dbf59ceb8b5373ba5cf9cfe339"
+  },
+  {
+    "path": "ComparisonProof/BenchSynchronizedCrops.lean",
+    "bytes": 9989,
+    "sha256": "14e0299d8cd7e8f937ecc4629dc7abbd1e93e1a5518b59f6536ebafac834d99b"
+  },
+  {
+    "path": "ComparisonProof/BenchTailPerturb.lean",
+    "bytes": 7055,
+    "sha256": "d8b26eca863e08a9f1e702351be476dafdc20efdcb68bed7d6c2caa1cede61d3"
+  },
+  {
+    "path": "ComparisonProof/BenchWeightedReverse.lean",
+    "bytes": 13788,
+    "sha256": "0954c5f933cfba24be50ea38404a669def5ce393b7406488db593dc297747016"
+  },
+  {
+    "path": "ComparisonProof/ComparisonEndpoints.lean",
+    "bytes": 3295,
+    "sha256": "c17ea5d07c843906d47b80f528786a209009ebe054f3fa2d6551e47615aa6bdb"
+  },
+  {
+    "path": "ComparisonProof/Core.lean",
+    "bytes": 6258,
+    "sha256": "cc8fec52067773b7faab7d88d8754f7c0f988ca9144a072e80cd1049d5aef951"
+  },
+  {
+    "path": "ComparisonProof/CountableSelection.lean",
+    "bytes": 1625,
+    "sha256": "b649cce6b24d00a5702e66b1ee64f1e85131d24e67c181923ce731e63a673cf3"
+  },
+  {
+    "path": "ComparisonProof/FiniteClock.lean",
+    "bytes": 4506,
+    "sha256": "3827dbacfc1f7f1ec188cfd2c5f547b3064e1662911e2b9fc7b86aa4c7bd8b7c"
+  },
+  {
+    "path": "ComparisonProof/FiniteProduct.lean",
+    "bytes": 3313,
+    "sha256": "9f2b11ad742ad042addd9897615628d5158d36e1f6ddd096da7cca26658ce532"
+  },
+  {
+    "path": "ComparisonProof/FiniteTail.lean",
+    "bytes": 3563,
+    "sha256": "6315562b5c657e99147041b6a270efe99319f7e5c4ca0f66a18feba645ec6c22"
+  },
+  {
+    "path": "ComparisonProof/FreshTable.lean",
+    "bytes": 6038,
+    "sha256": "8d8bc09be0800436f92bcd22c608f40b0edae9d5d3d20d936587a5bb2461756f"
+  },
+  {
+    "path": "ComparisonProof/FullShiftEndpoint.lean",
+    "bytes": 1992,
+    "sha256": "f14018e532c4c82a80f1025b8a08760592c45c41583611b9258b6c19899b0ff9"
+  },
+  {
+    "path": "ComparisonProof/InfiniteProduct.lean",
+    "bytes": 5081,
+    "sha256": "0153439ce07d4c14ea941164df15e092fcf2c081210d8051e691ead9275c5d7b"
+  },
+  {
+    "path": "ComparisonProof/LatticeBasics.lean",
+    "bytes": 7509,
+    "sha256": "6bc2b33d899697fba3a70272bb630e1d931f769e172b7c1229ec39fd3ec2c192"
+  },
+  {
+    "path": "ComparisonProof/MarkerPack.lean",
+    "bytes": 12001,
+    "sha256": "53b4a3423352b1892288c2ddebb003646341e57b9b9f3fce2d21ea6833a16063"
+  },
+  {
+    "path": "ComparisonProof/MarkerResidual.lean",
+    "bytes": 7826,
+    "sha256": "cc682dd71cf095bbf0e2b47c8b83a093ac9b610f15406e5251587a3dc2ef98cd"
+  },
+  {
+    "path": "ComparisonProof/OrbitCounts.lean",
+    "bytes": 9895,
+    "sha256": "2a7aab07876b83fe16f53e23fadc454a89200bda385ab4d4fab6753cff0f090d"
+  },
+  {
+    "path": "ComparisonProof/OrbitLabelSplit.lean",
+    "bytes": 2603,
+    "sha256": "98ae39807780453ee5b9f35fb6dd756dc811a5d63a965bd1b40e4b72e987bfd8"
+  },
+  {
+    "path": "ComparisonProof/OrbitLabels.lean",
+    "bytes": 8673,
+    "sha256": "91588256ad864f6eb7c15f5ea9cb61fb46b24f28172dd98d73a4d349549f0f05"
+  },
+  {
+    "path": "ComparisonProof/OrbitLimits.lean",
+    "bytes": 7752,
+    "sha256": "04de78916cbdad3fcf121c5fa6553ad841c2d0840e6832bbbc19f1795137d5bd"
+  },
+  {
+    "path": "ComparisonProof/ParametricFiniteThinning.lean",
+    "bytes": 2709,
+    "sha256": "76ff91d11d4b2aa1d6432528f177c56626d001ea4a2770c96b30d09a389178f2"
+  },
+  {
+    "path": "ComparisonProof/ParametricFromWords.lean",
+    "bytes": 4797,
+    "sha256": "3102c460da9b3aff3b4e7d3a2b84254fe2d13414f47c4247fb00917d6e654573"
+  },
+  {
+    "path": "ComparisonProof/ParametricReading.lean",
+    "bytes": 8654,
+    "sha256": "2f37a74050bb91708bf681cd3c04c319fb1e25d8cc04fb44299e3875bbc2f60f"
+  },
+  {
+    "path": "ComparisonProof/ParametricRelative.lean",
+    "bytes": 4659,
+    "sha256": "33df108e388a411d11f8e0406dcce5631f36eb56bcb4753005265be64402a85a"
+  },
+  {
+    "path": "ComparisonProof/ParametricTagBoxes.lean",
+    "bytes": 4534,
+    "sha256": "745c0e43b6abc4f772fedcafa489a511f98dd2b69573e860004fff7880768b3d"
+  },
+  {
+    "path": "ComparisonProof/ParametricTagGrid.lean",
+    "bytes": 7969,
+    "sha256": "d3844c26d953300b8835297f591f197049a3e60ecb2d3a9ab9df1297b9912b69"
+  },
+  {
+    "path": "ComparisonProof/ParametricTagLimit.lean",
+    "bytes": 3566,
+    "sha256": "70467a73d0040671917185b4a84b014c7ce5368740f0ed81ca2fd047b89ab9f3"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordAmalgamation.lean",
+    "bytes": 6690,
+    "sha256": "62249513611d61b5e99c00a1ad9e95677a908fcdea16f84e6f92f949facac0ce"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordBorel.lean",
+    "bytes": 6736,
+    "sha256": "ab48465be6d91f3b16d25e0c661acbc66195d6506827a774005b3980acff0b3c"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordCones.lean",
+    "bytes": 4499,
+    "sha256": "708360a291422c0a9829ecaeb3b7d0ebfb21c51f458a29497654896f48ee3aec"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordCuts.lean",
+    "bytes": 8131,
+    "sha256": "7c2703a876ef2b78592a52dea6b6e1216a4928411a89b2e97708bf5603f4c09e"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordDecision.lean",
+    "bytes": 11880,
+    "sha256": "6c85a79c03392b23bd4515bac9e08ebee2d6fab338f62cfbf86236a5cb74bb00"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordFusion.lean",
+    "bytes": 4434,
+    "sha256": "69930f7f8676c55f21d704322106a78864cc71daff546e14612f17b214bb05ec"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordModel.lean",
+    "bytes": 5789,
+    "sha256": "90dbbf4c2ed32153a5df92dba4225254d675d859f22798c7632335c856b55694"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordOpen.lean",
+    "bytes": 7919,
+    "sha256": "8a013a240effd847802825af61515e1c4607de531b27bb287e4f95ddd14f237b"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordRefinements.lean",
+    "bytes": 6216,
+    "sha256": "0d8dbe60c841b89eb86e6f12106d9c5175ce43fcfeb9d29a2219b91dbb40a7de"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordRejection.lean",
+    "bytes": 6076,
+    "sha256": "7d92e7594224c62f5dd4e82ae97efe5e804a3fc1853d6a4717b47fb55d0d6527"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordSpan.lean",
+    "bytes": 5542,
+    "sha256": "a9017e5cc8911657f379299abb9a5de26b35859573e70f93af5eaa0e052bc95e"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordStems.lean",
+    "bytes": 5587,
+    "sha256": "52886bb7ce70c645ad61073aa13e6b49ce003151cbb1e138bee1e70df320283b"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordSupport.lean",
+    "bytes": 4535,
+    "sha256": "048d25bb6ff0b5ed49c8bb8d7d67dc524993f4fc54b2be0238e62cb6c9b9432b"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordTopology.lean",
+    "bytes": 1359,
+    "sha256": "29458974ad4f05423d0cf176a39392a3c37a5097a696eebd5e83960757c18dad"
+  },
+  {
+    "path": "ComparisonProof/ParametricWordUltrafilters.lean",
+    "bytes": 9932,
+    "sha256": "bd13e6eba6a597820071efd9e68fe4d218b0dd591fb079f922b7e2b09bab6753"
+  },
+  {
+    "path": "ComparisonProof/PartitionGluing.lean",
+    "bytes": 5928,
+    "sha256": "1dce08cb6e5b366bc4f275a77768997fbba596167e4fae883935aa58a46ed188"
+  },
+  {
+    "path": "ComparisonProof/PeriodsBasic.lean",
+    "bytes": 7575,
+    "sha256": "64f5d7f5d50cc03e21b94342ba150dcbbddd937ff92cabf5dad8da47673f11ed"
+  },
+  {
+    "path": "ComparisonProof/PeriodsCrop.lean",
+    "bytes": 7780,
+    "sha256": "ed1d88248d284fbcf9da1f69ba46582bf7a76bae61afb6b2c31a2834ac388e85"
+  },
+  {
+    "path": "ComparisonProof/PeriodsExpansion.lean",
+    "bytes": 8865,
+    "sha256": "799f08fe3441d0bd150e53638042615b01550fd29d2d58dbe67b9955a2daf933"
+  },
+  {
+    "path": "ComparisonProof/PeriodsGluing.lean",
+    "bytes": 5772,
+    "sha256": "1a15c08bf5889210d82105369dc08f068abb38a29d813267e25a8203080c5bd5"
+  },
+  {
+    "path": "ComparisonProof/PeriodsHyperplane.lean",
+    "bytes": 5680,
+    "sha256": "a41d095afd9e668730ef9024cab632963efebeb56936a52d25170ae6ae3eb0e2"
+  },
+  {
+    "path": "ComparisonProof/PeriodsLatticeBasis.lean",
+    "bytes": 9601,
+    "sha256": "3a2118033f79951e6ad97bc9dde43a9ce2fd46c95e7edc7284fdee5682b9aed6"
+  },
+  {
+    "path": "ComparisonProof/PeriodsMarkedArithmetic.lean",
+    "bytes": 8571,
+    "sha256": "7ef75a13e7d299ad564b81267e53058741544a9404f5e41374a42990a548af04"
+  },
+  {
+    "path": "ComparisonProof/PeriodsMarkedBounds.lean",
+    "bytes": 9327,
+    "sha256": "ae003da469ef9e8bc5b1ce3bd517c015bcc3968c0c5e86bb71b5e01b4a4e1d5b"
+  },
+  {
+    "path": "ComparisonProof/PeriodsMarkedFinite.lean",
+    "bytes": 6780,
+    "sha256": "551eef382ef4c66de5285ea9cbc9120e982b325c656cc4d35f2b91ce0b5ca92a"
+  },
+  {
+    "path": "ComparisonProof/PeriodsMarkedSelection.lean",
+    "bytes": 8540,
+    "sha256": "fad182330de22081df71cac109d931bf1547dd273896c5a3b423902e920dec81"
+  },
+  {
+    "path": "ComparisonProof/PeriodsMarks.lean",
+    "bytes": 7421,
+    "sha256": "96e7da646b7664a802da797965c9e04fd4cee40ce2c65b034574816fe02bd8fd"
+  },
+  {
+    "path": "ComparisonProof/PeriodsMissing.lean",
+    "bytes": 11713,
+    "sha256": "c9bb9813e5b593b1aa9fabe17a5d2573751ef5eb4cee9c6dc1889c7440c26ee9"
+  },
+  {
+    "path": "ComparisonProof/PeriodsNames.lean",
+    "bytes": 8256,
+    "sha256": "671d800b5f3b294c2bdf5d505d2ae129f8dcd1944c584b09f5409b995bc14456"
+  },
+  {
+    "path": "ComparisonProof/PeriodsPadding.lean",
+    "bytes": 6342,
+    "sha256": "85dc96882e3f5ed112c12f0d5489aed4461ccd9a5431a8f5e40de689d427769e"
+  },
+  {
+    "path": "ComparisonProof/PeriodsRank.lean",
+    "bytes": 6334,
+    "sha256": "7e7758a7c351e23bc98c63cf578fe1196e0ab6642f598e07617fb29c920ca802"
+  },
+  {
+    "path": "ComparisonProof/PeriodsRational.lean",
+    "bytes": 6995,
+    "sha256": "fcbc73becca6f41d1b1a666adce284f6255ca8f07b3f151928bd3f8dab609f0e"
+  },
+  {
+    "path": "ComparisonProof/PolygonClock.lean",
+    "bytes": 1593,
+    "sha256": "f11081869389ca44ab289890aeb9b484cffc4173875b6da77c04dbba1c7264b0"
+  },
+  {
+    "path": "ComparisonProof/PolygonClockEmbed.lean",
+    "bytes": 4907,
+    "sha256": "354eeb06edc57e20e0119c1d0a8eb0753d9a9899cc93fb501fc73043a7a07456"
+  },
+  {
+    "path": "ComparisonProof/PolygonClockExistence.lean",
+    "bytes": 6457,
+    "sha256": "7d99035cecce1b8feb96c173f4686e9392285951a512fbb145e8f8cd64a03525"
+  },
+  {
+    "path": "ComparisonProof/PolygonClockGeometry.lean",
+    "bytes": 7901,
+    "sha256": "247e676cfa408313e70a2f354fa8dc38868e36418fdd84fa7ffdbe3733f62249"
+  },
+  {
+    "path": "ComparisonProof/PolygonClockTime.lean",
+    "bytes": 6964,
+    "sha256": "27905716c387aa0b07444d6bfea6ddc7e62cda347ad652970a65a78aaa55fe12"
+  },
+  {
+    "path": "ComparisonProof/PolygonCode.lean",
+    "bytes": 6091,
+    "sha256": "dff783ceb8c7eef4480f6e06abdb337f777a844c526f8a5b6204b037552e6ef4"
+  },
+  {
+    "path": "ComparisonProof/PolygonProjection.lean",
+    "bytes": 2342,
+    "sha256": "2d622dd59c2cd5d79ce511ea81334e395d8dd74b82efa3d0d8f032590b41e380"
+  },
+  {
+    "path": "ComparisonProof/PolygonResidual.lean",
+    "bytes": 4388,
+    "sha256": "ef6fd6f8e50d04202ce8b78051727b70e808338fe91a3516d6b51aeeab4c60b1"
+  },
+  {
+    "path": "ComparisonProof/RamseyWordProjection.lean",
+    "bytes": 6700,
+    "sha256": "338a3928cfae8b9b2003ace08f72229aef8d346243504785140572bfae66d00c"
+  },
+  {
+    "path": "ComparisonProof/RamseyWordRectangle.lean",
+    "bytes": 4530,
+    "sha256": "a9a5103d695fd86794d2c7e60ca8f32b0138acd78d3b54586a32640f690f5bdd"
+  },
+  {
+    "path": "ComparisonProof/RamseyWordRegroup.lean",
+    "bytes": 4174,
+    "sha256": "4d3aa9bdd73d25a538d2f499d33e52527dca9381a4351e53c5da22d05bf586ea"
+  },
+  {
+    "path": "ComparisonProof/RamseyWordTags.lean",
+    "bytes": 5070,
+    "sha256": "6ae5278fa4bcc9992ac8a51b0f647cc7ef584a118f011aef1488ae442591740e"
+  },
+  {
+    "path": "ComparisonProof/RayTables.lean",
+    "bytes": 3874,
+    "sha256": "d539355c1f80df9503ccf498e7d6212d5a14259c29e3e755be1a9c2e77b96fe6"
+  },
+  {
+    "path": "ComparisonProof/ResidualChartBudget.lean",
+    "bytes": 9008,
+    "sha256": "d55bbf17ae2f8cc6d95e59a175efaac49f2f248e0b248ca2fa038cde5e9ce9cb"
+  },
+  {
+    "path": "ComparisonProof/ResidualChartPlane.lean",
+    "bytes": 7588,
+    "sha256": "10d81fbd5a59c2312354ab7f5d59a3fb744f73531d1d7bdad8adb168a14aa48a"
+  },
+  {
+    "path": "ComparisonProof/ResidualChartTransport.lean",
+    "bytes": 7157,
+    "sha256": "425618b2f394d92be072ce564711067a8648e7fee85166989226b12c148d17ff"
+  },
+  {
+    "path": "ComparisonProof/ResidualDefects.lean",
+    "bytes": 9902,
+    "sha256": "dab5f2944fd809375ece8ed24dd4a7da98b66b3e4bf7843933d75639c740aa15"
+  },
+  {
+    "path": "ComparisonProof/ResidualNonreduction.lean",
+    "bytes": 5962,
+    "sha256": "61a9ea44081c10bbe68739748095777a8a377799f2d71bd0559bc679b52c232a"
+  },
+  {
+    "path": "ComparisonProof/ResidualSplit.lean",
+    "bytes": 2002,
+    "sha256": "2eadc631e9e0d86099dcd552ea8d53f6680d49dbf6cc9e193eaaed22bd788be2"
+  },
+  {
+    "path": "ComparisonProof/SiteAxis.lean",
+    "bytes": 700,
+    "sha256": "8d3b93098aa693f2fd0767f34ed1ccfb943a20f579bf98c8c84f048bdf101487"
+  },
+  {
+    "path": "ComparisonProof/SlidesBoundary.lean",
+    "bytes": 6323,
+    "sha256": "3af371311eed56b627f771de15bed8e5be79098a335c192dd37153129328af39"
+  },
+  {
+    "path": "ComparisonProof/SlidesBoxes.lean",
+    "bytes": 7909,
+    "sha256": "ac96b39d0015dfd3fec11ec4c2ab07d6772aff4c952963607ac402843cff6c67"
+  },
+  {
+    "path": "ComparisonProof/SlidesBudgets.lean",
+    "bytes": 4397,
+    "sha256": "d7b27817d049ff2f936725a0ef1b18f9b09b80138922ae3f693254e3591d2953"
+  },
+  {
+    "path": "ComparisonProof/SlidesChartReal.lean",
+    "bytes": 6805,
+    "sha256": "a6b329726202aeee475871052292564766a6d55beb77d390fb7157ed3699db99"
+  },
+  {
+    "path": "ComparisonProof/SlidesCorridorLabels.lean",
+    "bytes": 6933,
+    "sha256": "2d3b27533b3561b4b3317b2bd8ff2c473c83f8762f7247faf97efe7b7bf5d4a7"
+  },
+  {
+    "path": "ComparisonProof/SlidesCorridorShell.lean",
+    "bytes": 9413,
+    "sha256": "2da051f66cc8eb821ae00e79d89156b751e2c43618e3d64d1395a338cbcbdd21"
+  },
+  {
+    "path": "ComparisonProof/SlidesCropMeasurable.lean",
+    "bytes": 6352,
+    "sha256": "a98bca64efe964f8caf6289a806d296b6326cafd8ad2bf89a6f7897b0808fad3"
+  },
+  {
+    "path": "ComparisonProof/SlidesFinite.lean",
+    "bytes": 5241,
+    "sha256": "4fd15754f53c101c0e15bdcd10ac6ec579e388b4a3ee223c585b4e9dfd927560"
+  },
+  {
+    "path": "ComparisonProof/SlidesIntegerCone.lean",
+    "bytes": 3860,
+    "sha256": "03a57b4e1a681be5d342bf0517b4a443201ff75531fae0e56beb5c1644226575"
+  },
+  {
+    "path": "ComparisonProof/SlidesIntegerGeometry.lean",
+    "bytes": 5790,
+    "sha256": "ab12a991c0f256b27bd68e63a93118e0bd45894cf38316ca5ca94c02c2d0020a"
+  },
+  {
+    "path": "ComparisonProof/SlidesJoin.lean",
+    "bytes": 7371,
+    "sha256": "b24aa35fadff47270e9ce25432bb468147413e548c932ecf979120c5bc61df18"
+  },
+  {
+    "path": "ComparisonProof/SlidesPackedBoxes.lean",
+    "bytes": 8173,
+    "sha256": "1de3702626e45b6fc4d4b0ac3980b54b57715bb7fb33d2f517c8c38bf02b4f74"
+  },
+  {
+    "path": "ComparisonProof/SlidesPacking.lean",
+    "bytes": 12207,
+    "sha256": "9ca8303e6a654055b6c5c0f278024a6aa9fc2dc624785e96a87b688415660cfc"
+  },
+  {
+    "path": "ComparisonProof/SlidesPaddedWalk.lean",
+    "bytes": 9874,
+    "sha256": "f4665690e23f113c2610de0ab3587ca5c451f6030d9e21d10cba55bf23b0693d"
+  },
+  {
+    "path": "ComparisonProof/SlidesPairs.lean",
+    "bytes": 6520,
+    "sha256": "326493ccdbe4925ec1421c8d5e3f56a921575e4f4d638561ebedab6744640b9d"
+  },
+  {
+    "path": "ComparisonProof/SlidesRank.lean",
+    "bytes": 5493,
+    "sha256": "61d7d8a9aa8834b82fdf7cf11971433602bccb9850119f329c1023cef5f919c9"
+  },
+  {
+    "path": "ComparisonProof/SlidesRankWindow.lean",
+    "bytes": 7145,
+    "sha256": "e1740b5d0335ed5d20ee6ee703a30605f0ece73ecb226be3c661f2a1656cb399"
+  },
+  {
+    "path": "ComparisonProof/SlidesRationalDensity.lean",
+    "bytes": 4278,
+    "sha256": "f8738f10536fc97cc98775cb4dda779486169306d1b3341e4e5ffcfcc08d3435"
+  },
+  {
+    "path": "ComparisonProof/SlidesReading.lean",
+    "bytes": 6106,
+    "sha256": "632f72f984c1a8ef5a7e97ee5dc757e12e74db9a8beaf1f4058f637c52ed0b5f"
+  },
+  {
+    "path": "ComparisonProof/SlidesSelection.lean",
+    "bytes": 8073,
+    "sha256": "de45ceac3f767459075568e6f2c7d1212c8b08aca49ab4b4360dfe5caabcada5"
+  },
+  {
+    "path": "ComparisonProof/SlidesShellPaths.lean",
+    "bytes": 8325,
+    "sha256": "7495f679e95684f9c6a440659914144dc17e2f6f11ca65d9eeac3d74590e11fd"
+  },
+  {
+    "path": "ComparisonProof/SlidesStabilize.lean",
+    "bytes": 10449,
+    "sha256": "e4987915cd07a4ad5ec61c398baa1e599061f6415f7d51baa5556ee63a7a8ec6"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedAssembly.lean",
+    "bytes": 5323,
+    "sha256": "9dd7ae70aef23e8770d7a1ee90fb9083a2cf55972baff1d9e0e2c3161d8f7345"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedCollapse.lean",
+    "bytes": 7715,
+    "sha256": "2e59b1f4c1aaffdc6c531185396e06bca7cebf01f0a70e3736d07cddee679084"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedCopy.lean",
+    "bytes": 14505,
+    "sha256": "ee58a4b5b456d561a323e61cb3386dac9180d0ab9018a61e9ee5a2b84272a61f"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedEndpoint.lean",
+    "bytes": 5802,
+    "sha256": "1e18c658995e6babb4a5405074b89b9479c9941dd97296f9972c4d54205b0543"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedPaths.lean",
+    "bytes": 9420,
+    "sha256": "f66d8a8477762392528a1dc3fe2278f412333d0e53b71948dd33d31c4fadabbe"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedPrefix.lean",
+    "bytes": 4672,
+    "sha256": "c5c1c0c8a1eeef87499a9916312cfb80179c04609a4e4748380b099e3e084ef7"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedStabilize.lean",
+    "bytes": 8890,
+    "sha256": "3ba68452200b454a5ca833170800e81dcb7215e2cac1e8f279fa2e5a14697334"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedSynchronized.lean",
+    "bytes": 6218,
+    "sha256": "00698d38fd92dc86b50d3d74fb38042bed27a2095d751b48f733d337bf7fb272"
+  },
+  {
+    "path": "ComparisonProof/SlidesTaggedTransport.lean",
+    "bytes": 12830,
+    "sha256": "08f658050b7ea23f52332e6bfe039f40d764fa2e937c679a4c682f2701d17683"
+  },
+  {
+    "path": "ComparisonProof/SlidesTailData.lean",
+    "bytes": 6031,
+    "sha256": "b5d37a5aabb8b5b8889151ff0a268633ebde170886f74a5e043063a3bb8b9487"
+  },
+  {
+    "path": "ComparisonProof/SlidesTester.lean",
+    "bytes": 7277,
+    "sha256": "9cf538ddf4c47dca1a0500e21899421c9c03ea8061b40e8070c2cdb776f17552"
+  },
+  {
+    "path": "ComparisonProof/SlidesTransport.lean",
+    "bytes": 6262,
+    "sha256": "dc8a1b9cc7152687525bf8a074be7d707101aa81c92d5fe23d998418681d9d6b"
+  },
+  {
+    "path": "ComparisonProof/SlidesTransportMacro.lean",
+    "bytes": 11037,
+    "sha256": "b1adec238520d9769c5a19f38803ce55c94995b25a5e96906009b5b32a149e9a"
+  },
+  {
+    "path": "ComparisonProof/SlidesTransportUnits.lean",
+    "bytes": 6166,
+    "sha256": "4878b2f1814de98df0a3e47d6cb4814dff80a7c7fc1b2aa202eb27bf1cb3e8f0"
+  },
+  {
+    "path": "ComparisonProof/SlidesWords.lean",
+    "bytes": 7030,
+    "sha256": "9c0c7cc5ef6184a4617715c2a2e71302e626fed2c90e56bc7128522d6c80b265"
+  },
+  {
+    "path": "ComparisonProof/TaggedCropReading.lean",
+    "bytes": 2551,
+    "sha256": "f6039709ab0584ede06cfc0fa96f27238ab7b90533a4d6d0733eb6d2d3240515"
+  },
+  {
+    "path": "ComparisonProof/TaggedReadingBridge.lean",
+    "bytes": 7639,
+    "sha256": "62994c76bca0543aef21a05b221ae78634e79ded5f3f1739284b6bf5337f9114"
+  },
+  {
+    "path": "ComparisonProof/TaggedTester.lean",
+    "bytes": 6057,
+    "sha256": "d7e00e696eaf7ce8b75f143b92a1d74133b3629410c2818f9dc567498d0fb6ff"
+  },
+  {
+    "path": "ComparisonProof/TwoTracks.lean",
+    "bytes": 6286,
+    "sha256": "b98f0c696569a39bc450634995bc9e7fc753236be30572f2629fba851b7e1f6a"
+  },
+  {
+    "path": "ComparisonProof/VerticalCode.lean",
+    "bytes": 4907,
+    "sha256": "483602ea709b660481d1fa78b5609d34374eb31b8eb21463b15fe7fa9576e0c9"
+  },
+  {
+    "path": "ComparisonProof/VerticalLevels.lean",
+    "bytes": 6591,
+    "sha256": "47b2d5d72bff30f1ecf81211df552504f8cc3f030017bcf49cf44ea3c40bbe32"
+  },
+  {
+    "path": "ComparisonProof/VerticalProduct.lean",
+    "bytes": 7685,
+    "sha256": "7483a6300fc28caac5af6c7a6fd090b76221c298c833f555b494042ed90b0495"
+  },
+  {
+    "path": "Definitions/Def_Hypersmooth20261125.lean",
+    "bytes": 980,
+    "sha256": "1a40e563d02ffd94b85096618c290492e094e3bdc7590c1eba763d7e5275ca56"
+  },
+  {
+    "path": "Definitions/Def_QuadrantBenchmarks20261127.lean",
+    "bytes": 4773,
+    "sha256": "aae62a4adca6699414d1805883e874759441d30fee347ac346fa92c12591dd00"
+  },
+  {
+    "path": "Definitions/Def_QuadrantComparisons20261127.lean",
+    "bytes": 6270,
+    "sha256": "8c512b72e8ffc993e89ae34975ed0a03cabbb21afb34aeac5a5177c79f078d8c"
+  },
+  {
+    "path": "Definitions/Def_QuadrantResidual20261127.lean",
+    "bytes": 2660,
+    "sha256": "3ae811e2f083025b89a4f3c80f10ec04dcce2ff1a188ca1e1e233191c1135e69"
+  },
+  {
+    "path": "Definitions/Def_QuadrantShifts20261125.lean",
+    "bytes": 5316,
+    "sha256": "7f8adf4047060f3b2c21b8b011de66c7de74269b85a1d0c2426c9e5a67349c19"
+  },
+  {
+    "path": "Definitions/Def_QuadrantSlides20261127.lean",
+    "bytes": 7659,
+    "sha256": "335bd610dcd8fda00c63a2b64de5f4f26eeffc621025c0257b779056eff52176"
+  },
+  {
+    "path": "HypersmoothCounterexamples.lean",
+    "bytes": 571,
+    "sha256": "791798d44aaa0f7d4caa091ed12de8d9f4c0aa1bdeb9ad5ea3867600784a1c6f"
+  },
+  {
+    "path": "HypersmoothProof/BinaryEncoding.lean",
+    "bytes": 4784,
+    "sha256": "f44c1255fbf92288699724cb0a84287eaa5dcbbc251d32553974bf035390d077"
+  },
+  {
+    "path": "HypersmoothProof/BinaryReduction.lean",
+    "bytes": 4888,
+    "sha256": "72721ea9c47642c54524b3c9f44a5bbc48e151e12a4e587e1c0973d61a229750"
+  },
+  {
+    "path": "HypersmoothProof/Foundations.lean",
+    "bytes": 1629,
+    "sha256": "c16a03b70792cedfca86efd885661f9878ca2a74f8d05210193af97699ae1e42"
+  },
+  {
+    "path": "HypersmoothProof/GalvinPrikry.lean",
+    "bytes": 16071,
+    "sha256": "318f4ead9baa5553e64f62ead76e94accd31680ef9252a6b0ec84898476e1271"
+  },
+  {
+    "path": "HypersmoothProof/Overlap.lean",
+    "bytes": 13816,
+    "sha256": "0a49427e8b3697a287685cd932e5ed85aeb3c903d1ff17206a8380a76aeee569"
+  },
+  {
+    "path": "HypersmoothProof/PlanarAssembly.lean",
+    "bytes": 1493,
+    "sha256": "8f790888d761ae0ccb598ac509713470d310768d184fee246a77fbe004941dc2"
+  },
+  {
+    "path": "HypersmoothProof/PlanarBlocks.lean",
+    "bytes": 7799,
+    "sha256": "89da46802d7aa63159e994986addf57f2e8a2ecf5694a146b5c0bc48b2125fe4"
+  },
+  {
+    "path": "HypersmoothProof/PlanarFibers.lean",
+    "bytes": 4312,
+    "sha256": "509ff643c7943bba7650f5c48048c5f479239585020dde145914cdff6cf4031b"
+  },
+  {
+    "path": "HypersmoothProof/PlanarFusion.lean",
+    "bytes": 4354,
+    "sha256": "301f3286f718c2dd2d46cf4fae845b378d4376b077e942989759d3445bdb0738"
+  },
+  {
+    "path": "HypersmoothProof/PlanarFusionStep.lean",
+    "bytes": 11509,
+    "sha256": "934d461c6a8d09f5240d5624f74c3346396c2b071390eb38b362250fde367e36"
+  },
+  {
+    "path": "HypersmoothProof/PlanarGeometry.lean",
+    "bytes": 4398,
+    "sha256": "34b5e097664fc3a557864d0a86dec70ba768c2b96e9eab0f09572ae0a6e7b188"
+  },
+  {
+    "path": "HypersmoothProof/PlanarObstruction.lean",
+    "bytes": 1727,
+    "sha256": "0e123a93b4d7c14f427cc4f5ff22c4bb934c740ccb07c03c7363428c22823337"
+  },
+  {
+    "path": "HypersmoothProof/PlanarParity.lean",
+    "bytes": 6219,
+    "sha256": "a07f36c0a6fa7bc60cd722eaa25221f6daa85f915183649a27b5f231fb0ee034"
+  },
+  {
+    "path": "HypersmoothProof/PlanarProper.lean",
+    "bytes": 3848,
+    "sha256": "1ea7ba4fd3254865a6676f3a23f50d3be946783feff6090cdf0a1bf53359a242"
+  },
+  {
+    "path": "HypersmoothProof/PlanarSelector.lean",
+    "bytes": 9889,
+    "sha256": "9ef77cc57b30788a93e28218406141f44cd03ca00375bc6be6cbaa445749ef3a"
+  },
+  {
+    "path": "HypersmoothProof/RamseyBasics.lean",
+    "bytes": 13027,
+    "sha256": "faf8288b50cc157a203d066f5fe0a68c5696b5188e2de9b4425d4ca81010af5f"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 11358,
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "path": "Prove2Me/Comparison_binaryProductToResidual.lean",
+    "bytes": 321376,
+    "sha256": "7407214cd79b7def7792271b588132a7c8ddbfc179382937bf90192aba01f859"
+  },
+  {
+    "path": "Prove2Me/Comparison_binaryProductToResidual.manifest.json",
+    "bytes": 40340,
+    "sha256": "82f11130b5b482d1b6bc32c387a21de6ef15cdf186cfbe3bd60e8023ff6ffe50"
+  },
+  {
+    "path": "Prove2Me/Comparison_cantorProductToBinary.lean",
+    "bytes": 176760,
+    "sha256": "1125d75e49c7c4180733b0cd46d714fcb60dafbda85be64a075ffa4c2554daff"
+  },
+  {
+    "path": "Prove2Me/Comparison_cantorProductToBinary.manifest.json",
+    "bytes": 23429,
+    "sha256": "2e2350b45a66ca70085e852e54a9a66c3ffbdb63599e7e0bce0fea83b902c8a0"
+  },
+  {
+    "path": "Prove2Me/Comparison_commonFutureBenchmarkBounds.lean",
+    "bytes": 96924,
+    "sha256": "ae2fed0a2c74b33e4457e8300b23a825af5a5a8259bd43151eeff488d5805f03"
+  },
+  {
+    "path": "Prove2Me/Comparison_commonFutureBenchmarkBounds.manifest.json",
+    "bytes": 11492,
+    "sha256": "bb9fe59dcc92e5163685eba09fc36234629047dbfdc67bbdb90598dcf60323a7"
+  },
+  {
+    "path": "Prove2Me/Comparison_finite_alphabet_separation.lean",
+    "bytes": 285914,
+    "sha256": "401e80ff61269e142f9b26660025cd97b6d8d336c56b9854e1ee34473bd119bd"
+  },
+  {
+    "path": "Prove2Me/Comparison_finite_alphabet_separation.manifest.json",
+    "bytes": 29940,
+    "sha256": "d35a0b91423acc56b37c1cf03919e4fbce4ab24b9048caa4ffff608414877d84"
+  },
+  {
+    "path": "Prove2Me/Comparison_freeReplacement.lean",
+    "bytes": 94003,
+    "sha256": "113f8eed1292eada49ac65e8829339542dad5931b3f4f5fb235e1687045e008a"
+  },
+  {
+    "path": "Prove2Me/Comparison_freeReplacement.manifest.json",
+    "bytes": 12087,
+    "sha256": "65efcfaaacb5fb1acdd3177fe923b51eaefa3722da587bceaa60cac7f5ae05fb"
+  },
+  {
+    "path": "Prove2Me/Comparison_fullShiftHierarchy.lean",
+    "bytes": 570056,
+    "sha256": "89f12bc80076ef3a343e2a8cc84acc72418b6ba65be1a1139b1405c303b7e101"
+  },
+  {
+    "path": "Prove2Me/Comparison_fullShiftHierarchy.manifest.json",
+    "bytes": 61522,
+    "sha256": "c04e18fe73bcb41a895c8f3faa383d9f961e2fd46775d774c93953ff46dd1f8f"
+  },
+  {
+    "path": "Prove2Me/Comparison_fullShiftHierarchy.reduced.lean",
+    "bytes": 400693,
+    "sha256": "5e7063e0d6781521f10f7d554f95fc11b51256f2dc6702724706c344d594808f"
+  },
+  {
+    "path": "Prove2Me/Comparison_hypersmooth_of_planar_observations.lean",
+    "bytes": 483904,
+    "sha256": "97b370736858b57fa6de300c9a1df881f725f9d4c81f25da655625efa5cb6576"
+  },
+  {
+    "path": "Prove2Me/Comparison_hypersmooth_of_planar_observations.manifest.json",
+    "bytes": 52383,
+    "sha256": "e968ca53d6d90837913e58868b7f0964b00e9d4ba3058ca7d606a5e19849b3f6"
+  },
+  {
+    "path": "Prove2Me/Comparison_missingPlaneReduction.lean",
+    "bytes": 125599,
+    "sha256": "99c549a75032568100a5dd3caea4cd73ddf755ebd13d1c6962e5bab49e78706c"
+  },
+  {
+    "path": "Prove2Me/Comparison_missingPlaneReduction.manifest.json",
+    "bytes": 14795,
+    "sha256": "20f674c1ec2cd67acc63b42521a806fe774bbbb1dadee6ddcaf3dba3d4385865"
+  },
+  {
+    "path": "Prove2Me/Comparison_periodRankReduction.lean",
+    "bytes": 93955,
+    "sha256": "7a5fe66b35b6a0c50aa1cfb301b05a497edef09b99dcc5f0f008984cdd782fa1"
+  },
+  {
+    "path": "Prove2Me/Comparison_periodRankReduction.manifest.json",
+    "bytes": 12131,
+    "sha256": "882b3668750edfb33a32dfcfe4b9fe5ddc5c40921304e5b1faa6588c8090a270"
+  },
+  {
+    "path": "Prove2Me/Comparison_quadrantOtherBenchmarks.lean",
+    "bytes": 356665,
+    "sha256": "1bf135cb52d78cf1600940f91f77a9e8a6126613e12966f226f96d18c7be5130"
+  },
+  {
+    "path": "Prove2Me/Comparison_quadrantOtherBenchmarks.manifest.json",
+    "bytes": 44559,
+    "sha256": "78785f52e628d923d3a4fe2b23a56768714cd674fb82ec6792d9fc39c754e65a"
+  },
+  {
+    "path": "Prove2Me/Comparison_residualDecompositionAndBounds.lean",
+    "bytes": 1225202,
+    "sha256": "66e9e5480867d6173d8e9330e7d97aa6f25eb63f9235b1cdce2354fc5ecfab82"
+  },
+  {
+    "path": "Prove2Me/Comparison_residualDecompositionAndBounds.manifest.json",
+    "bytes": 134390,
+    "sha256": "686b1e572051a19fe8e3e3ae13b5559d307f45da524730169033c2c8e2f3386b"
+  },
+  {
+    "path": "Prove2Me/Comparison_residualDecompositionAndBounds.reduced.lean",
+    "bytes": 388848,
+    "sha256": "627eb9bd0a901d3c304d657111d7698c2c28289b40f3161c9073a2b55594536c"
+  },
+  {
+    "path": "Prove2Me/Comparison_residualPolygonEmbedding.lean",
+    "bytes": 169769,
+    "sha256": "1eec22057195985fa28cd44597658cf21fffa2a38a44e643d2463bede58e3629"
+  },
+  {
+    "path": "Prove2Me/Comparison_residualPolygonEmbedding.manifest.json",
+    "bytes": 21814,
+    "sha256": "7ba4372bbabef9006966f955f982e4b7703fbcac3ba94acb6e1ff89138f7d500"
+  },
+  {
+    "path": "Prove2Me/Comparison_shiftBenchmarkComparisons.lean",
+    "bytes": 1225371,
+    "sha256": "6b9af08d2456bd63c065c4697d8a88d6fc2e12d995b5b57f8c4aeac0b0fdade6"
+  },
+  {
+    "path": "Prove2Me/Comparison_shiftBenchmarkComparisons.manifest.json",
+    "bytes": 134579,
+    "sha256": "e2b9931c762ebc48c1954d7d57f31650d6fbaacae42b590078d4f24fde6563d0"
+  },
+  {
+    "path": "Prove2Me/Comparison_shiftBenchmarkComparisons.reduced.lean",
+    "bytes": 253946,
+    "sha256": "8ddcb86856105386a441a201e3dc53b35200a1fe0c625f414ee596e1296036df"
+  },
+  {
+    "path": "Prove2Me/Comparison_stabilize_displacements.lean",
+    "bytes": 172824,
+    "sha256": "7ef051f49696d451925741f426a57d8921208d3fa8f073a235c9751b08295fc1"
+  },
+  {
+    "path": "Prove2Me/Comparison_stabilize_displacements.manifest.json",
+    "bytes": 16577,
+    "sha256": "9692caacc09a4a498161e6aaa52e3514d1db05dbf9ee12d8fe233e359a9308a3"
+  },
+  {
+    "path": "Prove2Me/Comparison_stabilized_displacements_rank.lean",
+    "bytes": 157534,
+    "sha256": "812001bb8791efee461205c2d24ef3ef7a7402bf69054a8b0fb98fa2420a41be"
+  },
+  {
+    "path": "Prove2Me/Comparison_stabilized_displacements_rank.manifest.json",
+    "bytes": 16231,
+    "sha256": "faf9f71f93f29220793e6529d61026facfd2e4aa63a7dc9f64a888245dec0d50"
+  },
+  {
+    "path": "Prove2Me/TheoremA.lean",
+    "bytes": 113867,
+    "sha256": "2695e590962263e7fb78c5ddb7f5e1d28785509f3ed7eff665175a6bd93cab33"
+  },
+  {
+    "path": "Prove2Me/TheoremA.manifest.json",
+    "bytes": 14791,
+    "sha256": "2355363296d7417c3c1f00e8d3618cf754524bffd6f019fb9b8bc89296506e7c"
+  },
+  {
+    "path": "Prove2Me/TheoremB.lean",
+    "bytes": 113199,
+    "sha256": "478f452a628dc941084d2c397c947ff464f786130cad6bb92e50065b62ce6afe"
+  },
+  {
+    "path": "Prove2Me/TheoremB.manifest.json",
+    "bytes": 14451,
+    "sha256": "cc80734f89a3c967fb794e5da18348ee8850fa07b2346f5a1cd2aec940771956"
+  },
+  {
+    "path": "Prove2Me/verification.json",
+    "bytes": 13298,
+    "sha256": "908cc6dd51504cd3a83e0835a171b6f9540a2db6bfd26f3a0a2619f7c8c6ac7b"
+  },
+  {
+    "path": "README.md",
+    "bytes": 2087,
+    "sha256": "862706c5ac5a9a0004e481bec0008a429cbd72c6ef5bd10ed024ada6fdba65d0"
+  },
+  {
+    "path": "Solutions/ComparisonBinaryProduct.lean",
+    "bytes": 3621,
+    "sha256": "06e74c573673cc282492ae705a54591be712a68f456a9817493f126ce62e466a"
+  },
+  {
+    "path": "Solutions/ComparisonCantorProduct.lean",
+    "bytes": 2668,
+    "sha256": "b5c74ac3d9f536a476d70b02c85b1a826cb4ff8aa789898ec143060b96582be0"
+  },
+  {
+    "path": "Solutions/ComparisonFinalBenchmarks.lean",
+    "bytes": 1632,
+    "sha256": "5caef3e48db9d2bf2fcefa39c7a9ad54afd1ed890ad95288d54084ef5b850ad1"
+  },
+  {
+    "path": "Solutions/ComparisonFiniteAlphabet.lean",
+    "bytes": 601,
+    "sha256": "a9ee445b8185e9ca579379ec3304fc93085d2460e88251fa4d189cd450a64bf9"
+  },
+  {
+    "path": "Solutions/ComparisonFullShift.lean",
+    "bytes": 1115,
+    "sha256": "71e1faa8e679521451ef6d8aa7d5d7a405e0d91b469fd60eeee0383a93187a34"
+  },
+  {
+    "path": "Solutions/ComparisonMissingPlane.lean",
+    "bytes": 950,
+    "sha256": "2b22197eda5aca89844fd00c3578de62153f606bc3d2c42d727e714f1fe70b38"
+  },
+  {
+    "path": "Solutions/ComparisonOtherBenchmarks.lean",
+    "bytes": 7065,
+    "sha256": "fe72fee22f10b7c7de56bff7b80bf85451ec77d9c3f12284c267ff1abd8e69f3"
+  },
+  {
+    "path": "Solutions/ComparisonPeriods.lean",
+    "bytes": 649,
+    "sha256": "d2084ac35612830847a75d95a52d22a7dea3dc7c43f0795896b341596bafde7e"
+  },
+  {
+    "path": "Solutions/ComparisonPlanarObservations.lean",
+    "bytes": 1729,
+    "sha256": "9faf4b6f04c1f977c8d74c0e562300751561a285ed810146aeee3a223fcca471"
+  },
+  {
+    "path": "Solutions/ComparisonPolygon.lean",
+    "bytes": 2584,
+    "sha256": "12f13eb35b3ce37f9a662f69b70570c7bb660dd8233c07513ac123d6878b8376"
+  },
+  {
+    "path": "Solutions/ComparisonSlideRank.lean",
+    "bytes": 1081,
+    "sha256": "08f333241a4c86d9c4a9d0fd3a240a6432277c61672fe104261d8aca7861651a"
+  },
+  {
+    "path": "Solutions/ComparisonStabilize.lean",
+    "bytes": 816,
+    "sha256": "66b16355b83b2f4e4759bd533d768b9819afc416d77cb48cf3eaac73be051210"
+  },
+  {
+    "path": "Solutions/TheoremA.lean",
+    "bytes": 675,
+    "sha256": "987a434d9a62436f9d5efe68f81717032d901e4d402e17743dd4f5c326ed4ed9"
+  },
+  {
+    "path": "Solutions/TheoremB.lean",
+    "bytes": 341,
+    "sha256": "aee6266a58c496449bf4b18a6b413038e295501e30583d5cab4e70ecf46dc99d"
+  },
+  {
+    "path": "docs/counterexamples-to-hypersmoothness-comparisons.tex",
+    "bytes": 109599,
+    "sha256": "a83c13a3538b05982d91af4711e5f620bd38c3c00ae82b3588c538f47f6d2ad0"
+  },
+  {
+    "path": "docs/counterexamples-to-hypersmoothness.tex",
+    "bytes": 20180,
+    "sha256": "03093bc96808d915a59451a3d40499e92916b9ae136e5309dcc9065b86a4a603"
+  },
+  {
+    "path": "docs/explanation-binaryProductToResidual.md",
+    "bytes": 911,
+    "sha256": "f2a07ccc369abca0a15c6a111ad5a05b9d9bfce33860dd620ca270dc7e6ac7ee"
+  },
+  {
+    "path": "docs/explanation-cantorProductToBinary.md",
+    "bytes": 847,
+    "sha256": "41f87dcb0dcc7c14409857458eb3e5bc3b46dc1269dbf08013fec30f4d297c80"
+  },
+  {
+    "path": "docs/explanation-cantorToCountableCollapse.md",
+    "bytes": 724,
+    "sha256": "83c02ba08abedf89f12f7bfef7fcee672393f53461100f02c6ab829a69689a75"
+  },
+  {
+    "path": "docs/explanation-commonFutureBenchmarkBounds.md",
+    "bytes": 1801,
+    "sha256": "8e465f0b3cb293a4254ebc5f888ea11aba64c5dfb532a9f1407e2cffdcaadb11"
+  },
+  {
+    "path": "docs/explanation-finite_alphabet_separation.md",
+    "bytes": 745,
+    "sha256": "9a9b860233ba15fa8f3aabd4287a80185840fc7ca5f168b27a3dde0e0f23f809"
+  },
+  {
+    "path": "docs/explanation-freeReplacement.md",
+    "bytes": 992,
+    "sha256": "6814804a4d683194b27be529e8661a6145ac9474a667466034a7bd3501e2078d"
+  },
+  {
+    "path": "docs/explanation-fullShiftHierarchy.md",
+    "bytes": 1267,
+    "sha256": "ef31cc9b3bb97b423a937b08f713411b8cf923b927f86f891470ea460ed149ed"
+  },
+  {
+    "path": "docs/explanation-hypersmooth_of_planar_observations.md",
+    "bytes": 1203,
+    "sha256": "d568da284b2e8f9f0984aa1365ecfb6553677a5ae79c53d70864b3e47d944462"
+  },
+  {
+    "path": "docs/explanation-missingPlaneReduction.md",
+    "bytes": 682,
+    "sha256": "23479ceae1c21ca01ad0503606cd3d56de680db92029e00b9dd790a7b80bd160"
+  },
+  {
+    "path": "docs/explanation-parametrizedRamseyReading.md",
+    "bytes": 782,
+    "sha256": "261891adea66c6dd1ff888d3864982fc0d83993bf88bbffdb6f91d6b01f5fa5c"
+  },
+  {
+    "path": "docs/explanation-periodRankReduction.md",
+    "bytes": 1222,
+    "sha256": "bd1a7b1422a8d035530da6991e793e3e375117d4e1d5f8500acb781eb17a11a3"
+  },
+  {
+    "path": "docs/explanation-quadrantOtherBenchmarks.md",
+    "bytes": 1369,
+    "sha256": "f1fe405b534a1546184f747cf5db30f401408a317af33abf59fa863fa9eb9428"
+  },
+  {
+    "path": "docs/explanation-residualDecompositionAndBounds.md",
+    "bytes": 1212,
+    "sha256": "daa56e8324c06243f7e0e0874ea8238637a5d2c87382b3d01bd2169bf9af2723"
+  },
+  {
+    "path": "docs/explanation-residualPolygonEmbedding.md",
+    "bytes": 923,
+    "sha256": "989e8641e8712f001915fa61f6e5f7005d15fc0b20d6fea616800f97d407b378"
+  },
+  {
+    "path": "docs/explanation-shiftBenchmarkComparisons.md",
+    "bytes": 1198,
+    "sha256": "61ea4556592ad598f245ee85810e79fbb969916bced5a4e9b9db0ef56ce255f2"
+  },
+  {
+    "path": "docs/explanation-stabilize_displacements.md",
+    "bytes": 1060,
+    "sha256": "b0409b68b6ab886779f44854f44354daa970ccbb4bf8bc4e0601052544bf9bf6"
+  },
+  {
+    "path": "docs/explanation-stabilized_displacements_rank.md",
+    "bytes": 746,
+    "sha256": "b10b02ece4a2cae91e971ad7226d34cd481ceb90cdd31ff47a3fe6f9a8cecaa5"
+  },
+  {
+    "path": "docs/explanation-theoremA.md",
+    "bytes": 2955,
+    "sha256": "7a388a3f35b427e6fdd92ee329afbf05af645b929707f44497c4a64c629f0bed"
+  },
+  {
+    "path": "docs/explanation-theoremB.md",
+    "bytes": 1668,
+    "sha256": "59900cf955db5a284fc941bdfedaf7c8a6ae744540be3c9a43f1591ff76f0dd0"
+  },
+  {
+    "path": "docs/mission-description.md",
+    "bytes": 2968,
+    "sha256": "3218222e408bbb668310f92e1bdd8053f75525e3f2d1a9af1b2513eb3451f44b"
+  },
+  {
+    "path": "docs/prove2me-targets.json",
+    "bytes": 1571,
+    "sha256": "2318776a3898940a3dd8f97c70cfc81285d8a4b76370841d61053edab37962da"
+  },
+  {
+    "path": "docs/ramsey-and-fusion.md",
+    "bytes": 5032,
+    "sha256": "4eb8c7a1e34655e286161d653ef8e5b3588f32e7ab6b55e538cb10df451ea085"
+  },
+  {
+    "path": "docs/readback-shifts.md",
+    "bytes": 5888,
+    "sha256": "6ee29df66183505263659887e8fcd2b1e625a23c04c1387081fe173b4b0e0c38"
+  },
+  {
+    "path": "docs/readback-smooth.md",
+    "bytes": 1410,
+    "sha256": "fb4cd4eaf61a0b23688cd6ba16047bba93eb6d723bc925ecac1f0282959c4102"
+  },
+  {
+    "path": "docs/readback-theoremA.md",
+    "bytes": 1296,
+    "sha256": "cbe9c5e949255cde7e2d8d1def78a9e7b53fd90f24848fddb3413e9d16952577"
+  },
+  {
+    "path": "docs/readback-theoremB.md",
+    "bytes": 1056,
+    "sha256": "481e242398cfdf1691b9bfc8813cb97b6278fb45e0fba5809288e0222f2c156e"
+  },
+  {
+    "path": "lake-manifest.json",
+    "bytes": 3665,
+    "sha256": "0dcc404151aab04dbca3649f63b8e5463039dba96a75139abe7bdab3f713442d"
+  },
+  {
+    "path": "lakefile.lean",
+    "bytes": 411,
+    "sha256": "e9d709efa446a08279cb89844cd9dca17c76c9104ff4025381602bcfc84b1dd3"
+  },
+  {
+    "path": "lean-toolchain",
+    "bytes": 25,
+    "sha256": "54727eec5cba149c18842e6deb5c41b369d66455c93ce135d7d5347c782b2325"
+  },
+  {
+    "path": "metadata/comparisons/live-proof-targets.json",
+    "bytes": 32562,
+    "sha256": "057854884fba4f0c69830d645c732dd4c23ece310ec52d7f3a55509eed90162a"
+  },
+  {
+    "path": "scripts/Audit.lean",
+    "bytes": 1858,
+    "sha256": "8e626f957ae390ca4a49d341d6564dd10e770a9165240c06f27f40801fe0d696"
+  },
+  {
+    "path": "scripts/audit_obstruction.lean",
+    "bytes": 267,
+    "sha256": "c0eb0a5c5d4af7989757675776df8ca925168034d4c315c5574e7d96c6c43295"
+  },
+  {
+    "path": "scripts/extract_module_info.lean",
+    "bytes": 2011,
+    "sha256": "3e01678a3497598f17e56c33fff0a377a47181bf3acdbcaa80ec38a2206ebb25"
+  },
+  {
+    "path": "scripts/package_release.py",
+    "bytes": 8825,
+    "sha256": "38af40ed4e2f65e318d3002c9603768e9e5bbc33cfc95429914c8fb8543ad56a"
+  },
+  {
+    "path": "scripts/prepare_upload.py",
+    "bytes": 15963,
+    "sha256": "15fc1fcfb0f6a7082414257782c0d3c6d329a7ed144677b5fd659a4509cc5657"
+  }
+]
