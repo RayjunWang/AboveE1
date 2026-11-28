@@ -1,0 +1,544 @@
+{
+  "target_key": "missingPlaneReduction",
+  "target_id": "e7e11402-d2bc-427a-ab7f-08b868a192c4",
+  "target_name": "HypersmoothCounterexamples.Comparisons.missingPlaneReduction",
+  "root_module": "Solutions.ComparisonMissingPlane",
+  "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "solution": "Prove2Me/Comparison_missingPlaneReduction.lean",
+  "sha256": "99c549a75032568100a5dd3caea4cd73ddf755ebd13d1c6962e5bab49e78706c",
+  "bytes": 125599,
+  "modules": [
+    {
+      "module": "ComparisonProof.PeriodsBasic",
+      "path": "ComparisonProof/PeriodsBasic.lean",
+      "source_sha256": "64f5d7f5d50cc03e21b94342ba150dcbbddd937ff92cabf5dad8da47673f11ed",
+      "source_bytes": 7575,
+      "retained_body_sha256": "3721700d798c550bb212fde7a07e6d69909e7c85d92e9cba71ebfb256a65243a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 81
+        },
+        {
+          "start": 82,
+          "stop": 124
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 81
+        },
+        {
+          "start": 82,
+          "stop": 124
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsRational",
+      "path": "ComparisonProof/PeriodsRational.lean",
+      "source_sha256": "fcbc73becca6f41d1b1a666adce284f6255ca8f07b3f151928bd3f8dab609f0e",
+      "source_bytes": 6995,
+      "retained_body_sha256": "d2d2a445fcda3607323ac1a03b2e8278dede1aed2a4f863af1fa0fc8fa6c05b0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 74
+        },
+        {
+          "start": 75,
+          "stop": 121
+        },
+        {
+          "start": 122,
+          "stop": 163
+        },
+        {
+          "start": 164,
+          "stop": 205
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 74
+        },
+        {
+          "start": 75,
+          "stop": 121
+        },
+        {
+          "start": 122,
+          "stop": 163
+        },
+        {
+          "start": 164,
+          "stop": 205
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.Foundations",
+      "path": "HypersmoothProof/Foundations.lean",
+      "source_sha256": "c16a03b70792cedfca86efd885661f9878ca2a74f8d05210193af97699ae1e42",
+      "source_bytes": 1629,
+      "retained_body_sha256": "471c96ea6602ceb59ca4b771ac3639272ceca6fbe3b04cd220e9dfef443995a9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.Core",
+      "path": "ComparisonProof/Core.lean",
+      "source_sha256": "cc8fec52067773b7faab7d88d8754f7c0f988ca9144a072e80cd1049d5aef951",
+      "source_bytes": 6258,
+      "retained_body_sha256": "77057be8bf6139d1d54abe096b2c61a805a4d34fc23050920852a422d12d8fec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 83
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 83
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.LatticeBasics",
+      "path": "ComparisonProof/LatticeBasics.lean",
+      "source_sha256": "6bc2b33d899697fba3a70272bb630e1d931f769e172b7c1229ec39fd3ec2c192",
+      "source_bytes": 7509,
+      "retained_body_sha256": "a0c3d3aed77c6d85e7eb4127ad7934876635108692de7e52758c50f857e8e48b",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 109
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 109
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarks",
+      "path": "ComparisonProof/PeriodsMarks.lean",
+      "source_sha256": "96e7da646b7664a802da797965c9e04fd4cee40ce2c65b034574816fe02bd8fd",
+      "source_bytes": 7421,
+      "retained_body_sha256": "0ff6673a462ff6a67df348abfa89e028df06405017138c515dd0c6005193ab43",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsCrop",
+      "path": "ComparisonProof/PeriodsCrop.lean",
+      "source_sha256": "ed1d88248d284fbcf9da1f69ba46582bf7a76bae61afb6b2c31a2834ac388e85",
+      "source_bytes": 7780,
+      "retained_body_sha256": "e0a4fd6515f22d81f6cc8d804a11d2a5aa6783ace6fda1277231c82105dcfe58",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 71
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 71
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsLatticeBasis",
+      "path": "ComparisonProof/PeriodsLatticeBasis.lean",
+      "source_sha256": "3a2118033f79951e6ad97bc9dde43a9ce2fd46c95e7edc7284fdee5682b9aed6",
+      "source_bytes": 9601,
+      "retained_body_sha256": "ed743522227fd4857a8bf7800385acf57d44b9eb25cef9b7e33ebd4356f0a4de",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 132
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 132
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsExpansion",
+      "path": "ComparisonProof/PeriodsExpansion.lean",
+      "source_sha256": "799f08fe3441d0bd150e53638042615b01550fd29d2d58dbe67b9955a2daf933",
+      "source_bytes": 8865,
+      "retained_body_sha256": "7a2f61e9d9a569f04632d19d9443cf30a4620b042c6398d7b6c851844a7f7067",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsHyperplane",
+      "path": "ComparisonProof/PeriodsHyperplane.lean",
+      "source_sha256": "a41d095afd9e668730ef9024cab632963efebeb56936a52d25170ae6ae3eb0e2",
+      "source_bytes": 5680,
+      "retained_body_sha256": "40395b5a0bc43a3dc8b7b5e47376250044cd409dc623e561b8e6191a9a3655bc",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 91
+        },
+        {
+          "start": 92,
+          "stop": 142
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 91
+        },
+        {
+          "start": 92,
+          "stop": 142
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarkedSelection",
+      "path": "ComparisonProof/PeriodsMarkedSelection.lean",
+      "source_sha256": "fad182330de22081df71cac109d931bf1547dd273896c5a3b423902e920dec81",
+      "source_bytes": 8540,
+      "retained_body_sha256": "e3faa4a4ae7c847a0b7f0cccc393f97d8dfb3d33c473f8301eb54502c3e228ad",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 80
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 80
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsPadding",
+      "path": "ComparisonProof/PeriodsPadding.lean",
+      "source_sha256": "85dc96882e3f5ed112c12f0d5489aed4461ccd9a5431a8f5e40de689d427769e",
+      "source_bytes": 6342,
+      "retained_body_sha256": "49c219b6e890f2f2319bc720097952e5326854c5a98492506993e520188f2c86",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 88
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 88
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarkedBounds",
+      "path": "ComparisonProof/PeriodsMarkedBounds.lean",
+      "source_sha256": "ae003da469ef9e8bc5b1ce3bd517c015bcc3968c0c5e86bb71b5e01b4a4e1d5b",
+      "source_bytes": 9327,
+      "retained_body_sha256": "2dd49faad784ff9ed4b24aacafec86278c043998b78206ec793becf955a421f1",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 121
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 121
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarkedFinite",
+      "path": "ComparisonProof/PeriodsMarkedFinite.lean",
+      "source_sha256": "551eef382ef4c66de5285ea9cbc9120e982b325c656cc4d35f2b91ce0b5ca92a",
+      "source_bytes": 6780,
+      "retained_body_sha256": "b90dd607aaa2c1e54b1900ca19953e04bef72f9e654798f4aaaae9b1b77cc130",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 83
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 83
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarkedArithmetic",
+      "path": "ComparisonProof/PeriodsMarkedArithmetic.lean",
+      "source_sha256": "7ef75a13e7d299ad564b81267e53058741544a9404f5e41374a42990a548af04",
+      "source_bytes": 8571,
+      "retained_body_sha256": "58cebb1feeaf511b1365556f9cbcfe1c7257bf37b71607dcb10db2638280ecbb",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMissing",
+      "path": "ComparisonProof/PeriodsMissing.lean",
+      "source_sha256": "c9bb9813e5b593b1aa9fabe17a5d2573751ef5eb4cee9c6dc1889c7440c26ee9",
+      "source_bytes": 11713,
+      "retained_body_sha256": "8d400fcf3de1c312e05aea3d0dc20613c10ef957e8f4f4d96bfa89c24d3b3f4f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonMissingPlane",
+      "path": "Solutions/ComparisonMissingPlane.lean",
+      "source_sha256": "2b22197eda5aca89844fd00c3578de62153f606bc3d2c42d727e714f1fe70b38",
+      "source_bytes": 950,
+      "retained_body_sha256": "0082291ac8934b0560070073551191f725af9eaf054075cf62c6ac74a1cc7265",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ]
+    }
+  ],
+  "imports": [
+    "Definitions.Def_Hypersmooth20261125",
+    "Definitions.Def_QuadrantResidual20261127",
+    "Mathlib.Algebra.BigOperators.Pi",
+    "Mathlib.Algebra.Module.PID",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Data.DFinsupp.WellFounded",
+    "Mathlib.Data.Int.LeastGreatest",
+    "Mathlib.GroupTheory.FiniteAbelian.Basic",
+    "Mathlib.GroupTheory.OrderOfElement",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dimension.Localization",
+    "Mathlib.LinearAlgebra.Dimension.RankNullity",
+    "Mathlib.LinearAlgebra.Dimension.StrongRankCondition",
+    "Mathlib.LinearAlgebra.Isomorphisms",
+    "Mathlib.Order.WellFoundedSet",
+    "Mathlib.RingTheory.Noetherian.Basic",
+    "Mathlib.Tactic.Ring"
+  ],
+  "published_preamble": "import Definitions.Def_QuadrantResidual20261127\nset_option autoImplicit false\nopen HypersmoothCounterexamples\nopen HypersmoothCounterexamples.Comparisons\nopen Filter",
+  "published_formal_statement": "theorem HypersmoothCounterexamples.Comparisons.missingPlaneReduction\n    (D : \u2115) (hD : 2 \u2264 D) (X : Type*) [MeasurableSpace X] [StandardBorelSpace X]\n    [AddAction (Quadrant D) X] (hT : \u2200 a : Quadrant D, Measurable (fun x : X => a +\u1d65 x))\n    (hfree : \u2200 x : X, Function.Injective (fun a : Quadrant D => a +\u1d65 x))\n    (M : X \u2192 Set (Quadrant D)) (hBorel : \u2200 u, MeasurableSet {x | u \u2208 M x})\n    (hCov : \u2200 (a : Quadrant D) x, M (a +\u1d65 x) = {u | a + u \u2208 M x})\n    (L : Fin D \u2192 \u2124) (hL : TwoSidedNormal L) :\n    BorelReducible\n      (fun x y : {x : X // IsCofinal (M x) \u2227\n        \u2200 m : \u2124, \u00ac IsCofinal {u \u2208 M x | NormalValue L (fun i => (u i : \u2124)) = m}} =>\n        ActionRel (d := D) x.val y.val)\n      (ShiftRel (D - 1) Cantor) := by sorry",
+  "only_source_edits": "Lean-parsed import spans replaced by spaces; complete bodies retained",
+  "local_compile_seconds": 12.3,
+  "typecheck_seconds": 8.7,
+  "exact_target_type": true,
+  "standard_axioms_only": true,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiled_sha256": "99c549a75032568100a5dd3caea4cd73ddf755ebd13d1c6962e5bab49e78706c"
+}

@@ -1,0 +1,602 @@
+{
+  "target_key": "stabilized_displacements_rank",
+  "target_id": "493db22f-d393-4417-aff7-cf484d9b0297",
+  "target_name": "HypersmoothCounterexamples.Comparisons.stabilized_displacements_rank",
+  "root_module": "Solutions.ComparisonSlideRank",
+  "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "solution": "Prove2Me/Comparison_stabilized_displacements_rank.lean",
+  "sha256": "812001bb8791efee461205c2d24ef3ef7a7402bf69054a8b0fb98fa2420a41be",
+  "bytes": 157534,
+  "modules": [
+    {
+      "module": "HypersmoothProof.PlanarGeometry",
+      "path": "HypersmoothProof/PlanarGeometry.lean",
+      "source_sha256": "34b5e097664fc3a557864d0a86dec70ba768c2b96e9eab0f09572ae0a6e7b188",
+      "source_bytes": 4398,
+      "retained_body_sha256": "cf0c508850cd87d54d9cff1078524218823b96e117bcbdf09e103033e96c2cec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTester",
+      "path": "ComparisonProof/SlidesTester.lean",
+      "source_sha256": "9cf538ddf4c47dca1a0500e21899421c9c03ea8061b40e8070c2cdb776f17552",
+      "source_bytes": 7277,
+      "retained_body_sha256": "9c6f70833263d489bdb31866a7e42f1394cf1b2a4ca14bcfd1611ad7ff37c102",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 158
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 158
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.RamseyBasics",
+      "path": "HypersmoothProof/RamseyBasics.lean",
+      "source_sha256": "faf8288b50cc157a203d066f5fe0a68c5696b5188e2de9b4425d4ca81010af5f",
+      "source_bytes": 13027,
+      "retained_body_sha256": "fd4da63071488dc62b4f07b97f7390e83d3893413d732d771d0468dd51f5450e",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 115
+        },
+        {
+          "start": 116,
+          "stop": 151
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 115
+        },
+        {
+          "start": 116,
+          "stop": 151
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.GalvinPrikry",
+      "path": "HypersmoothProof/GalvinPrikry.lean",
+      "source_sha256": "318f4ead9baa5553e64f62ead76e94accd31680ef9252a6b0ec84898476e1271",
+      "source_bytes": 16071,
+      "retained_body_sha256": "d43fb0f12b6589339498259f372b89acc175c470c8076f30ea8f2c78defa408f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.Overlap",
+      "path": "HypersmoothProof/Overlap.lean",
+      "source_sha256": "0a49427e8b3697a287685cd932e5ed85aeb3c903d1ff17206a8380a76aeee569",
+      "source_bytes": 13816,
+      "retained_body_sha256": "e19af0753eae0bc910f6561d590f8ee1a1d363708482a68141004a90052b10f0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 63
+        },
+        {
+          "start": 64,
+          "stop": 94
+        },
+        {
+          "start": 95,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 177
+        },
+        {
+          "start": 178,
+          "stop": 215
+        },
+        {
+          "start": 216,
+          "stop": 258
+        },
+        {
+          "start": 259,
+          "stop": 299
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 63
+        },
+        {
+          "start": 64,
+          "stop": 94
+        },
+        {
+          "start": 95,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 177
+        },
+        {
+          "start": 178,
+          "stop": 215
+        },
+        {
+          "start": 216,
+          "stop": 258
+        },
+        {
+          "start": 259,
+          "stop": 299
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarBlocks",
+      "path": "HypersmoothProof/PlanarBlocks.lean",
+      "source_sha256": "89da46802d7aa63159e994986addf57f2e8a2ecf5694a146b5c0bc48b2125fe4",
+      "source_bytes": 7799,
+      "retained_body_sha256": "640b17291e41f4bbd1024637d1887e63558e8f79746f0a437528a2fb3a2ee7ba",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 107
+        },
+        {
+          "start": 108,
+          "stop": 151
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 107
+        },
+        {
+          "start": 108,
+          "stop": 151
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesBoxes",
+      "path": "ComparisonProof/SlidesBoxes.lean",
+      "source_sha256": "ac96b39d0015dfd3fec11ec4c2ab07d6772aff4c952963607ac402843cff6c67",
+      "source_bytes": 7909,
+      "retained_body_sha256": "78f782e505b5ecb907694623cc82de5df561f7a091a0b1c7142b8ab7472b7466",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 104
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 104
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesWords",
+      "path": "ComparisonProof/SlidesWords.lean",
+      "source_sha256": "9c0c7cc5ef6184a4617715c2a2e71302e626fed2c90e56bc7128522d6c80b265",
+      "source_bytes": 7030,
+      "retained_body_sha256": "924ebc04f4469d8ff7c4bae0a28e06f45490c50e3006e842839b4ab0ef017751",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesRankWindow",
+      "path": "ComparisonProof/SlidesRankWindow.lean",
+      "source_sha256": "e1740b5d0335ed5d20ee6ee703a30605f0ece73ecb226be3c661f2a1656cb399",
+      "source_bytes": 7145,
+      "retained_body_sha256": "c94d9ca0833592621d419422507abbab4becd169c83e74b1f16a0d4f470e5d31",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesPaddedWalk",
+      "path": "ComparisonProof/SlidesPaddedWalk.lean",
+      "source_sha256": "f4665690e23f113c2610de0ab3587ca5c451f6030d9e21d10cba55bf23b0693d",
+      "source_bytes": 9874,
+      "retained_body_sha256": "d392590de0413b6b16e1dca695eb620eb8a61ab1210ee45f69fff52c17250bec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesPairs",
+      "path": "ComparisonProof/SlidesPairs.lean",
+      "source_sha256": "326493ccdbe4925ec1421c8d5e3f56a921575e4f4d638561ebedab6744640b9d",
+      "source_bytes": 6520,
+      "retained_body_sha256": "3b3aec8411f66fa475b31ae5edcf736a985a9275ebca0414817cf4c4e924bbff",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesCorridorLabels",
+      "path": "ComparisonProof/SlidesCorridorLabels.lean",
+      "source_sha256": "2d3b27533b3561b4b3317b2bd8ff2c473c83f8762f7247faf97efe7b7bf5d4a7",
+      "source_bytes": 6933,
+      "retained_body_sha256": "e26e0746260b5a8f726b8b7379e0d896c6a4f03683d922879d07a3e34efb0f33",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 74
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 74
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesCorridorShell",
+      "path": "ComparisonProof/SlidesCorridorShell.lean",
+      "source_sha256": "2da051f66cc8eb821ae00e79d89156b751e2c43618e3d64d1395a338cbcbdd21",
+      "source_bytes": 9413,
+      "retained_body_sha256": "563ecf668c31d366b9d870726caef562f6e491056d895d3442a1073a312f4ea9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTailData",
+      "path": "ComparisonProof/SlidesTailData.lean",
+      "source_sha256": "b5d37a5aabb8b5b8889151ff0a268633ebde170886f74a5e043063a3bb8b9487",
+      "source_bytes": 6031,
+      "retained_body_sha256": "8e6fb9392e2fa7d92bf218338042875b2e62fb29879dc77da994bf3bebd0a520",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesRank",
+      "path": "ComparisonProof/SlidesRank.lean",
+      "source_sha256": "61d7d8a9aa8834b82fdf7cf11971433602bccb9850119f329c1023cef5f919c9",
+      "source_bytes": 5493,
+      "retained_body_sha256": "7fe50c1892510174abdfc711ba5561ebaab3999665457a17466e3b0314fa53b6",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 88
+        },
+        {
+          "start": 89,
+          "stop": 141
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 88
+        },
+        {
+          "start": 89,
+          "stop": 141
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTransportUnits",
+      "path": "ComparisonProof/SlidesTransportUnits.lean",
+      "source_sha256": "4878b2f1814de98df0a3e47d6cb4814dff80a7c7fc1b2aa202eb27bf1cb3e8f0",
+      "source_bytes": 6166,
+      "retained_body_sha256": "ee304d8282f93c2b48b97412f7c982722bbcbc8729ed1726c2f3b43171e73b79",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 71
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 71
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTransportMacro",
+      "path": "ComparisonProof/SlidesTransportMacro.lean",
+      "source_sha256": "b1adec238520d9769c5a19f38803ce55c94995b25a5e96906009b5b32a149e9a",
+      "source_bytes": 11037,
+      "retained_body_sha256": "bc32180ccae842e3e5f23534ae582d6dc61a470a70310bdc431467a20ed3764c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTransport",
+      "path": "ComparisonProof/SlidesTransport.lean",
+      "source_sha256": "dc8a1b9cc7152687525bf8a074be7d707101aa81c92d5fe23d998418681d9d6b",
+      "source_bytes": 6262,
+      "retained_body_sha256": "5078b3ac5a018f8edf49397894d94cbf122324612c2210be62a31c097f736521",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonSlideRank",
+      "path": "Solutions/ComparisonSlideRank.lean",
+      "source_sha256": "08f333241a4c86d9c4a9d0fd3a240a6432277c61672fe104261d8aca7861651a",
+      "source_bytes": 1081,
+      "retained_body_sha256": "00bf1558bf7566ef59215314cd3aabe2a8c7064bed15d7e6d5b9f0180d7406f8",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ]
+    }
+  ],
+  "imports": [
+    "Definitions.Def_QuadrantShifts20261125",
+    "Definitions.Def_QuadrantSlides20261127",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.List.Basic",
+    "Mathlib.Data.Finset.Image",
+    "Mathlib.Data.Finset.Max",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Data.Fintype.Pi",
+    "Mathlib.Data.Int.Basic",
+    "Mathlib.Data.Nat.Nth",
+    "Mathlib.Data.Set.Finite.Lemmas",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.Logic.Encodable.Pi",
+    "Mathlib.Order.Interval.Finset.Basic",
+    "Mathlib.Order.Interval.Finset.Nat",
+    "Mathlib.Topology.Compactness.Compact",
+    "Mathlib.Topology.MetricSpace.PiNat"
+  ],
+  "published_preamble": "import Definitions.Def_QuadrantSlides20261127\nset_option autoImplicit false\nuniverse u\nopen HypersmoothCounterexamples HypersmoothCounterexamples.Comparisons",
+  "published_formal_statement": "theorem HypersmoothCounterexamples.Comparisons.stabilized_displacements_rank (k D : \u2115) (hk : 1 \u2264 k)\n    (A : Type u) [MeasurableSpace A] [StandardBorelSpace A]\n    (f : TesterSpace k \u2192 Quadrant D \u2192 A) (hf : Measurable f)\n    (hReduces : \u2200 x y, TesterRel k x y \u2194 ShiftRel D A (f x) (f y))\n    (code : A \u2192 Cantor) (hCode : Measurable code) (hInjective : Function.Injective code)\n    (b Q K : \u2115 \u2192 \u2115) (hBounds : slideBounds b K) (hChoices : nonnegativeChoicesFit D k K)\n    (I : SlideAlphabets k) (head : TesterSpace k) (N : \u2115) (a a' : Fin k \u2192 Quadrant D)\n    (hStabilized : SlideStabilization f code b Q I head N a a') :\n    let T := slideMatrix a a'\n    Function.Injective (slideMatReal T) \u2227\n      (\u2200 v \u2208 Set.range (slideMatReal T), (\u2200 i, 0 \u2264 v i) \u2192 v = 0) \u2227\n      k \u2264 D - 1 := by sorry",
+  "only_source_edits": "Lean-parsed import spans replaced by spaces; complete bodies retained",
+  "local_compile_seconds": 14.72,
+  "typecheck_seconds": 7.88,
+  "exact_target_type": true,
+  "standard_axioms_only": true,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiled_sha256": "812001bb8791efee461205c2d24ef3ef7a7402bf69054a8b0fb98fa2420a41be"
+}

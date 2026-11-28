@@ -1,0 +1,577 @@
+{
+  "target_key": "theoremB",
+  "target_id": "51d7d83d-d69c-45dd-8522-142ce352ef2c",
+  "target_name": "HypersmoothCounterexamples.theoremB",
+  "root_module": "Solutions.TheoremB",
+  "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "solution": "Prove2Me/TheoremB.lean",
+  "sha256": "478f452a628dc941084d2c397c947ff464f786130cad6bb92e50065b62ce6afe",
+  "bytes": 113199,
+  "modules": [
+    {
+      "module": "HypersmoothProof.PlanarGeometry",
+      "path": "HypersmoothProof/PlanarGeometry.lean",
+      "source_sha256": "34b5e097664fc3a557864d0a86dec70ba768c2b96e9eab0f09572ae0a6e7b188",
+      "source_bytes": 4398,
+      "retained_body_sha256": "cf0c508850cd87d54d9cff1078524218823b96e117bcbdf09e103033e96c2cec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.BinaryEncoding",
+      "path": "HypersmoothProof/BinaryEncoding.lean",
+      "source_sha256": "f44c1255fbf92288699724cb0a84287eaa5dcbbc251d32553974bf035390d077",
+      "source_bytes": 4784,
+      "retained_body_sha256": "b3963a64f019d8b33c989cca7dfbeb1ca11b1eb17659b127525ebc3ae1f3075a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 74
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 74
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.BinaryReduction",
+      "path": "HypersmoothProof/BinaryReduction.lean",
+      "source_sha256": "72721ea9c47642c54524b3c9f44a5bbc48e151e12a4e587e1c0973d61a229750",
+      "source_bytes": 4888,
+      "retained_body_sha256": "3f31d99e46dfce439fd51496ef644b8af641d3ebd1616e0b4d434e40e20a3ea3",
+      "scope_depth": 2,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 81
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 81
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.Foundations",
+      "path": "HypersmoothProof/Foundations.lean",
+      "source_sha256": "c16a03b70792cedfca86efd885661f9878ca2a74f8d05210193af97699ae1e42",
+      "source_bytes": 1629,
+      "retained_body_sha256": "471c96ea6602ceb59ca4b771ac3639272ceca6fbe3b04cd220e9dfef443995a9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarFibers",
+      "path": "HypersmoothProof/PlanarFibers.lean",
+      "source_sha256": "509ff643c7943bba7650f5c48048c5f479239585020dde145914cdff6cf4031b",
+      "source_bytes": 4312,
+      "retained_body_sha256": "da4de2a7905da913c1715b134e3e89ae316f9e98e712e00d9999277cb615ad07",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarAssembly",
+      "path": "HypersmoothProof/PlanarAssembly.lean",
+      "source_sha256": "8f790888d761ae0ccb598ac509713470d310768d184fee246a77fbe004941dc2",
+      "source_bytes": 1493,
+      "retained_body_sha256": "806a961a70f6de6e75e613908c4d6784abd1518684484e0f94c64ecc94f12317",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 112
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 112
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.RamseyBasics",
+      "path": "HypersmoothProof/RamseyBasics.lean",
+      "source_sha256": "faf8288b50cc157a203d066f5fe0a68c5696b5188e2de9b4425d4ca81010af5f",
+      "source_bytes": 13027,
+      "retained_body_sha256": "fd4da63071488dc62b4f07b97f7390e83d3893413d732d771d0468dd51f5450e",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 115
+        },
+        {
+          "start": 116,
+          "stop": 151
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 115
+        },
+        {
+          "start": 116,
+          "stop": 151
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.GalvinPrikry",
+      "path": "HypersmoothProof/GalvinPrikry.lean",
+      "source_sha256": "318f4ead9baa5553e64f62ead76e94accd31680ef9252a6b0ec84898476e1271",
+      "source_bytes": 16071,
+      "retained_body_sha256": "d43fb0f12b6589339498259f372b89acc175c470c8076f30ea8f2c78defa408f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.Overlap",
+      "path": "HypersmoothProof/Overlap.lean",
+      "source_sha256": "0a49427e8b3697a287685cd932e5ed85aeb3c903d1ff17206a8380a76aeee569",
+      "source_bytes": 13816,
+      "retained_body_sha256": "e19af0753eae0bc910f6561d590f8ee1a1d363708482a68141004a90052b10f0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 63
+        },
+        {
+          "start": 64,
+          "stop": 94
+        },
+        {
+          "start": 95,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 177
+        },
+        {
+          "start": 178,
+          "stop": 215
+        },
+        {
+          "start": 216,
+          "stop": 258
+        },
+        {
+          "start": 259,
+          "stop": 299
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 63
+        },
+        {
+          "start": 64,
+          "stop": 94
+        },
+        {
+          "start": 95,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 177
+        },
+        {
+          "start": 178,
+          "stop": 215
+        },
+        {
+          "start": 216,
+          "stop": 258
+        },
+        {
+          "start": 259,
+          "stop": 299
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarBlocks",
+      "path": "HypersmoothProof/PlanarBlocks.lean",
+      "source_sha256": "89da46802d7aa63159e994986addf57f2e8a2ecf5694a146b5c0bc48b2125fe4",
+      "source_bytes": 7799,
+      "retained_body_sha256": "640b17291e41f4bbd1024637d1887e63558e8f79746f0a437528a2fb3a2ee7ba",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 107
+        },
+        {
+          "start": 108,
+          "stop": 151
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 107
+        },
+        {
+          "start": 108,
+          "stop": 151
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarFusionStep",
+      "path": "HypersmoothProof/PlanarFusionStep.lean",
+      "source_sha256": "934d461c6a8d09f5240d5624f74c3346396c2b071390eb38b362250fde367e36",
+      "source_bytes": 11509,
+      "retained_body_sha256": "85fb6ac607608da307339e19be58f97c2dea7c53734d0bb557e6be6682012ea9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarFusion",
+      "path": "HypersmoothProof/PlanarFusion.lean",
+      "source_sha256": "301f3286f718c2dd2d46cf4fae845b378d4376b077e942989759d3445bdb0738",
+      "source_bytes": 4354,
+      "retained_body_sha256": "4168409832cf74f1786b803d06e28b6abb650f5193ed501dc058ab716abdce99",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarProper",
+      "path": "HypersmoothProof/PlanarProper.lean",
+      "source_sha256": "1ea7ba4fd3254865a6676f3a23f50d3be946783feff6090cdf0a1bf53359a242",
+      "source_bytes": 3848,
+      "retained_body_sha256": "fc51c36fcd4044c19eeb3b315192848bd99fb456938931126a23247355741944",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 93
+        },
+        {
+          "start": 94,
+          "stop": 131
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 93
+        },
+        {
+          "start": 94,
+          "stop": 131
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarSelector",
+      "path": "HypersmoothProof/PlanarSelector.lean",
+      "source_sha256": "9ef77cc57b30788a93e28218406141f44cd03ca00375bc6be6cbaa445749ef3a",
+      "source_bytes": 9889,
+      "retained_body_sha256": "f7b1d8a50997db53af823a81090ec4d87cb7c62b88dbeaa9d41edb200c47783e",
+      "scope_depth": 2,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 101
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 101
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarParity",
+      "path": "HypersmoothProof/PlanarParity.lean",
+      "source_sha256": "a07f36c0a6fa7bc60cd722eaa25221f6daa85f915183649a27b5f231fb0ee034",
+      "source_bytes": 6219,
+      "retained_body_sha256": "ecd1e9e2b7e8baf6ca4c717b5b3f2451fa45a35bf2e9d935b4fa6cbf62076f9f",
+      "scope_depth": 2,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarObstruction",
+      "path": "HypersmoothProof/PlanarObstruction.lean",
+      "source_sha256": "0e123a93b4d7c14f427cc4f5ff22c4bb934c740ccb07c03c7363428c22823337",
+      "source_bytes": 1727,
+      "retained_body_sha256": "e0269492ad90fbcdfea239118cbc2cfd66b086a3764afc29df883223b63bea19",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 109
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 109
+        }
+      ]
+    },
+    {
+      "module": "Solutions.TheoremB",
+      "path": "Solutions/TheoremB.lean",
+      "source_sha256": "aee6266a58c496449bf4b18a6b413038e295501e30583d5cab4e70ecf46dc99d",
+      "source_bytes": 341,
+      "retained_body_sha256": "9690d8ff2efe4c082ccdf28fb7b42bcbcce32a2cf516992da1f11654df891984",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 80
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 80
+        }
+      ]
+    }
+  ],
+  "imports": [
+    "Definitions.Def_Hypersmooth20261125",
+    "Definitions.Def_QuadrantShifts20261125",
+    "Mathlib.Algebra.BigOperators.Group.List.Basic",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Finset.Image",
+    "Mathlib.Data.Finset.Max",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Data.Fintype.Pi",
+    "Mathlib.Data.Int.Basic",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Data.Nat.Nth",
+    "Mathlib.Data.Set.Finite.Lemmas",
+    "Mathlib.Order.Interval.Finset.Basic",
+    "Mathlib.Order.Interval.Finset.Nat",
+    "Mathlib.Topology.Compactness.Compact",
+    "Mathlib.Topology.Maps.Proper.CompactlyGenerated",
+    "Mathlib.Topology.MetricSpace.PiNat",
+    "Mathlib.Topology.Order.Compact"
+  ],
+  "published_preamble": "import Definitions.Def_Hypersmooth20261125\nimport Definitions.Def_QuadrantShifts20261125\n\nset_option autoImplicit false\n\nopen HypersmoothCounterexamples\n\n",
+  "published_formal_statement": "theorem HypersmoothCounterexamples.theoremB :\n    \u2200 \u2113 : \u2115, 3 \u2264 \u2113 \u2192 \u00ac Hypersmooth (BinaryFreeRelation \u2113) := by sorry\n",
+  "only_source_edits": "Lean-parsed import spans replaced by spaces; complete bodies retained",
+  "local_compile_seconds": 13.17,
+  "typecheck_seconds": 7.69,
+  "exact_target_type": true,
+  "standard_axioms_only": true,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiled_sha256": "478f452a628dc941084d2c397c947ff464f786130cad6bb92e50065b62ce6afe"
+}

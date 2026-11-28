@@ -1,0 +1,3 @@
+An elementary padded slide transports the output symbol by its stabilized column once the site lies beyond both crops. The proof assembles the shell walks into a simultaneous signed walk. At each step it moves one component at a time and uses the coefficient bound to keep every intermediate site beyond the crops.
+
+A bad matrix would supply a nonzero coefficient vector with nonnegative displacement. For a designated pair that differs in a middle letter, the signed walk stays deep in the quadrant. At any output bit, compactness supplies a finite prefix that determines the bit. The walk makes the pair agree on this prefix, so their outputs agree on a common quadrant. This contradicts reduction. Rank-nullity then gives the dimension bound.

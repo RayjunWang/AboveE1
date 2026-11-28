@@ -1,0 +1,418 @@
+{
+  "target_key": "commonFutureBenchmarkBounds",
+  "target_id": "d3db1aed-7224-4ed2-bef6-1313e4aa4af6",
+  "target_name": "HypersmoothCounterexamples.Comparisons.commonFutureBenchmarkBounds",
+  "root_module": "ComparisonProof.BenchBoundedStrict",
+  "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "solution": "Prove2Me/Comparison_commonFutureBenchmarkBounds.lean",
+  "sha256": "ae2fed0a2c74b33e4457e8300b23a825af5a5a8259bd43151eeff488d5805f03",
+  "bytes": 96924,
+  "modules": [
+    {
+      "module": "HypersmoothProof.Foundations",
+      "path": "HypersmoothProof/Foundations.lean",
+      "source_sha256": "c16a03b70792cedfca86efd885661f9878ca2a74f8d05210193af97699ae1e42",
+      "source_bytes": 1629,
+      "retained_body_sha256": "471c96ea6602ceb59ca4b771ac3639272ceca6fbe3b04cd220e9dfef443995a9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchFoundations",
+      "path": "ComparisonProof/BenchFoundations.lean",
+      "source_sha256": "d72a69c37307a3be8505e9fab3978f790d310378d82f47923152c66c33ec0b21",
+      "source_bytes": 4030,
+      "retained_body_sha256": "3e6f0ced391acb883251334081993fa3b9cc6d098a6014874efb7e0369d28d89",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 49
+        },
+        {
+          "start": 50,
+          "stop": 85
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 49
+        },
+        {
+          "start": 50,
+          "stop": 85
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchE3",
+      "path": "ComparisonProof/BenchE3.lean",
+      "source_sha256": "b1c84c01ffb32e9eb60c43c25fb2fa4c81d55de604f39780b8533d1da7ad8db7",
+      "source_bytes": 11536,
+      "retained_body_sha256": "30af82b925cfaff0bdfb84e680c5da1c5dc935fe3f718a979a4b29e0d2f66d45",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 85
+        },
+        {
+          "start": 86,
+          "stop": 134
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 85
+        },
+        {
+          "start": 86,
+          "stop": 134
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchCategory",
+      "path": "ComparisonProof/BenchCategory.lean",
+      "source_sha256": "7328903f684bea98b5e1701833c587b6ec025495ea882a150aee0b30256c0223",
+      "source_bytes": 4160,
+      "retained_body_sha256": "8839e69b8d709936b622dea71005a8c69735cc18258b7bde3e6890faa09bfd8a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.Core",
+      "path": "ComparisonProof/Core.lean",
+      "source_sha256": "cc8fec52067773b7faab7d88d8754f7c0f988ca9144a072e80cd1049d5aef951",
+      "source_bytes": 6258,
+      "retained_body_sha256": "77057be8bf6139d1d54abe096b2c61a805a4d34fc23050920852a422d12d8fec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 83
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 83
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchCube",
+      "path": "ComparisonProof/BenchCube.lean",
+      "source_sha256": "0f4279027a2841ea4a18b1d0de43683412a13df0245c1e2a7c3625f76b60d91f",
+      "source_bytes": 4341,
+      "retained_body_sha256": "893c2394ce84107877b66442f3a6ca0b1859257f43218f0e425ad0d51ab2fa76",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 64
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 64
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchTailPerturb",
+      "path": "ComparisonProof/BenchTailPerturb.lean",
+      "source_sha256": "d8b26eca863e08a9f1e702351be476dafdc20efdcb68bed7d6c2caa1cede61d3",
+      "source_bytes": 7055,
+      "retained_body_sha256": "ad1c03ce2cf2877dd406b233610474eeb54bac320687228509f8aaba766832af",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 32
+        },
+        {
+          "start": 33,
+          "stop": 70
+        },
+        {
+          "start": 71,
+          "stop": 108
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 32
+        },
+        {
+          "start": 33,
+          "stop": 70
+        },
+        {
+          "start": 71,
+          "stop": 108
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchBoundedApprox",
+      "path": "ComparisonProof/BenchBoundedApprox.lean",
+      "source_sha256": "3728739d3184cc965d5eeab2be905d35cc224e44c3335970969a3cb486348f81",
+      "source_bytes": 11258,
+      "retained_body_sha256": "820b77f8cf1e720e51884edfaa3b6fff69ab11ab48cac65f848993cc4b87eb03",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchBoundedShift",
+      "path": "ComparisonProof/BenchBoundedShift.lean",
+      "source_sha256": "7c16825cade716113b5d175f84580b147e7dc18ce425bf4e16482b48344c54b7",
+      "source_bytes": 5303,
+      "retained_body_sha256": "06c1968b685e7bbafff5a8951f01e37add2eaee01b7c4b8138b34c7752a21e0c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 69
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 69
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchJumpLower",
+      "path": "ComparisonProof/BenchJumpLower.lean",
+      "source_sha256": "39b0366e82a036adaa7c9bb26a4c9758fe8a934388ee4d5dca254977b4f8184f",
+      "source_bytes": 2747,
+      "retained_body_sha256": "ad7e284d334e4f452a6ae5c3a0e03e91478b4712a25fc036cf136f4af5abfb68",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchJumpQuotient",
+      "path": "ComparisonProof/BenchJumpQuotient.lean",
+      "source_sha256": "1617cf455f4ba7359bbf30bb9eda654b005c90ba8df883dfda998dfa6f8f58c7",
+      "source_bytes": 4187,
+      "retained_body_sha256": "b9d816de3e7e07411f278627d508b6d5fc110fa0472e5ed102ffe52484fdef7a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchOneMap",
+      "path": "ComparisonProof/BenchOneMap.lean",
+      "source_sha256": "5d51a76d9990670e3975c9dca529a271f6ce8fb5453085cdc3ecd16e51936d35",
+      "source_bytes": 17395,
+      "retained_body_sha256": "914a3001b1f8b688b8d0d1ed8bc6d60cd3e2837d7b2f499f67d980c10782f53f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchActionJumps",
+      "path": "ComparisonProof/BenchActionJumps.lean",
+      "source_sha256": "cb5f928745dca229cf6d7c8e6343ddd32b229b7f32e99bd7e0ed267b1f96b089",
+      "source_bytes": 4777,
+      "retained_body_sha256": "f1361f46ea55e85534bd6457074c730446ab4850ad5953684f271ec40f27b500",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 109
+        },
+        {
+          "start": 110,
+          "stop": 144
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 109
+        },
+        {
+          "start": 110,
+          "stop": 144
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchBoundedStrict",
+      "path": "ComparisonProof/BenchBoundedStrict.lean",
+      "source_sha256": "0daf2a708fddbc77230e51e0a872bbb2285ab15da781884a7244a32607be066c",
+      "source_bytes": 9339,
+      "retained_body_sha256": "a770c21b8493a0feb62aa08628364dfb9014eda7ea1b7eb80ce5ee319c0b41fa",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 120
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 120
+        }
+      ]
+    }
+  ],
+  "imports": [
+    "Definitions.Def_Hypersmooth20261125",
+    "Definitions.Def_QuadrantBenchmarks20261127",
+    "Definitions.Def_QuadrantResidual20261127",
+    "Mathlib.Data.Finsupp.Encodable",
+    "Mathlib.Topology.Baire.BaireMeasurable",
+    "Mathlib.Topology.Baire.CompleteMetrizable",
+    "Mathlib.Topology.Instances.Rat"
+  ],
+  "published_preamble": "import Definitions.Def_QuadrantBenchmarks20261127\nset_option autoImplicit false\nopen HypersmoothCounterexamples HypersmoothCounterexamples.Comparisons",
+  "published_formal_statement": "theorem HypersmoothCounterexamples.Comparisons.commonFutureBenchmarkBounds\n    (d : \u2115) (hd : 2 \u2264 d)\n    (X : Type*) [MeasurableSpace X] [StandardBorelSpace X] [AddAction (Quadrant d) X]\n    (hT : \u2200 a : Quadrant d, Measurable (fun x : X => a +\u1d65 x)) :\n    BorelStrict (ActionRel (d := d) (X := X)) (BernoulliJump (G := Fin (d - 1) \u2192 \u2124) E1) \u2227\n      BorelStrict (ActionRel (d := d) (X := X)) (FriedmanStanleyJump E1) \u2227\n      BorelStrict (ActionRel (d := d) (X := X)) BoundedDifference \u2227\n      \u00ac BorelReducible E3 (ActionRel (d := d) (X := X)) := by sorry",
+  "only_source_edits": "Lean-parsed import spans replaced by spaces; complete bodies retained",
+  "local_compile_seconds": 13.22,
+  "typecheck_seconds": 8.98,
+  "exact_target_type": true,
+  "standard_axioms_only": true,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiled_sha256": "ae2fed0a2c74b33e4457e8300b23a825af5a5a8259bd43151eeff488d5805f03"
+}

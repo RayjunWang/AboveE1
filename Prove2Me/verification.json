@@ -1,0 +1,255 @@
+{
+  "TheoremA": {
+    "theorem_id": "b068768b-7f16-48f5-8804-34c8dba1709a",
+    "submission_id": "362440bb-4b49-4374-b174-3660be6c8f1b",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "sha256": "2695e590962263e7fb78c5ddb7f5e1d28785509f3ed7eff665175a6bd93cab33",
+    "source_readback_matches": true
+  },
+  "TheoremB": {
+    "theorem_id": "51d7d83d-d69c-45dd-8522-142ce352ef2c",
+    "submission_id": "16493c6c-8809-4ee0-a8ef-eb49be793d2c",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "sha256": "478f452a628dc941084d2c397c947ff464f786130cad6bb92e50065b62ce6afe",
+    "source_readback_matches": true
+  },
+  "Comparison_fullShiftHierarchy": {
+    "theorem_id": "84698f3b-134a-476b-b79c-be67579cf8da",
+    "submission_id": "e72fd928-f6c4-411f-bbd2-07b98bfe7d46",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "5e7063e0d6781521f10f7d554f95fc11b51256f2dc6702724706c344d594808f",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e",
+    "dependencies": [
+      {
+        "theorem_id": "1233646e-cc41-4834-809e-0282432f3f4c",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_finite_alphabet_separation",
+        "accepted_submission": "87374d5c-4d29-48b8-9d64-b111764b9621",
+        "accepted_source_sha256": "401e80ff61269e142f9b26660025cd97b6d8d336c56b9854e1ee34473bd119bd"
+      },
+      {
+        "theorem_id": "bdebeea6-be55-432b-b745-cb277570eaa6",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_cantorProductToBinary",
+        "accepted_submission": "91e16fb2-eafe-4149-927c-cdc64b0cb07a",
+        "accepted_source_sha256": "1125d75e49c7c4180733b0cd46d714fcb60dafbda85be64a075ffa4c2554daff"
+      }
+    ],
+    "accepted_proof": "Prove2Me/Comparison_fullShiftHierarchy.reduced.lean",
+    "standalone_submission": {
+      "theorem_id": "84698f3b-134a-476b-b79c-be67579cf8da",
+      "submission_id": "0c5d7977-4094-497a-a465-10990ebc8377",
+      "status": "FAILED",
+      "error_message": "Submission rejected by the soundness guard:\ncould not lex the submitted code: Token scanner timed out after 10s",
+      "submitted_sha256": "89f12bc80076ef3a343e2a8cc84acc72418b6ba65be1a1139b1405c303b7e101",
+      "locally_compiled_sha256": "89f12bc80076ef3a343e2a8cc84acc72418b6ba65be1a1139b1405c303b7e101"
+    }
+  },
+  "Comparison_residualDecompositionAndBounds": {
+    "theorem_id": "971b4cc4-0108-48e3-8bd3-21c3f6b44929",
+    "submission_id": "c40e0b17-8595-4e92-98f4-f215bcb30618",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "627eb9bd0a901d3c304d657111d7698c2c28289b40f3161c9073a2b55594536c",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e",
+    "dependencies": [
+      {
+        "theorem_id": "837f7fb4-8ad6-4239-b4ea-eac74080872b",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_hypersmooth_of_planar_observations",
+        "accepted_submission": "93a9a5ff-9b9c-47f5-a7fb-ddcebfe9fba0",
+        "accepted_source_sha256": "97b370736858b57fa6de300c9a1df881f725f9d4c81f25da655625efa5cb6576"
+      },
+      {
+        "theorem_id": "e7e11402-d2bc-427a-ab7f-08b868a192c4",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_missingPlaneReduction",
+        "accepted_submission": "4e55abf9-45ee-4b15-9789-8cb6774de8f3",
+        "accepted_source_sha256": "99c549a75032568100a5dd3caea4cd73ddf755ebd13d1c6962e5bab49e78706c"
+      },
+      {
+        "theorem_id": "091bfd9a-4416-538e-abd4-d3548ec7deef",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_freeReplacement",
+        "accepted_submission": "bcd25ccb-7660-47ca-a1c3-ce16ef3da1a6",
+        "accepted_source_sha256": "113f8eed1292eada49ac65e8829339542dad5931b3f4f5fb235e1687045e008a"
+      },
+      {
+        "theorem_id": "c43ef5ea-5664-524a-9d7b-c5b3608ba053",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_binaryProductToResidual",
+        "accepted_submission": "1a870b9e-9bf8-4dc9-8bb9-a5af2124e7c9",
+        "accepted_source_sha256": "7407214cd79b7def7792271b588132a7c8ddbfc179382937bf90192aba01f859"
+      },
+      {
+        "theorem_id": "bdebeea6-be55-432b-b745-cb277570eaa6",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_cantorProductToBinary",
+        "accepted_submission": "91e16fb2-eafe-4149-927c-cdc64b0cb07a",
+        "accepted_source_sha256": "1125d75e49c7c4180733b0cd46d714fcb60dafbda85be64a075ffa4c2554daff"
+      },
+      {
+        "theorem_id": "89c933a1-3ea1-4cda-9ee7-793bd5287383",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_stabilize_displacements",
+        "accepted_submission": "b9026ec3-8b02-4e3c-8f8b-b50977e4db0d",
+        "accepted_source_sha256": "7ef051f49696d451925741f426a57d8921208d3fa8f073a235c9751b08295fc1"
+      }
+    ],
+    "accepted_proof": "Prove2Me/Comparison_residualDecompositionAndBounds.reduced.lean",
+    "standalone_submission": {
+      "theorem_id": "971b4cc4-0108-48e3-8bd3-21c3f6b44929",
+      "submission_id": "f53a4ee3-c4b6-42ab-89c7-8865cebe473a",
+      "status": "FAILED",
+      "error_message": "Submission rejected by the soundness guard:\ncould not lex the submitted code: Source too large for token scanner: 1225202 bytes (max 1048576)",
+      "submitted_sha256": "66e9e5480867d6173d8e9330e7d97aa6f25eb63f9235b1cdce2354fc5ecfab82",
+      "locally_compiled_sha256": "66e9e5480867d6173d8e9330e7d97aa6f25eb63f9235b1cdce2354fc5ecfab82"
+    }
+  },
+  "Comparison_shiftBenchmarkComparisons": {
+    "theorem_id": "642a6e5d-dd11-4fee-b880-0609ba58814d",
+    "submission_id": "103da2b8-c449-4b47-b8be-d4bc9ce05a74",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "8ddcb86856105386a441a201e3dc53b35200a1fe0c625f414ee596e1296036df",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e",
+    "dependencies": [
+      {
+        "theorem_id": "837f7fb4-8ad6-4239-b4ea-eac74080872b",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_hypersmooth_of_planar_observations",
+        "accepted_submission": "93a9a5ff-9b9c-47f5-a7fb-ddcebfe9fba0",
+        "accepted_source_sha256": "97b370736858b57fa6de300c9a1df881f725f9d4c81f25da655625efa5cb6576"
+      },
+      {
+        "theorem_id": "d3db1aed-7224-4ed2-bef6-1313e4aa4af6",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_commonFutureBenchmarkBounds",
+        "accepted_submission": "464f3fa3-893b-4bf8-9a97-6ab3e499fa60",
+        "accepted_source_sha256": "ae2fed0a2c74b33e4457e8300b23a825af5a5a8259bd43151eeff488d5805f03"
+      },
+      {
+        "theorem_id": "e7e11402-d2bc-427a-ab7f-08b868a192c4",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_missingPlaneReduction",
+        "accepted_submission": "4e55abf9-45ee-4b15-9789-8cb6774de8f3",
+        "accepted_source_sha256": "99c549a75032568100a5dd3caea4cd73ddf755ebd13d1c6962e5bab49e78706c"
+      },
+      {
+        "theorem_id": "091bfd9a-4416-538e-abd4-d3548ec7deef",
+        "module": "Theorems.Thm_HypersmoothCounterexamples_Comparisons_freeReplacement",
+        "accepted_submission": "bcd25ccb-7660-47ca-a1c3-ce16ef3da1a6",
+        "accepted_source_sha256": "113f8eed1292eada49ac65e8829339542dad5931b3f4f5fb235e1687045e008a"
+      }
+    ],
+    "accepted_proof": "Prove2Me/Comparison_shiftBenchmarkComparisons.reduced.lean",
+    "standalone_submission": {
+      "theorem_id": "642a6e5d-dd11-4fee-b880-0609ba58814d",
+      "submission_id": "03e4d565-684a-4cab-829b-a7a54bddc376",
+      "status": "FAILED",
+      "error_message": "Submission rejected by the soundness guard:\ncould not lex the submitted code: Source too large for token scanner: 1225371 bytes (max 1048576)",
+      "submitted_sha256": "6b9af08d2456bd63c065c4697d8a88d6fc2e12d995b5b57f8c4aeac0b0fdade6",
+      "locally_compiled_sha256": "6b9af08d2456bd63c065c4697d8a88d6fc2e12d995b5b57f8c4aeac0b0fdade6"
+    }
+  },
+  "Comparison_stabilize_displacements": {
+    "theorem_id": "89c933a1-3ea1-4cda-9ee7-793bd5287383",
+    "submission_id": "b9026ec3-8b02-4e3c-8f8b-b50977e4db0d",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "7ef051f49696d451925741f426a57d8921208d3fa8f073a235c9751b08295fc1",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  },
+  "Comparison_stabilized_displacements_rank": {
+    "theorem_id": "493db22f-d393-4417-aff7-cf484d9b0297",
+    "submission_id": "0ea823d5-932d-4fc4-8cc2-e0d4409eff9e",
+    "status": "WA",
+    "error_message": "Your proof does not match the target type:\nexpected token\nUnknown identifier `HypersmoothCounterexamples.Comparisons.stabilized_displacements_rank`\nUnknown constant `_check`",
+    "submitted_sha256": "407d9855fac379bff16e3d68e8e24d49716bc5555cd43104fa11749a14d6164e",
+    "locally_compiled_sha256": "812001bb8791efee461205c2d24ef3ef7a7402bf69054a8b0fb98fa2420a41be"
+  },
+  "Comparison_finite_alphabet_separation": {
+    "theorem_id": "1233646e-cc41-4834-809e-0282432f3f4c",
+    "submission_id": "87374d5c-4d29-48b8-9d64-b111764b9621",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "401e80ff61269e142f9b26660025cd97b6d8d336c56b9854e1ee34473bd119bd",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  },
+  "Comparison_periodRankReduction": {
+    "theorem_id": "7d33b67a-f19f-4c5f-9958-618a949e7a79",
+    "submission_id": "abd6eeff-18c2-442f-893e-2aaab0c2529b",
+    "status": "WA",
+    "error_message": "Your proof does not match the target type:\nexpected token\nUnknown identifier `HypersmoothCounterexamples.Comparisons.periodRankReduction`\nUnknown constant `_check`",
+    "submitted_sha256": "7a5fe66b35b6a0c50aa1cfb301b05a497edef09b99dcc5f0f008984cdd782fa1",
+    "locally_compiled_sha256": "7a5fe66b35b6a0c50aa1cfb301b05a497edef09b99dcc5f0f008984cdd782fa1"
+  },
+  "Comparison_freeReplacement": {
+    "theorem_id": "091bfd9a-4416-538e-abd4-d3548ec7deef",
+    "submission_id": "bcd25ccb-7660-47ca-a1c3-ce16ef3da1a6",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "113f8eed1292eada49ac65e8829339542dad5931b3f4f5fb235e1687045e008a",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  },
+  "Comparison_missingPlaneReduction": {
+    "theorem_id": "e7e11402-d2bc-427a-ab7f-08b868a192c4",
+    "submission_id": "4e55abf9-45ee-4b15-9789-8cb6774de8f3",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "99c549a75032568100a5dd3caea4cd73ddf755ebd13d1c6962e5bab49e78706c",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  },
+  "Comparison_residualPolygonEmbedding": {
+    "theorem_id": "fdc88bed-9bcc-5273-abaf-e9a67afb0035",
+    "submission_id": "849cba03-42d8-4a39-a6a5-2e82f014d9fc",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "1eec22057195985fa28cd44597658cf21fffa2a38a44e643d2463bede58e3629",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  },
+  "Comparison_cantorProductToBinary": {
+    "theorem_id": "bdebeea6-be55-432b-b745-cb277570eaa6",
+    "submission_id": "91e16fb2-eafe-4149-927c-cdc64b0cb07a",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "1125d75e49c7c4180733b0cd46d714fcb60dafbda85be64a075ffa4c2554daff",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  },
+  "Comparison_binaryProductToResidual": {
+    "theorem_id": "c43ef5ea-5664-524a-9d7b-c5b3608ba053",
+    "submission_id": "1a870b9e-9bf8-4dc9-8bb9-a5af2124e7c9",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "7407214cd79b7def7792271b588132a7c8ddbfc179382937bf90192aba01f859",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  },
+  "Comparison_commonFutureBenchmarkBounds": {
+    "theorem_id": "d3db1aed-7224-4ed2-bef6-1313e4aa4af6",
+    "submission_id": "464f3fa3-893b-4bf8-9a97-6ab3e499fa60",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "ae2fed0a2c74b33e4457e8300b23a825af5a5a8259bd43151eeff488d5805f03",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  },
+  "Comparison_quadrantOtherBenchmarks": {
+    "theorem_id": "b6dc9be7-361a-5852-9f4c-d32f94458254",
+    "submission_id": "23d8dc2f-5232-47cd-b17e-7fd0a91f6998",
+    "status": "WA",
+    "error_message": "Your proof does not match the target type:\nexpected token\nUnknown identifier `HypersmoothCounterexamples.Comparisons.quadrantOtherBenchmarks`\nUnknown constant `_check`",
+    "submitted_sha256": "1bf135cb52d78cf1600940f91f77a9e8a6126613e12966f226f96d18c7be5130",
+    "locally_compiled_sha256": "1bf135cb52d78cf1600940f91f77a9e8a6126613e12966f226f96d18c7be5130"
+  },
+  "Comparison_hypersmooth_of_planar_observations": {
+    "theorem_id": "837f7fb4-8ad6-4239-b4ea-eac74080872b",
+    "submission_id": "93a9a5ff-9b9c-47f5-a7fb-ddcebfe9fba0",
+    "status": "ACCEPTED",
+    "theorem_status": "Proved",
+    "source_readback_matches": true,
+    "sha256": "97b370736858b57fa6de300c9a1df881f725f9d4c81f25da655625efa5cb6576",
+    "mission_id": "e78011f3-9727-4a2f-a95f-9c3a150aa51e"
+  }
+}

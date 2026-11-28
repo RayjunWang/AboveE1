@@ -1,0 +1,842 @@
+{
+  "target_key": "residualPolygonEmbedding",
+  "target_id": "fdc88bed-9bcc-5273-abaf-e9a67afb0035",
+  "target_name": "HypersmoothCounterexamples.Comparisons.residualPolygonEmbedding",
+  "root_module": "Solutions.ComparisonPolygon",
+  "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "solution": "Prove2Me/Comparison_residualPolygonEmbedding.lean",
+  "sha256": "1eec22057195985fa28cd44597658cf21fffa2a38a44e643d2463bede58e3629",
+  "bytes": 169769,
+  "modules": [
+    {
+      "module": "HypersmoothProof.Foundations",
+      "path": "HypersmoothProof/Foundations.lean",
+      "source_sha256": "c16a03b70792cedfca86efd885661f9878ca2a74f8d05210193af97699ae1e42",
+      "source_bytes": 1629,
+      "retained_body_sha256": "471c96ea6602ceb59ca4b771ac3639272ceca6fbe3b04cd220e9dfef443995a9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.Core",
+      "path": "ComparisonProof/Core.lean",
+      "source_sha256": "cc8fec52067773b7faab7d88d8754f7c0f988ca9144a072e80cd1049d5aef951",
+      "source_bytes": 6258,
+      "retained_body_sha256": "77057be8bf6139d1d54abe096b2c61a805a4d34fc23050920852a422d12d8fec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 83
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 83
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.LatticeBasics",
+      "path": "ComparisonProof/LatticeBasics.lean",
+      "source_sha256": "6bc2b33d899697fba3a70272bb630e1d931f769e172b7c1229ec39fd3ec2c192",
+      "source_bytes": 7509,
+      "retained_body_sha256": "a0c3d3aed77c6d85e7eb4127ad7934876635108692de7e52758c50f857e8e48b",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 109
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 109
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SiteAxis",
+      "path": "ComparisonProof/SiteAxis.lean",
+      "source_sha256": "8d3b93098aa693f2fd0767f34ed1ccfb943a20f579bf98c8c84f048bdf101487",
+      "source_bytes": 700,
+      "retained_body_sha256": "81334a4485b2452f19eb53adea5ff6fe329c12cd1876e14b228ffcc7f2a5ae68",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClock",
+      "path": "ComparisonProof/PolygonClock.lean",
+      "source_sha256": "f11081869389ca44ab289890aeb9b484cffc4173875b6da77c04dbba1c7264b0",
+      "source_bytes": 1593,
+      "retained_body_sha256": "ccc5e1e273591fab3f1b34f2f4a76bba48d75e803b18403702e8929cb66c96d9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 31
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 31
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.FreshTable",
+      "path": "ComparisonProof/FreshTable.lean",
+      "source_sha256": "8d8bc09be0800436f92bcd22c608f40b0edae9d5d3d20d936587a5bb2461756f",
+      "source_bytes": 6038,
+      "retained_body_sha256": "871cce9bc84f3f04953f93d4ef974e1bafc4b6c13ef55bbad30dd25620292364",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 28
+        },
+        {
+          "start": 29,
+          "stop": 67
+        },
+        {
+          "start": 68,
+          "stop": 104
+        },
+        {
+          "start": 105,
+          "stop": 140
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 28
+        },
+        {
+          "start": 29,
+          "stop": 67
+        },
+        {
+          "start": 68,
+          "stop": 104
+        },
+        {
+          "start": 105,
+          "stop": 140
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.RayTables",
+      "path": "ComparisonProof/RayTables.lean",
+      "source_sha256": "d539355c1f80df9503ccf498e7d6212d5a14259c29e3e755be1a9c2e77b96fe6",
+      "source_bytes": 3874,
+      "retained_body_sha256": "213ff97e2a5943c8b9b4f79a91c7d4af671d2863907e5035dfd48566e572c5ea",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 115
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 115
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonProjection",
+      "path": "ComparisonProof/PolygonProjection.lean",
+      "source_sha256": "2d622dd59c2cd5d79ce511ea81334e395d8dd74b82efa3d0d8f032590b41e380",
+      "source_bytes": 2342,
+      "retained_body_sha256": "ef4f65fe7561115d368dcb46899f363dc0019c483a1f69478a0c6ab5c7abfc50",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 114
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 114
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonCode",
+      "path": "ComparisonProof/PolygonCode.lean",
+      "source_sha256": "dff783ceb8c7eef4480f6e06abdb337f777a844c526f8a5b6204b037552e6ef4",
+      "source_bytes": 6091,
+      "retained_body_sha256": "a1a936bd434cbbf30ee4a02842dc20b550e37e3c54d2e0bd9923f1dd53e554ee",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.MarkerPack",
+      "path": "ComparisonProof/MarkerPack.lean",
+      "source_sha256": "53b4a3423352b1892288c2ddebb003646341e57b9b9f3fce2d21ea6833a16063",
+      "source_bytes": 12001,
+      "retained_body_sha256": "bbc5af0da25c92d3adb0f7a427df708f47d2e7d6a16c65ef2b06391cf1739f6d",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 57
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 57
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.MarkerResidual",
+      "path": "ComparisonProof/MarkerResidual.lean",
+      "source_sha256": "cc682dd71cf095bbf0e2b47c8b83a093ac9b610f15406e5251587a3dc2ef98cd",
+      "source_bytes": 7826,
+      "retained_body_sha256": "33a1ecd2fbfd4571925df030d8e4f3251671a9a7e11d2564f0e82386e3e785d4",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 70
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 70
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonResidual",
+      "path": "ComparisonProof/PolygonResidual.lean",
+      "source_sha256": "ef6fd6f8e50d04202ce8b78051727b70e808338fe91a3516d6b51aeeab4c60b1",
+      "source_bytes": 4388,
+      "retained_body_sha256": "0a88b23be684af9dbb9d4f08a32692932c315f6f4b9d1092460a5b359be5f115",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 72
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 72
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClockGeometry",
+      "path": "ComparisonProof/PolygonClockGeometry.lean",
+      "source_sha256": "247e676cfa408313e70a2f354fa8dc38868e36418fdd84fa7ffdbe3733f62249",
+      "source_bytes": 7901,
+      "retained_body_sha256": "81de6032b84dafae2806f4db979c846e69479e7a05165c5ad7ed29e3e8ed01ce",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClockEmbed",
+      "path": "ComparisonProof/PolygonClockEmbed.lean",
+      "source_sha256": "354eeb06edc57e20e0119c1d0a8eb0753d9a9899cc93fb501fc73043a7a07456",
+      "source_bytes": 4907,
+      "retained_body_sha256": "05dd545d3f10469a923a2cbef1490e8bfa0d0df3b63cb93ed5923e9b7b3c6054",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClockTime",
+      "path": "ComparisonProof/PolygonClockTime.lean",
+      "source_sha256": "27905716c387aa0b07444d6bfea6ddc7e62cda347ad652970a65a78aaa55fe12",
+      "source_bytes": 6964,
+      "retained_body_sha256": "e401829baf9e9da9d70b8de76fc963c56379665edfcb0cfdfdd9d9412c4c63f9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClockExistence",
+      "path": "ComparisonProof/PolygonClockExistence.lean",
+      "source_sha256": "7d99035cecce1b8feb96c173f4686e9392285951a512fbb145e8f8cd64a03525",
+      "source_bytes": 6457,
+      "retained_body_sha256": "b3b3ff832c7ebca62d29fd32daabf394a9a8c9ddbfd545dd0ffb1f05cecaaeea",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsBasic",
+      "path": "ComparisonProof/PeriodsBasic.lean",
+      "source_sha256": "64f5d7f5d50cc03e21b94342ba150dcbbddd937ff92cabf5dad8da47673f11ed",
+      "source_bytes": 7575,
+      "retained_body_sha256": "3721700d798c550bb212fde7a07e6d69909e7c85d92e9cba71ebfb256a65243a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 81
+        },
+        {
+          "start": 82,
+          "stop": 124
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 81
+        },
+        {
+          "start": 82,
+          "stop": 124
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsRational",
+      "path": "ComparisonProof/PeriodsRational.lean",
+      "source_sha256": "fcbc73becca6f41d1b1a666adce284f6255ca8f07b3f151928bd3f8dab609f0e",
+      "source_bytes": 6995,
+      "retained_body_sha256": "d2d2a445fcda3607323ac1a03b2e8278dede1aed2a4f863af1fa0fc8fa6c05b0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 74
+        },
+        {
+          "start": 75,
+          "stop": 121
+        },
+        {
+          "start": 122,
+          "stop": 163
+        },
+        {
+          "start": 164,
+          "stop": 205
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 74
+        },
+        {
+          "start": 75,
+          "stop": 121
+        },
+        {
+          "start": 122,
+          "stop": 163
+        },
+        {
+          "start": 164,
+          "stop": 205
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarks",
+      "path": "ComparisonProof/PeriodsMarks.lean",
+      "source_sha256": "96e7da646b7664a802da797965c9e04fd4cee40ce2c65b034574816fe02bd8fd",
+      "source_bytes": 7421,
+      "retained_body_sha256": "0ff6673a462ff6a67df348abfa89e028df06405017138c515dd0c6005193ab43",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsCrop",
+      "path": "ComparisonProof/PeriodsCrop.lean",
+      "source_sha256": "ed1d88248d284fbcf9da1f69ba46582bf7a76bae61afb6b2c31a2834ac388e85",
+      "source_bytes": 7780,
+      "retained_body_sha256": "e0a4fd6515f22d81f6cc8d804a11d2a5aa6783ace6fda1277231c82105dcfe58",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 71
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 71
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsLatticeBasis",
+      "path": "ComparisonProof/PeriodsLatticeBasis.lean",
+      "source_sha256": "3a2118033f79951e6ad97bc9dde43a9ce2fd46c95e7edc7284fdee5682b9aed6",
+      "source_bytes": 9601,
+      "retained_body_sha256": "ed743522227fd4857a8bf7800385acf57d44b9eb25cef9b7e33ebd4356f0a4de",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 132
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 132
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsExpansion",
+      "path": "ComparisonProof/PeriodsExpansion.lean",
+      "source_sha256": "799f08fe3441d0bd150e53638042615b01550fd29d2d58dbe67b9955a2daf933",
+      "source_bytes": 8865,
+      "retained_body_sha256": "7a2f61e9d9a569f04632d19d9443cf30a4620b042c6398d7b6c851844a7f7067",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsNames",
+      "path": "ComparisonProof/PeriodsNames.lean",
+      "source_sha256": "671d800b5f3b294c2bdf5d505d2ae129f8dcd1944c584b09f5409b995bc14456",
+      "source_bytes": 8256,
+      "retained_body_sha256": "e852a406a6e539865c5327105939209b8ffc414a358c2c1f6f496eff8bef5e19",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 103
+        },
+        {
+          "start": 104,
+          "stop": 163
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 103
+        },
+        {
+          "start": 104,
+          "stop": 163
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsPadding",
+      "path": "ComparisonProof/PeriodsPadding.lean",
+      "source_sha256": "85dc96882e3f5ed112c12f0d5489aed4461ccd9a5431a8f5e40de689d427769e",
+      "source_bytes": 6342,
+      "retained_body_sha256": "49c219b6e890f2f2319bc720097952e5326854c5a98492506993e520188f2c86",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 88
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 88
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsGluing",
+      "path": "ComparisonProof/PeriodsGluing.lean",
+      "source_sha256": "1a15c08bf5889210d82105369dc08f068abb38a29d813267e25a8203080c5bd5",
+      "source_bytes": 5772,
+      "retained_body_sha256": "1189adbb4da676de58b427aad53f72f5b72c67e5587ca88e65e8f7eb4e6013a1",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsRank",
+      "path": "ComparisonProof/PeriodsRank.lean",
+      "source_sha256": "7e7758a7c351e23bc98c63cf578fe1196e0ab6642f598e07617fb29c920ca802",
+      "source_bytes": 6334,
+      "retained_body_sha256": "7485556faeb673f8a91fe381fadb8a91adf2a05a0f1be8a48e999ca503b2e8c5",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonPeriods",
+      "path": "Solutions/ComparisonPeriods.lean",
+      "source_sha256": "d2084ac35612830847a75d95a52d22a7dea3dc7c43f0795896b341596bafde7e",
+      "source_bytes": 649,
+      "retained_body_sha256": "2f7c7ed83f3aea733610454c39a1cee8dc571020ab26fdb1b52059035ebb2ee3",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonPolygon",
+      "path": "Solutions/ComparisonPolygon.lean",
+      "source_sha256": "12f13eb35b3ce37f9a662f69b70570c7bb660dd8233c07513ac123d6878b8376",
+      "source_bytes": 2584,
+      "retained_body_sha256": "f050560c4307f182e4eca0811ec644a9b8611d73f0255989d9abe7855d6c63b5",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 118
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 118
+        }
+      ]
+    }
+  ],
+  "imports": [
+    "Definitions.Def_Hypersmooth20261125",
+    "Definitions.Def_QuadrantComparisons20261127",
+    "Definitions.Def_QuadrantResidual20261127",
+    "Mathlib.Algebra.BigOperators.Pi",
+    "Mathlib.Algebra.Module.PID",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Data.Countable.Basic",
+    "Mathlib.Data.Nat.ModEq",
+    "Mathlib.Data.Set.Card",
+    "Mathlib.Data.Set.Finite.Lattice",
+    "Mathlib.GroupTheory.FiniteAbelian.Basic",
+    "Mathlib.GroupTheory.OrderOfElement",
+    "Mathlib.GroupTheory.QuotientGroup.Defs",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dimension.StrongRankCondition",
+    "Mathlib.LinearAlgebra.Isomorphisms",
+    "Mathlib.Logic.Encodable.Basic",
+    "Mathlib.MeasureTheory.Constructions.BorelSpace.Order",
+    "Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal",
+    "Mathlib.Order.WellFoundedSet",
+    "Mathlib.RingTheory.Noetherian.Basic",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Ring"
+  ],
+  "published_preamble": "import Definitions.Def_QuadrantResidual20261127\nset_option autoImplicit false\nopen HypersmoothCounterexamples\nopen HypersmoothCounterexamples.Comparisons\nopen Filter",
+  "published_formal_statement": "theorem HypersmoothCounterexamples.Comparisons.residualPolygonEmbedding\n    (r : \u2115) (hr : 1 \u2264 r) :\n    (\u2203 f : FreeArray r Cantor \u2192 StrongResidualArray (r + 2),\n      Continuous f \u2227 Function.Injective f \u2227\n        \u2200 x y, FreeShiftRel r Cantor x y \u2194 StrongResidualRel (r + 2) (f x) (f y)) \u2227\n    BorelReducible (ShiftRel r Cantor) (StrongResidualRel (r + 2)) := by sorry",
+  "only_source_edits": "Lean-parsed import spans replaced by spaces; complete bodies retained",
+  "local_compile_seconds": 13.61,
+  "typecheck_seconds": 9.31,
+  "exact_target_type": true,
+  "standard_axioms_only": true,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiled_sha256": "1eec22057195985fa28cd44597658cf21fffa2a38a44e643d2463bede58e3629"
+}

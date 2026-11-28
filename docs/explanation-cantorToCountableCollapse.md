@@ -1,0 +1,3 @@
+After parametrized Ramsey reading, compactness makes each crop witness depend on a bounded head and a common finite tag prefix. Closed head walks keep those crops fixed while the tail slides. The construction varies only the middle tags in one component and realizes a continuous copy of eventual equality. Every sufficiently late middle letter survives either fixed crop, so common futures recover eventual equality.
+
+Integer geometry supplies a displacement for every deep output site. The tagged paths transport symbols to a bounded box where the two endpoints agree on the relevant tag prefixes. The depth bound is uniform across the embedded copy, giving one common output crop and excluding a reverse Borel reduction.

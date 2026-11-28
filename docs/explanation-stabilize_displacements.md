@@ -1,0 +1,5 @@
+For a Borel homomorphism from the independent-slide tester into a quadrant common-future relation, the proof constructs successive alphabets, a common head, and fixed crop witnesses for all padded positive tail slides of each component.
+
+Use the Borel coding of target letters to read the homomorphism on a compact product of growing finite alphabets. A simultaneous reading also bounds the finite output boxes when the target alphabet is finite. For each component, least crop witnesses for a genuine full slide are read on a finite head. The bounded signed schedule travels from this head to admissible padded tails through a sequence of positive shell steps and inverse steps. Each step preserves the crop data needed in the composition.
+
+Composing the crop equalities along the signed path gives one pair of witnesses for each component. The common schedule and the head bounds put both crop vectors in the prescribed box. The resulting vectors are independent of the padded tail endpoints, so their signed differences give the required uniform movements.

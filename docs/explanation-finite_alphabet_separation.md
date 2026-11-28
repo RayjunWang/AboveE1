@@ -1,0 +1,3 @@
+The equal-grade tester reduces to the countable-alphabet shift. After stabilization, the rank bound excludes every reduction of the tester to a shift of dimension at most its number of components. This proves the Cantor-alphabet clause.
+
+For a finite alphabet in the same dimension, integer geometry provides a displacement that decreases a chosen maximal site coordinate and increases all the others. The depth of the starting site keeps the transport valid. The shell cutoff places the two endpoints in a box where a common finite prefix determines the output symbols. Thus a pair distinguished by late middle letters has a common output future, contradicting reduction. A letterwise injection gives the forward binary-to-countable reduction.

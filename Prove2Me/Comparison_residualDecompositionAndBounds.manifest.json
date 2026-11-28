@@ -1,0 +1,5410 @@
+{
+  "target_key": "residualDecompositionAndBounds",
+  "target_id": "971b4cc4-0108-48e3-8bd3-21c3f6b44929",
+  "target_name": "HypersmoothCounterexamples.Comparisons.residualDecompositionAndBounds",
+  "root_module": "Solutions.ComparisonFinalBenchmarks",
+  "mathlib_rev": "c5ea00351c28e24afc9f0f84379aa41082b1188f",
+  "solution": "Prove2Me/Comparison_residualDecompositionAndBounds.lean",
+  "sha256": "66e9e5480867d6173d8e9330e7d97aa6f25eb63f9235b1cdce2354fc5ecfab82",
+  "bytes": 1225202,
+  "modules": [
+    {
+      "module": "HypersmoothProof.Foundations",
+      "path": "HypersmoothProof/Foundations.lean",
+      "source_sha256": "c16a03b70792cedfca86efd885661f9878ca2a74f8d05210193af97699ae1e42",
+      "source_bytes": 1629,
+      "retained_body_sha256": "471c96ea6602ceb59ca4b771ac3639272ceca6fbe3b04cd220e9dfef443995a9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchFoundations",
+      "path": "ComparisonProof/BenchFoundations.lean",
+      "source_sha256": "d72a69c37307a3be8505e9fab3978f790d310378d82f47923152c66c33ec0b21",
+      "source_bytes": 4030,
+      "retained_body_sha256": "3e6f0ced391acb883251334081993fa3b9cc6d098a6014874efb7e0369d28d89",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 49
+        },
+        {
+          "start": 50,
+          "stop": 85
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 49
+        },
+        {
+          "start": 50,
+          "stop": 85
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchJumpLower",
+      "path": "ComparisonProof/BenchJumpLower.lean",
+      "source_sha256": "39b0366e82a036adaa7c9bb26a4c9758fe8a934388ee4d5dca254977b4f8184f",
+      "source_bytes": 2747,
+      "retained_body_sha256": "ad7e284d334e4f452a6ae5c3a0e03e91478b4712a25fc036cf136f4af5abfb68",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchE3",
+      "path": "ComparisonProof/BenchE3.lean",
+      "source_sha256": "b1c84c01ffb32e9eb60c43c25fb2fa4c81d55de604f39780b8533d1da7ad8db7",
+      "source_bytes": 11536,
+      "retained_body_sha256": "30af82b925cfaff0bdfb84e680c5da1c5dc935fe3f718a979a4b29e0d2f66d45",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 85
+        },
+        {
+          "start": 86,
+          "stop": 134
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 85
+        },
+        {
+          "start": 86,
+          "stop": 134
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.FreshTable",
+      "path": "ComparisonProof/FreshTable.lean",
+      "source_sha256": "8d8bc09be0800436f92bcd22c608f40b0edae9d5d3d20d936587a5bb2461756f",
+      "source_bytes": 6038,
+      "retained_body_sha256": "871cce9bc84f3f04953f93d4ef974e1bafc4b6c13ef55bbad30dd25620292364",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 28
+        },
+        {
+          "start": 29,
+          "stop": 67
+        },
+        {
+          "start": 68,
+          "stop": 104
+        },
+        {
+          "start": 105,
+          "stop": 140
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 28
+        },
+        {
+          "start": 29,
+          "stop": 67
+        },
+        {
+          "start": 68,
+          "stop": 104
+        },
+        {
+          "start": 105,
+          "stop": 140
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.Core",
+      "path": "ComparisonProof/Core.lean",
+      "source_sha256": "cc8fec52067773b7faab7d88d8754f7c0f988ca9144a072e80cd1049d5aef951",
+      "source_bytes": 6258,
+      "retained_body_sha256": "77057be8bf6139d1d54abe096b2c61a805a4d34fc23050920852a422d12d8fec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 83
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 83
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.MarkerPack",
+      "path": "ComparisonProof/MarkerPack.lean",
+      "source_sha256": "53b4a3423352b1892288c2ddebb003646341e57b9b9f3fce2d21ea6833a16063",
+      "source_bytes": 12001,
+      "retained_body_sha256": "bbc5af0da25c92d3adb0f7a427df708f47d2e7d6a16c65ef2b06391cf1739f6d",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 57
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 57
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.TwoTracks",
+      "path": "ComparisonProof/TwoTracks.lean",
+      "source_sha256": "b98f0c696569a39bc450634995bc9e7fc753236be30572f2629fba851b7e1f6a",
+      "source_bytes": 6286,
+      "retained_body_sha256": "130d43a3c2fb6640bb3da97c72423cbda4f5edb304b812427d068a5c9a4945f9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 67
+        },
+        {
+          "start": 68,
+          "stop": 99
+        },
+        {
+          "start": 100,
+          "stop": 130
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 67
+        },
+        {
+          "start": 68,
+          "stop": 99
+        },
+        {
+          "start": 100,
+          "stop": 130
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarGeometry",
+      "path": "HypersmoothProof/PlanarGeometry.lean",
+      "source_sha256": "34b5e097664fc3a557864d0a86dec70ba768c2b96e9eab0f09572ae0a6e7b188",
+      "source_bytes": 4398,
+      "retained_body_sha256": "cf0c508850cd87d54d9cff1078524218823b96e117bcbdf09e103033e96c2cec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.BinaryEncoding",
+      "path": "HypersmoothProof/BinaryEncoding.lean",
+      "source_sha256": "f44c1255fbf92288699724cb0a84287eaa5dcbbc251d32553974bf035390d077",
+      "source_bytes": 4784,
+      "retained_body_sha256": "b3963a64f019d8b33c989cca7dfbeb1ca11b1eb17659b127525ebc3ae1f3075a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 74
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 74
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.BinaryReduction",
+      "path": "HypersmoothProof/BinaryReduction.lean",
+      "source_sha256": "72721ea9c47642c54524b3c9f44a5bbc48e151e12a4e587e1c0973d61a229750",
+      "source_bytes": 4888,
+      "retained_body_sha256": "3f31d99e46dfce439fd51496ef644b8af641d3ebd1616e0b4d434e40e20a3ea3",
+      "scope_depth": 2,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 81
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 81
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarFibers",
+      "path": "HypersmoothProof/PlanarFibers.lean",
+      "source_sha256": "509ff643c7943bba7650f5c48048c5f479239585020dde145914cdff6cf4031b",
+      "source_bytes": 4312,
+      "retained_body_sha256": "da4de2a7905da913c1715b134e3e89ae316f9e98e712e00d9999277cb615ad07",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarAssembly",
+      "path": "HypersmoothProof/PlanarAssembly.lean",
+      "source_sha256": "8f790888d761ae0ccb598ac509713470d310768d184fee246a77fbe004941dc2",
+      "source_bytes": 1493,
+      "retained_body_sha256": "806a961a70f6de6e75e613908c4d6784abd1518684484e0f94c64ecc94f12317",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 112
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 112
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.RamseyBasics",
+      "path": "HypersmoothProof/RamseyBasics.lean",
+      "source_sha256": "faf8288b50cc157a203d066f5fe0a68c5696b5188e2de9b4425d4ca81010af5f",
+      "source_bytes": 13027,
+      "retained_body_sha256": "fd4da63071488dc62b4f07b97f7390e83d3893413d732d771d0468dd51f5450e",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 115
+        },
+        {
+          "start": 116,
+          "stop": 151
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 115
+        },
+        {
+          "start": 116,
+          "stop": 151
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.GalvinPrikry",
+      "path": "HypersmoothProof/GalvinPrikry.lean",
+      "source_sha256": "318f4ead9baa5553e64f62ead76e94accd31680ef9252a6b0ec84898476e1271",
+      "source_bytes": 16071,
+      "retained_body_sha256": "d43fb0f12b6589339498259f372b89acc175c470c8076f30ea8f2c78defa408f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.Overlap",
+      "path": "HypersmoothProof/Overlap.lean",
+      "source_sha256": "0a49427e8b3697a287685cd932e5ed85aeb3c903d1ff17206a8380a76aeee569",
+      "source_bytes": 13816,
+      "retained_body_sha256": "e19af0753eae0bc910f6561d590f8ee1a1d363708482a68141004a90052b10f0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 63
+        },
+        {
+          "start": 64,
+          "stop": 94
+        },
+        {
+          "start": 95,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 177
+        },
+        {
+          "start": 178,
+          "stop": 215
+        },
+        {
+          "start": 216,
+          "stop": 258
+        },
+        {
+          "start": 259,
+          "stop": 299
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 63
+        },
+        {
+          "start": 64,
+          "stop": 94
+        },
+        {
+          "start": 95,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 177
+        },
+        {
+          "start": 178,
+          "stop": 215
+        },
+        {
+          "start": 216,
+          "stop": 258
+        },
+        {
+          "start": 259,
+          "stop": 299
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarBlocks",
+      "path": "HypersmoothProof/PlanarBlocks.lean",
+      "source_sha256": "89da46802d7aa63159e994986addf57f2e8a2ecf5694a146b5c0bc48b2125fe4",
+      "source_bytes": 7799,
+      "retained_body_sha256": "640b17291e41f4bbd1024637d1887e63558e8f79746f0a437528a2fb3a2ee7ba",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 107
+        },
+        {
+          "start": 108,
+          "stop": 151
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 107
+        },
+        {
+          "start": 108,
+          "stop": 151
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarFusionStep",
+      "path": "HypersmoothProof/PlanarFusionStep.lean",
+      "source_sha256": "934d461c6a8d09f5240d5624f74c3346396c2b071390eb38b362250fde367e36",
+      "source_bytes": 11509,
+      "retained_body_sha256": "85fb6ac607608da307339e19be58f97c2dea7c53734d0bb557e6be6682012ea9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarFusion",
+      "path": "HypersmoothProof/PlanarFusion.lean",
+      "source_sha256": "301f3286f718c2dd2d46cf4fae845b378d4376b077e942989759d3445bdb0738",
+      "source_bytes": 4354,
+      "retained_body_sha256": "4168409832cf74f1786b803d06e28b6abb650f5193ed501dc058ab716abdce99",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarProper",
+      "path": "HypersmoothProof/PlanarProper.lean",
+      "source_sha256": "1ea7ba4fd3254865a6676f3a23f50d3be946783feff6090cdf0a1bf53359a242",
+      "source_bytes": 3848,
+      "retained_body_sha256": "fc51c36fcd4044c19eeb3b315192848bd99fb456938931126a23247355741944",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 93
+        },
+        {
+          "start": 94,
+          "stop": 131
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 93
+        },
+        {
+          "start": 94,
+          "stop": 131
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarSelector",
+      "path": "HypersmoothProof/PlanarSelector.lean",
+      "source_sha256": "9ef77cc57b30788a93e28218406141f44cd03ca00375bc6be6cbaa445749ef3a",
+      "source_bytes": 9889,
+      "retained_body_sha256": "f7b1d8a50997db53af823a81090ec4d87cb7c62b88dbeaa9d41edb200c47783e",
+      "scope_depth": 2,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 101
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 101
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarParity",
+      "path": "HypersmoothProof/PlanarParity.lean",
+      "source_sha256": "a07f36c0a6fa7bc60cd722eaa25221f6daa85f915183649a27b5f231fb0ee034",
+      "source_bytes": 6219,
+      "retained_body_sha256": "ecd1e9e2b7e8baf6ca4c717b5b3f2451fa45a35bf2e9d935b4fa6cbf62076f9f",
+      "scope_depth": 2,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ]
+    },
+    {
+      "module": "HypersmoothProof.PlanarObstruction",
+      "path": "HypersmoothProof/PlanarObstruction.lean",
+      "source_sha256": "0e123a93b4d7c14f427cc4f5ff22c4bb934c740ccb07c03c7363428c22823337",
+      "source_bytes": 1727,
+      "retained_body_sha256": "e0269492ad90fbcdfea239118cbc2cfd66b086a3764afc29df883223b63bea19",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 109
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 109
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchShiftFamilies",
+      "path": "ComparisonProof/BenchShiftFamilies.lean",
+      "source_sha256": "3434cdbcf1a94a828016332798cc3e438834d7dbf59ceb8b5373ba5cf9cfe339",
+      "source_bytes": 7363,
+      "retained_body_sha256": "9f97cfa386a74f9bd8864f7017c7e62788670ff8d38b8b965f721d007aa107c0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 101
+        },
+        {
+          "start": 102,
+          "stop": 140
+        },
+        {
+          "start": 141,
+          "stop": 182
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 101
+        },
+        {
+          "start": 102,
+          "stop": 140
+        },
+        {
+          "start": 141,
+          "stop": 182
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPowerReading",
+      "path": "ComparisonProof/BenchPowerReading.lean",
+      "source_sha256": "981fceeb9b0a3fa52c7f775d9c01de4ba4156fb2e29f218705a3f0e473b6bce8",
+      "source_bytes": 3112,
+      "retained_body_sha256": "d00081d6f0250d44f40a6a1502bdd84d78c1897baa22b5b854f156377cf3aeaf",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 113
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 113
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTester",
+      "path": "ComparisonProof/SlidesTester.lean",
+      "source_sha256": "9cf538ddf4c47dca1a0500e21899421c9c03ea8061b40e8070c2cdb776f17552",
+      "source_bytes": 7277,
+      "retained_body_sha256": "9c6f70833263d489bdb31866a7e42f1394cf1b2a4ca14bcfd1611ad7ff37c102",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 158
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 124
+        },
+        {
+          "start": 125,
+          "stop": 158
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesBoxes",
+      "path": "ComparisonProof/SlidesBoxes.lean",
+      "source_sha256": "ac96b39d0015dfd3fec11ec4c2ab07d6772aff4c952963607ac402843cff6c67",
+      "source_bytes": 7909,
+      "retained_body_sha256": "78f782e505b5ecb907694623cc82de5df561f7a091a0b1c7142b8ab7472b7466",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 104
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        },
+        {
+          "start": 73,
+          "stop": 104
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesWords",
+      "path": "ComparisonProof/SlidesWords.lean",
+      "source_sha256": "9c0c7cc5ef6184a4617715c2a2e71302e626fed2c90e56bc7128522d6c80b265",
+      "source_bytes": 7030,
+      "retained_body_sha256": "924ebc04f4469d8ff7c4bae0a28e06f45490c50e3006e842839b4ab0ef017751",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesRankWindow",
+      "path": "ComparisonProof/SlidesRankWindow.lean",
+      "source_sha256": "e1740b5d0335ed5d20ee6ee703a30605f0ece73ecb226be3c661f2a1656cb399",
+      "source_bytes": 7145,
+      "retained_body_sha256": "c94d9ca0833592621d419422507abbab4becd169c83e74b1f16a0d4f470e5d31",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesPaddedWalk",
+      "path": "ComparisonProof/SlidesPaddedWalk.lean",
+      "source_sha256": "f4665690e23f113c2610de0ab3587ca5c451f6030d9e21d10cba55bf23b0693d",
+      "source_bytes": 9874,
+      "retained_body_sha256": "d392590de0413b6b16e1dca695eb620eb8a61ab1210ee45f69fff52c17250bec",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesPairs",
+      "path": "ComparisonProof/SlidesPairs.lean",
+      "source_sha256": "326493ccdbe4925ec1421c8d5e3f56a921575e4f4d638561ebedab6744640b9d",
+      "source_bytes": 6520,
+      "retained_body_sha256": "3b3aec8411f66fa475b31ae5edcf736a985a9275ebca0414817cf4c4e924bbff",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesCorridorLabels",
+      "path": "ComparisonProof/SlidesCorridorLabels.lean",
+      "source_sha256": "2d3b27533b3561b4b3317b2bd8ff2c473c83f8762f7247faf97efe7b7bf5d4a7",
+      "source_bytes": 6933,
+      "retained_body_sha256": "e26e0746260b5a8f726b8b7379e0d896c6a4f03683d922879d07a3e34efb0f33",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 74
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 74
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesCorridorShell",
+      "path": "ComparisonProof/SlidesCorridorShell.lean",
+      "source_sha256": "2da051f66cc8eb821ae00e79d89156b751e2c43618e3d64d1395a338cbcbdd21",
+      "source_bytes": 9413,
+      "retained_body_sha256": "563ecf668c31d366b9d870726caef562f6e491056d895d3442a1073a312f4ea9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTailData",
+      "path": "ComparisonProof/SlidesTailData.lean",
+      "source_sha256": "b5d37a5aabb8b5b8889151ff0a268633ebde170886f74a5e043063a3bb8b9487",
+      "source_bytes": 6031,
+      "retained_body_sha256": "8e6fb9392e2fa7d92bf218338042875b2e62fb29879dc77da994bf3bebd0a520",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesRank",
+      "path": "ComparisonProof/SlidesRank.lean",
+      "source_sha256": "61d7d8a9aa8834b82fdf7cf11971433602bccb9850119f329c1023cef5f919c9",
+      "source_bytes": 5493,
+      "retained_body_sha256": "7fe50c1892510174abdfc711ba5561ebaab3999665457a17466e3b0314fa53b6",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 88
+        },
+        {
+          "start": 89,
+          "stop": 141
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 88
+        },
+        {
+          "start": 89,
+          "stop": 141
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTransportUnits",
+      "path": "ComparisonProof/SlidesTransportUnits.lean",
+      "source_sha256": "4878b2f1814de98df0a3e47d6cb4814dff80a7c7fc1b2aa202eb27bf1cb3e8f0",
+      "source_bytes": 6166,
+      "retained_body_sha256": "ee304d8282f93c2b48b97412f7c982722bbcbc8729ed1726c2f3b43171e73b79",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 71
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 71
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTransportMacro",
+      "path": "ComparisonProof/SlidesTransportMacro.lean",
+      "source_sha256": "b1adec238520d9769c5a19f38803ce55c94995b25a5e96906009b5b32a149e9a",
+      "source_bytes": 11037,
+      "retained_body_sha256": "bc32180ccae842e3e5f23534ae582d6dc61a470a70310bdc431467a20ed3764c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesTransport",
+      "path": "ComparisonProof/SlidesTransport.lean",
+      "source_sha256": "dc8a1b9cc7152687525bf8a074be7d707101aa81c92d5fe23d998418681d9d6b",
+      "source_bytes": 6262,
+      "retained_body_sha256": "5078b3ac5a018f8edf49397894d94cbf122324612c2210be62a31c097f736521",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesRationalDensity",
+      "path": "ComparisonProof/SlidesRationalDensity.lean",
+      "source_sha256": "f8738f10536fc97cc98775cb4dda779486169306d1b3341e4e5ffcfcc08d3435",
+      "source_bytes": 4278,
+      "retained_body_sha256": "e60df3f9ed21ec7afd7e5fdffe6fb5b845a6e62ecc034a03f0a532eb85d05042",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 95
+        },
+        {
+          "start": 96,
+          "stop": 130
+        },
+        {
+          "start": 131,
+          "stop": 152
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 95
+        },
+        {
+          "start": 96,
+          "stop": 130
+        },
+        {
+          "start": 131,
+          "stop": 152
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsBasic",
+      "path": "ComparisonProof/PeriodsBasic.lean",
+      "source_sha256": "64f5d7f5d50cc03e21b94342ba150dcbbddd937ff92cabf5dad8da47673f11ed",
+      "source_bytes": 7575,
+      "retained_body_sha256": "3721700d798c550bb212fde7a07e6d69909e7c85d92e9cba71ebfb256a65243a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 81
+        },
+        {
+          "start": 82,
+          "stop": 124
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 81
+        },
+        {
+          "start": 82,
+          "stop": 124
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsRational",
+      "path": "ComparisonProof/PeriodsRational.lean",
+      "source_sha256": "fcbc73becca6f41d1b1a666adce284f6255ca8f07b3f151928bd3f8dab609f0e",
+      "source_bytes": 6995,
+      "retained_body_sha256": "d2d2a445fcda3607323ac1a03b2e8278dede1aed2a4f863af1fa0fc8fa6c05b0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 74
+        },
+        {
+          "start": 75,
+          "stop": 121
+        },
+        {
+          "start": 122,
+          "stop": 163
+        },
+        {
+          "start": 164,
+          "stop": 205
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 74
+        },
+        {
+          "start": 75,
+          "stop": 121
+        },
+        {
+          "start": 122,
+          "stop": 163
+        },
+        {
+          "start": 164,
+          "stop": 205
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesIntegerCone",
+      "path": "ComparisonProof/SlidesIntegerCone.lean",
+      "source_sha256": "03a57b4e1a681be5d342bf0517b4a443201ff75531fae0e56beb5c1644226575",
+      "source_bytes": 3860,
+      "retained_body_sha256": "5c4c43fd988803d84ad30e5753b6c29d224df9738fac4e4cbdb3f6d927399e51",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        },
+        {
+          "start": 45,
+          "stop": 78
+        },
+        {
+          "start": 79,
+          "stop": 117
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        },
+        {
+          "start": 45,
+          "stop": 78
+        },
+        {
+          "start": 79,
+          "stop": 117
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesChartReal",
+      "path": "ComparisonProof/SlidesChartReal.lean",
+      "source_sha256": "a6b329726202aeee475871052292564766a6d55beb77d390fb7157ed3699db99",
+      "source_bytes": 6805,
+      "retained_body_sha256": "6b7845836155e9bb208a7a6c0d29a7497d556bd14d2ad204df6f21987d1c37c0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 81
+        },
+        {
+          "start": 82,
+          "stop": 135
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 81
+        },
+        {
+          "start": 82,
+          "stop": 135
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesIntegerGeometry",
+      "path": "ComparisonProof/SlidesIntegerGeometry.lean",
+      "source_sha256": "ab12a991c0f256b27bd68e63a93118e0bd45894cf38316ca5ca94c02c2d0020a",
+      "source_bytes": 5790,
+      "retained_body_sha256": "d16c63fa25afd2c1fe850bcb6699e7ac5694437dc9e44100ee61cc928dad891a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesBudgets",
+      "path": "ComparisonProof/SlidesBudgets.lean",
+      "source_sha256": "d7b27817d049ff2f936725a0ef1b18f9b09b80138922ae3f693254e3591d2953",
+      "source_bytes": 4397,
+      "retained_body_sha256": "b59dc170b519d3d44be466058de65a67d4b65ee1221601609f9ce4b973734b1f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesPacking",
+      "path": "ComparisonProof/SlidesPacking.lean",
+      "source_sha256": "9ca8303e6a654055b6c5c0f278024a6aa9fc2dc624785e96a87b688415660cfc",
+      "source_bytes": 12207,
+      "retained_body_sha256": "e22140f37bd494c8e207efc6bad6d3762e6fbde3e09a5767b33ab78811c755ae",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 74
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 74
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesPackedBoxes",
+      "path": "ComparisonProof/SlidesPackedBoxes.lean",
+      "source_sha256": "1de3702626e45b6fc4d4b0ac3980b54b57715bb7fb33d2f517c8c38bf02b4f74",
+      "source_bytes": 8173,
+      "retained_body_sha256": "156f0fb3919c61c82ee7b83072460c45337d0b4835efa6af42c2b6841ddbc67c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesSelection",
+      "path": "ComparisonProof/SlidesSelection.lean",
+      "source_sha256": "de45ceac3f767459075568e6f2c7d1212c8b08aca49ab4b4360dfe5caabcada5",
+      "source_bytes": 8073,
+      "retained_body_sha256": "a7d7ebcc0986d61d6a6188458a969050036d8ca0be7a26e96b60bf002e1cd0b1",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesCropMeasurable",
+      "path": "ComparisonProof/SlidesCropMeasurable.lean",
+      "source_sha256": "a98bca64efe964f8caf6289a806d296b6326cafd8ad2bf89a6f7897b0808fad3",
+      "source_bytes": 6352,
+      "retained_body_sha256": "f487ae9d6b31416063507bf0b6c60d1282d8c10b857705f74dd8fc439deb5d6f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 97
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 97
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesReading",
+      "path": "ComparisonProof/SlidesReading.lean",
+      "source_sha256": "632f72f984c1a8ef5a7e97ee5dc757e12e74db9a8beaf1f4058f637c52ed0b5f",
+      "source_bytes": 6106,
+      "retained_body_sha256": "25395be0ae3f1ab84bd22ce98ccc02515093f22885a51b268e06f71793c17092",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesJoin",
+      "path": "ComparisonProof/SlidesJoin.lean",
+      "source_sha256": "b24aa35fadff47270e9ce25432bb468147413e548c932ecf979120c5bc61df18",
+      "source_bytes": 7371,
+      "retained_body_sha256": "2a01ecf3f5f3f4ac1134f07a836c81c47f86ce4388a51155add58bf17ab55c41",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 74
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 74
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesShellPaths",
+      "path": "ComparisonProof/SlidesShellPaths.lean",
+      "source_sha256": "7495f679e95684f9c6a440659914144dc17e2f6f11ca65d9eeac3d74590e11fd",
+      "source_bytes": 8325,
+      "retained_body_sha256": "47d3fad6a4f2da6eb5b6707c72077d21087db7334a5b5d7162df5df2cb81bb77",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 70
+        },
+        {
+          "start": 71,
+          "stop": 110
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 70
+        },
+        {
+          "start": 71,
+          "stop": 110
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPower",
+      "path": "ComparisonProof/BenchPower.lean",
+      "source_sha256": "bb35e6de6f98e3607a0052abd79d7fdce773a13ae320902d2b6e158f2340fa74",
+      "source_bytes": 6635,
+      "retained_body_sha256": "fd1f17c4babbb189d83493d503848c265984a707d1fb8a74e1294258528ee4e1",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 79
+        },
+        {
+          "start": 80,
+          "stop": 116
+        },
+        {
+          "start": 117,
+          "stop": 156
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 79
+        },
+        {
+          "start": 80,
+          "stop": 116
+        },
+        {
+          "start": 117,
+          "stop": 156
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchCategory",
+      "path": "ComparisonProof/BenchCategory.lean",
+      "source_sha256": "7328903f684bea98b5e1701833c587b6ec025495ea882a150aee0b30256c0223",
+      "source_bytes": 4160,
+      "retained_body_sha256": "8839e69b8d709936b622dea71005a8c69735cc18258b7bde3e6890faa09bfd8a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchCube",
+      "path": "ComparisonProof/BenchCube.lean",
+      "source_sha256": "0f4279027a2841ea4a18b1d0de43683412a13df0245c1e2a7c3625f76b60d91f",
+      "source_bytes": 4341,
+      "retained_body_sha256": "893c2394ce84107877b66442f3a6ca0b1859257f43218f0e425ad0d51ab2fa76",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 64
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 64
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchTailPerturb",
+      "path": "ComparisonProof/BenchTailPerturb.lean",
+      "source_sha256": "d8b26eca863e08a9f1e702351be476dafdc20efdcb68bed7d6c2caa1cede61d3",
+      "source_bytes": 7055,
+      "retained_body_sha256": "ad1c03ce2cf2877dd406b233610474eeb54bac320687228509f8aaba766832af",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 32
+        },
+        {
+          "start": 33,
+          "stop": 70
+        },
+        {
+          "start": 71,
+          "stop": 108
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 32
+        },
+        {
+          "start": 33,
+          "stop": 70
+        },
+        {
+          "start": 71,
+          "stop": 108
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchBoundedApprox",
+      "path": "ComparisonProof/BenchBoundedApprox.lean",
+      "source_sha256": "3728739d3184cc965d5eeab2be905d35cc224e44c3335970969a3cb486348f81",
+      "source_bytes": 11258,
+      "retained_body_sha256": "820b77f8cf1e720e51884edfaa3b6fff69ab11ab48cac65f848993cc4b87eb03",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchBoundedShift",
+      "path": "ComparisonProof/BenchBoundedShift.lean",
+      "source_sha256": "7c16825cade716113b5d175f84580b147e7dc18ce425bf4e16482b48344c54b7",
+      "source_bytes": 5303,
+      "retained_body_sha256": "06c1968b685e7bbafff5a8951f01e37add2eaee01b7c4b8138b34c7752a21e0c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 69
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 69
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchJumpQuotient",
+      "path": "ComparisonProof/BenchJumpQuotient.lean",
+      "source_sha256": "1617cf455f4ba7359bbf30bb9eda654b005c90ba8df883dfda998dfa6f8f58c7",
+      "source_bytes": 4187,
+      "retained_body_sha256": "b9d816de3e7e07411f278627d508b6d5fc110fa0472e5ed102ffe52484fdef7a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchOneMap",
+      "path": "ComparisonProof/BenchOneMap.lean",
+      "source_sha256": "5d51a76d9990670e3975c9dca529a271f6ce8fb5453085cdc3ecd16e51936d35",
+      "source_bytes": 17395,
+      "retained_body_sha256": "914a3001b1f8b688b8d0d1ed8bc6d60cd3e2837d7b2f499f67d980c10782f53f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchActionJumps",
+      "path": "ComparisonProof/BenchActionJumps.lean",
+      "source_sha256": "cb5f928745dca229cf6d7c8e6343ddd32b229b7f32e99bd7e0ed267b1f96b089",
+      "source_bytes": 4777,
+      "retained_body_sha256": "f1361f46ea55e85534bd6457074c730446ab4850ad5953684f271ec40f27b500",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 109
+        },
+        {
+          "start": 110,
+          "stop": 144
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 30
+        },
+        {
+          "start": 31,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 109
+        },
+        {
+          "start": 110,
+          "stop": 144
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchBoundedStrict",
+      "path": "ComparisonProof/BenchBoundedStrict.lean",
+      "source_sha256": "0daf2a708fddbc77230e51e0a872bbb2285ab15da781884a7244a32607be066c",
+      "source_bytes": 9339,
+      "retained_body_sha256": "a770c21b8493a0feb62aa08628364dfb9014eda7ea1b7eb80ce5ee319c0b41fa",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 120
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 120
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarBasics",
+      "path": "ComparisonProof/BenchPlanarBasics.lean",
+      "source_sha256": "21d8dc9c375c042c6e64f0803237ad4a46a931933d73a1ef5352004e28c7a454",
+      "source_bytes": 4058,
+      "retained_body_sha256": "e9175f768d24ee88537118b56e0bef6609ea40f94dfd56b37b7c97610f040808",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 104
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 104
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarCode",
+      "path": "ComparisonProof/BenchPlanarCode.lean",
+      "source_sha256": "4beb59568d438e161249c0e45cab01bf0ba4304243de3a6711e4f63837274fa3",
+      "source_bytes": 4882,
+      "retained_body_sha256": "e2285bcba290695bede7714e47e9b42fbae7e2ef28fae01e006df4f3c8885224",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchRankOne",
+      "path": "ComparisonProof/BenchRankOne.lean",
+      "source_sha256": "3bb3e9f3c1c7f9be70a3bb2bf98d6e3315f72c39d795e1980217d664f07889e3",
+      "source_bytes": 11669,
+      "retained_body_sha256": "f025f4523af0093bb7ba65e77bd6c8f774d9cc06cf02617c936c59470894410b",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 78
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 78
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.LatticeBasics",
+      "path": "ComparisonProof/LatticeBasics.lean",
+      "source_sha256": "6bc2b33d899697fba3a70272bb630e1d931f769e172b7c1229ec39fd3ec2c192",
+      "source_bytes": 7509,
+      "retained_body_sha256": "a0c3d3aed77c6d85e7eb4127ad7934876635108692de7e52758c50f857e8e48b",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 109
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 109
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarks",
+      "path": "ComparisonProof/PeriodsMarks.lean",
+      "source_sha256": "96e7da646b7664a802da797965c9e04fd4cee40ce2c65b034574816fe02bd8fd",
+      "source_bytes": 7421,
+      "retained_body_sha256": "0ff6673a462ff6a67df348abfa89e028df06405017138c515dd0c6005193ab43",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsCrop",
+      "path": "ComparisonProof/PeriodsCrop.lean",
+      "source_sha256": "ed1d88248d284fbcf9da1f69ba46582bf7a76bae61afb6b2c31a2834ac388e85",
+      "source_bytes": 7780,
+      "retained_body_sha256": "e0a4fd6515f22d81f6cc8d804a11d2a5aa6783ace6fda1277231c82105dcfe58",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 71
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 71
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsLatticeBasis",
+      "path": "ComparisonProof/PeriodsLatticeBasis.lean",
+      "source_sha256": "3a2118033f79951e6ad97bc9dde43a9ce2fd46c95e7edc7284fdee5682b9aed6",
+      "source_bytes": 9601,
+      "retained_body_sha256": "ed743522227fd4857a8bf7800385acf57d44b9eb25cef9b7e33ebd4356f0a4de",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 132
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 132
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsExpansion",
+      "path": "ComparisonProof/PeriodsExpansion.lean",
+      "source_sha256": "799f08fe3441d0bd150e53638042615b01550fd29d2d58dbe67b9955a2daf933",
+      "source_bytes": 8865,
+      "retained_body_sha256": "7a2f61e9d9a569f04632d19d9443cf30a4620b042c6398d7b6c851844a7f7067",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsNames",
+      "path": "ComparisonProof/PeriodsNames.lean",
+      "source_sha256": "671d800b5f3b294c2bdf5d505d2ae129f8dcd1944c584b09f5409b995bc14456",
+      "source_bytes": 8256,
+      "retained_body_sha256": "e852a406a6e539865c5327105939209b8ffc414a358c2c1f6f496eff8bef5e19",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 103
+        },
+        {
+          "start": 104,
+          "stop": 163
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 103
+        },
+        {
+          "start": 104,
+          "stop": 163
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsPadding",
+      "path": "ComparisonProof/PeriodsPadding.lean",
+      "source_sha256": "85dc96882e3f5ed112c12f0d5489aed4461ccd9a5431a8f5e40de689d427769e",
+      "source_bytes": 6342,
+      "retained_body_sha256": "49c219b6e890f2f2319bc720097952e5326854c5a98492506993e520188f2c86",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 88
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 88
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsGluing",
+      "path": "ComparisonProof/PeriodsGluing.lean",
+      "source_sha256": "1a15c08bf5889210d82105369dc08f068abb38a29d813267e25a8203080c5bd5",
+      "source_bytes": 5772,
+      "retained_body_sha256": "1189adbb4da676de58b427aad53f72f5b72c67e5587ca88e65e8f7eb4e6013a1",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsRank",
+      "path": "ComparisonProof/PeriodsRank.lean",
+      "source_sha256": "7e7758a7c351e23bc98c63cf578fe1196e0ab6642f598e07617fb29c920ca802",
+      "source_bytes": 6334,
+      "retained_body_sha256": "7485556faeb673f8a91fe381fadb8a91adf2a05a0f1be8a48e999ca503b2e8c5",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 72
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarAbsorb",
+      "path": "ComparisonProof/BenchPlanarAbsorb.lean",
+      "source_sha256": "f8d54e65b42b99ab909a6b3f95e4307528cd28b421e08240b44510c67f2e7a02",
+      "source_bytes": 16017,
+      "retained_body_sha256": "e89e410a34c15b4b685b00cf9c469ca53be85054929afcd48bde2dec9dfc1e1f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.AffineChartSubsequence",
+      "path": "ComparisonProof/AffineChartSubsequence.lean",
+      "source_sha256": "450c9a18cba87212a9b5ea0166669dbdd7d7f9889be700bcbbe7461cee9a1b1f",
+      "source_bytes": 5592,
+      "retained_body_sha256": "1e1c6e6ef3677896c31c5f0b614d5ef83f031e5246269222af7f4b218b2590bc",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 71
+        },
+        {
+          "start": 72,
+          "stop": 110
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        },
+        {
+          "start": 28,
+          "stop": 71
+        },
+        {
+          "start": 72,
+          "stop": 110
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.AffineChartRational",
+      "path": "ComparisonProof/AffineChartRational.lean",
+      "source_sha256": "0e971ba07663e52bf0312b967a3a48d6ec64ef4d5353702bdd92191fa6579cf0",
+      "source_bytes": 5963,
+      "retained_body_sha256": "8ec4aac7ca675df828fbb031c990bd893201556881f326c875818591d1be8737",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 90
+        },
+        {
+          "start": 91,
+          "stop": 143
+        },
+        {
+          "start": 144,
+          "stop": 187
+        },
+        {
+          "start": 188,
+          "stop": 242
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 90
+        },
+        {
+          "start": 91,
+          "stop": 143
+        },
+        {
+          "start": 144,
+          "stop": 187
+        },
+        {
+          "start": 188,
+          "stop": 242
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.AffineChartGeneration",
+      "path": "ComparisonProof/AffineChartGeneration.lean",
+      "source_sha256": "4caa4350db298e42b7c75b6dcf189a5598d890c833fe25e8526c03303166c000",
+      "source_bytes": 7861,
+      "retained_body_sha256": "95cba6357ff89013e8519666d0dfbdecd6ae90f191a99eecf71adc96f4a4f20c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.AffineChartBasis",
+      "path": "ComparisonProof/AffineChartBasis.lean",
+      "source_sha256": "0c9aa495c65a737bb43bc919105238dd641ebd5330e7246a5887fda5a549f7a6",
+      "source_bytes": 6904,
+      "retained_body_sha256": "3d315e77c23cef7752f76328935f99d0d9157c365cfde65137279ed3c6bf94cd",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.AffineChartPivot",
+      "path": "ComparisonProof/AffineChartPivot.lean",
+      "source_sha256": "0502aa432f68494026bf5b2a0a24892ff12c5377806dcbb7579f0fc624ba840e",
+      "source_bytes": 7722,
+      "retained_body_sha256": "d852db97000d683b9fbc8a2ad41e82da812ac7e0b6b1175dff6c90b3dba5e33a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.AffineChartIntegralBasis",
+      "path": "ComparisonProof/AffineChartIntegralBasis.lean",
+      "source_sha256": "20ed7bc0b1f487425ab7f3cc33aa0c178f4beb7fb01175e2d08f5a740ae8ddab",
+      "source_bytes": 4241,
+      "retained_body_sha256": "78eafb3c75172156057debd2d14b99145dadab0906eb8c4ac00ed95bad7638d1",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 78
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 78
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.AffineChartInteger",
+      "path": "ComparisonProof/AffineChartInteger.lean",
+      "source_sha256": "03be40f9755faffd73bd846cdb0876f2ed2a5eaa8e490d1b47a4715623392d3d",
+      "source_bytes": 5351,
+      "retained_body_sha256": "66015b1e223e2bc656d70c4d5ce2c88cb618095a6ad135bb1cddfe4516b8efa5",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.AffineCharts",
+      "path": "ComparisonProof/AffineCharts.lean",
+      "source_sha256": "08dbae48ae566e7156b7e4d24d16d20051abf1c1ef84b4a7e4ce79b2deb09934",
+      "source_bytes": 5273,
+      "retained_body_sha256": "dcb3a3b1ed5b1f73a9f6a699fbc9b9e360d7362a614cfd5caefa6a9a662fd153",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 89
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 89
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesBoundary",
+      "path": "ComparisonProof/SlidesBoundary.lean",
+      "source_sha256": "3af371311eed56b627f771de15bed8e5be79098a335c192dd37153129328af39",
+      "source_bytes": 6323,
+      "retained_body_sha256": "a20f0c87a749797a4786ecc08e5f7aec143635ef60386e41708553830ef4c76c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 75
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 75
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.ResidualChartPlane",
+      "path": "ComparisonProof/ResidualChartPlane.lean",
+      "source_sha256": "10d81fbd5a59c2312354ab7f5d59a3fb744f73531d1d7bdad8adb168a14aa48a",
+      "source_bytes": 7588,
+      "retained_body_sha256": "fe540b8344956dfa26e998d5339097ea63784bb8470dd7894e1483a6166a01e5",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 119
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 119
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.ResidualChartBudget",
+      "path": "ComparisonProof/ResidualChartBudget.lean",
+      "source_sha256": "d55bbf17ae2f8cc6d95e59a175efaac49f2f248e0b248ca2fa038cde5e9ce9cb",
+      "source_bytes": 9008,
+      "retained_body_sha256": "aa4897b1249128f7a05891034fd98ce306e4b6f1fcb5f763ad7bc5447965e6b0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 77
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 77
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.ResidualChartTransport",
+      "path": "ComparisonProof/ResidualChartTransport.lean",
+      "source_sha256": "425618b2f394d92be072ce564711067a8648e7fee85166989226b12c148d17ff",
+      "source_bytes": 7157,
+      "retained_body_sha256": "e8283c3c70b0d28f5cf2ae93f08ee875cf62f5d5e385b9d82fa194c148cb4bbb",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesStabilize",
+      "path": "ComparisonProof/SlidesStabilize.lean",
+      "source_sha256": "e4987915cd07a4ad5ec61c398baa1e599061f6415f7d51baa5556ee63a7a8ec6",
+      "source_bytes": 10449,
+      "retained_body_sha256": "3d12595cbe2135ae67e754a8bde608a913746c03a83316a0b80b3b1712ce9ee7",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.ResidualNonreduction",
+      "path": "ComparisonProof/ResidualNonreduction.lean",
+      "source_sha256": "61a9ea44081c10bbe68739748095777a8a377799f2d71bd0559bc679b52c232a",
+      "source_bytes": 5962,
+      "retained_body_sha256": "152cad5a3fb967616d8863fd97c6dab99894b77efcafe184fc75eb4f0bcbdbcf",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 84
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 84
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SiteAxis",
+      "path": "ComparisonProof/SiteAxis.lean",
+      "source_sha256": "8d3b93098aa693f2fd0767f34ed1ccfb943a20f579bf98c8c84f048bdf101487",
+      "source_bytes": 700,
+      "retained_body_sha256": "81334a4485b2452f19eb53adea5ff6fe329c12cd1876e14b228ffcc7f2a5ae68",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClock",
+      "path": "ComparisonProof/PolygonClock.lean",
+      "source_sha256": "f11081869389ca44ab289890aeb9b484cffc4173875b6da77c04dbba1c7264b0",
+      "source_bytes": 1593,
+      "retained_body_sha256": "ccc5e1e273591fab3f1b34f2f4a76bba48d75e803b18403702e8929cb66c96d9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 31
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 31
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.RayTables",
+      "path": "ComparisonProof/RayTables.lean",
+      "source_sha256": "d539355c1f80df9503ccf498e7d6212d5a14259c29e3e755be1a9c2e77b96fe6",
+      "source_bytes": 3874,
+      "retained_body_sha256": "213ff97e2a5943c8b9b4f79a91c7d4af671d2863907e5035dfd48566e572c5ea",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 115
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 115
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonProjection",
+      "path": "ComparisonProof/PolygonProjection.lean",
+      "source_sha256": "2d622dd59c2cd5d79ce511ea81334e395d8dd74b82efa3d0d8f032590b41e380",
+      "source_bytes": 2342,
+      "retained_body_sha256": "ef4f65fe7561115d368dcb46899f363dc0019c483a1f69478a0c6ab5c7abfc50",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 114
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 68
+        },
+        {
+          "start": 69,
+          "stop": 114
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonCode",
+      "path": "ComparisonProof/PolygonCode.lean",
+      "source_sha256": "dff783ceb8c7eef4480f6e06abdb337f777a844c526f8a5b6204b037552e6ef4",
+      "source_bytes": 6091,
+      "retained_body_sha256": "a1a936bd434cbbf30ee4a02842dc20b550e37e3c54d2e0bd9923f1dd53e554ee",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.MarkerResidual",
+      "path": "ComparisonProof/MarkerResidual.lean",
+      "source_sha256": "cc682dd71cf095bbf0e2b47c8b83a093ac9b610f15406e5251587a3dc2ef98cd",
+      "source_bytes": 7826,
+      "retained_body_sha256": "33a1ecd2fbfd4571925df030d8e4f3251671a9a7e11d2564f0e82386e3e785d4",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 70
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 70
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonResidual",
+      "path": "ComparisonProof/PolygonResidual.lean",
+      "source_sha256": "ef6fd6f8e50d04202ce8b78051727b70e808338fe91a3516d6b51aeeab4c60b1",
+      "source_bytes": 4388,
+      "retained_body_sha256": "0a88b23be684af9dbb9d4f08a32692932c315f6f4b9d1092460a5b359be5f115",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 72
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 72
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.VerticalLevels",
+      "path": "ComparisonProof/VerticalLevels.lean",
+      "source_sha256": "47b2d5d72bff30f1ecf81211df552504f8cc3f030017bcf49cf44ea3c40bbe32",
+      "source_bytes": 6591,
+      "retained_body_sha256": "236c2327681879aa86bb689bbd6ddc1b6450d822fb3467a9d203e94099402cc0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 71
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 71
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.OrbitLimits",
+      "path": "ComparisonProof/OrbitLimits.lean",
+      "source_sha256": "04de78916cbdad3fcf121c5fa6553ad841c2d0840e6832bbbc19f1795137d5bd",
+      "source_bytes": 7752,
+      "retained_body_sha256": "bfb4dd85bd5e63aa75881533087af91382dd9e4f95f7edf22ed51175b0753856",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 115
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 115
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.OrbitCounts",
+      "path": "ComparisonProof/OrbitCounts.lean",
+      "source_sha256": "2a7aab07876b83fe16f53e23fadc454a89200bda385ab4d4fab6753cff0f090d",
+      "source_bytes": 9895,
+      "retained_body_sha256": "19c91dddb89c7ceaf5ae1776a06d6b828e397dde59b229a1716c1f050cbb14d6",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 71
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 71
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.OrbitLabelSplit",
+      "path": "ComparisonProof/OrbitLabelSplit.lean",
+      "source_sha256": "98ae39807780453ee5b9f35fb6dd756dc811a5d63a965bd1b40e4b72e987bfd8",
+      "source_bytes": 2603,
+      "retained_body_sha256": "6a723573da250d266d26fd055a7b7373a380c4240b39a6af7a49346b1e139ed0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 71
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 71
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.CountableSelection",
+      "path": "ComparisonProof/CountableSelection.lean",
+      "source_sha256": "b649cce6b24d00a5702e66b1ee64f1e85131d24e67c181923ce731e63a673cf3",
+      "source_bytes": 1625,
+      "retained_body_sha256": "265890dc62aced93b335cdbe83af5347f328d68e65434cdb72a7768a3d37ffe9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 58
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 58
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.OrbitLabels",
+      "path": "ComparisonProof/OrbitLabels.lean",
+      "source_sha256": "91588256ad864f6eb7c15f5ea9cb61fb46b24f28172dd98d73a4d349549f0f05",
+      "source_bytes": 8673,
+      "retained_body_sha256": "ccdff36c29fe03c03501348efa3bfd3e9f197608e376cea702f59912b2a05a88",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 80
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 80
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.InfiniteProduct",
+      "path": "ComparisonProof/InfiniteProduct.lean",
+      "source_sha256": "0153439ce07d4c14ea941164df15e092fcf2c081210d8051e691ead9275c5d7b",
+      "source_bytes": 5081,
+      "retained_body_sha256": "fb29cc574eab637ac997495e0da0d955a6c6a633013481c2b47104f3f4a9d6ff",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 67
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 67
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.FiniteTail",
+      "path": "ComparisonProof/FiniteTail.lean",
+      "source_sha256": "6315562b5c657e99147041b6a270efe99319f7e5c4ca0f66a18feba645ec6c22",
+      "source_bytes": 3563,
+      "retained_body_sha256": "82d3f1d58e98c86ac60f5c091bd94884cc6f07f7aa93d92fc96fd89d3620eefe",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 66
+        },
+        {
+          "start": 67,
+          "stop": 108
+        },
+        {
+          "start": 109,
+          "stop": 141
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 66
+        },
+        {
+          "start": 67,
+          "stop": 108
+        },
+        {
+          "start": 109,
+          "stop": 141
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.VerticalCode",
+      "path": "ComparisonProof/VerticalCode.lean",
+      "source_sha256": "483602ea709b660481d1fa78b5609d34374eb31b8eb21463b15fe7fa9576e0c9",
+      "source_bytes": 4907,
+      "retained_body_sha256": "64d55961079985131a31ace77b98fc4eee22b18937b2a4634b7e8753337f28ef",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 110
+        },
+        {
+          "start": 111,
+          "stop": 146
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 110
+        },
+        {
+          "start": 111,
+          "stop": 146
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClockGeometry",
+      "path": "ComparisonProof/PolygonClockGeometry.lean",
+      "source_sha256": "247e676cfa408313e70a2f354fa8dc38868e36418fdd84fa7ffdbe3733f62249",
+      "source_bytes": 7901,
+      "retained_body_sha256": "81de6032b84dafae2806f4db979c846e69479e7a05165c5ad7ed29e3e8ed01ce",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClockEmbed",
+      "path": "ComparisonProof/PolygonClockEmbed.lean",
+      "source_sha256": "354eeb06edc57e20e0119c1d0a8eb0753d9a9899cc93fb501fc73043a7a07456",
+      "source_bytes": 4907,
+      "retained_body_sha256": "05dd545d3f10469a923a2cbef1490e8bfa0d0df3b63cb93ed5923e9b7b3c6054",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClockTime",
+      "path": "ComparisonProof/PolygonClockTime.lean",
+      "source_sha256": "27905716c387aa0b07444d6bfea6ddc7e62cda347ad652970a65a78aaa55fe12",
+      "source_bytes": 6964,
+      "retained_body_sha256": "e401829baf9e9da9d70b8de76fc963c56379665edfcb0cfdfdd9d9412c4c63f9",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PolygonClockExistence",
+      "path": "ComparisonProof/PolygonClockExistence.lean",
+      "source_sha256": "7d99035cecce1b8feb96c173f4686e9392285951a512fbb145e8f8cd64a03525",
+      "source_bytes": 6457,
+      "retained_body_sha256": "b3b3ff832c7ebca62d29fd32daabf394a9a8c9ddbfd545dd0ffb1f05cecaaeea",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonPeriods",
+      "path": "Solutions/ComparisonPeriods.lean",
+      "source_sha256": "d2084ac35612830847a75d95a52d22a7dea3dc7c43f0795896b341596bafde7e",
+      "source_bytes": 649,
+      "retained_body_sha256": "2f7c7ed83f3aea733610454c39a1cee8dc571020ab26fdb1b52059035ebb2ee3",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonPolygon",
+      "path": "Solutions/ComparisonPolygon.lean",
+      "source_sha256": "12f13eb35b3ce37f9a662f69b70570c7bb660dd8233c07513ac123d6878b8376",
+      "source_bytes": 2584,
+      "retained_body_sha256": "f050560c4307f182e4eca0811ec644a9b8611d73f0255989d9abe7855d6c63b5",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 118
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 118
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.VerticalProduct",
+      "path": "ComparisonProof/VerticalProduct.lean",
+      "source_sha256": "7483a6300fc28caac5af6c7a6fd090b76221c298c833f555b494042ed90b0495",
+      "source_bytes": 7685,
+      "retained_body_sha256": "352f8e9c9e12700d2c757daf77f47422f8cf4edf021413fa4aedb940644ee8f6",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 70
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 70
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PartitionGluing",
+      "path": "ComparisonProof/PartitionGluing.lean",
+      "source_sha256": "1dce08cb6e5b366bc4f275a77768997fbba596167e4fae883935aa58a46ed188",
+      "source_bytes": 5928,
+      "retained_body_sha256": "656c47efc3411a51ec7b5e38214e56b498d166961be57f018169302c87d42d01",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 32
+        },
+        {
+          "start": 33,
+          "stop": 74
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 32
+        },
+        {
+          "start": 33,
+          "stop": 74
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.ResidualDefects",
+      "path": "ComparisonProof/ResidualDefects.lean",
+      "source_sha256": "dab5f2944fd809375ece8ed24dd4a7da98b66b3e4bf7843933d75639c740aa15",
+      "source_bytes": 9902,
+      "retained_body_sha256": "9cda32e34796eb3ede182976a0028505d2bd6b2434ad7cc20e53f670a59e5631",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 74
+        },
+        {
+          "start": 75,
+          "stop": 109
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 74
+        },
+        {
+          "start": 75,
+          "stop": 109
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsHyperplane",
+      "path": "ComparisonProof/PeriodsHyperplane.lean",
+      "source_sha256": "a41d095afd9e668730ef9024cab632963efebeb56936a52d25170ae6ae3eb0e2",
+      "source_bytes": 5680,
+      "retained_body_sha256": "40395b5a0bc43a3dc8b7b5e47376250044cd409dc623e561b8e6191a9a3655bc",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 91
+        },
+        {
+          "start": 92,
+          "stop": 142
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 91
+        },
+        {
+          "start": 92,
+          "stop": 142
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarkedSelection",
+      "path": "ComparisonProof/PeriodsMarkedSelection.lean",
+      "source_sha256": "fad182330de22081df71cac109d931bf1547dd273896c5a3b423902e920dec81",
+      "source_bytes": 8540,
+      "retained_body_sha256": "e3faa4a4ae7c847a0b7f0cccc393f97d8dfb3d33c473f8301eb54502c3e228ad",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 80
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 80
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarkedBounds",
+      "path": "ComparisonProof/PeriodsMarkedBounds.lean",
+      "source_sha256": "ae003da469ef9e8bc5b1ce3bd517c015bcc3968c0c5e86bb71b5e01b4a4e1d5b",
+      "source_bytes": 9327,
+      "retained_body_sha256": "2dd49faad784ff9ed4b24aacafec86278c043998b78206ec793becf955a421f1",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 121
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 121
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarkedFinite",
+      "path": "ComparisonProof/PeriodsMarkedFinite.lean",
+      "source_sha256": "551eef382ef4c66de5285ea9cbc9120e982b325c656cc4d35f2b91ce0b5ca92a",
+      "source_bytes": 6780,
+      "retained_body_sha256": "b90dd607aaa2c1e54b1900ca19953e04bef72f9e654798f4aaaae9b1b77cc130",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 83
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 83
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMarkedArithmetic",
+      "path": "ComparisonProof/PeriodsMarkedArithmetic.lean",
+      "source_sha256": "7ef75a13e7d299ad564b81267e53058741544a9404f5e41374a42990a548af04",
+      "source_bytes": 8571,
+      "retained_body_sha256": "58cebb1feeaf511b1365556f9cbcfe1c7257bf37b71607dcb10db2638280ecbb",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.PeriodsMissing",
+      "path": "ComparisonProof/PeriodsMissing.lean",
+      "source_sha256": "c9bb9813e5b593b1aa9fabe17a5d2573751ef5eb4cee9c6dc1889c7440c26ee9",
+      "source_bytes": 11713,
+      "retained_body_sha256": "8d400fcf3de1c312e05aea3d0dc20613c10ef957e8f4f4d96bfa89c24d3b3f4f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonMissingPlane",
+      "path": "Solutions/ComparisonMissingPlane.lean",
+      "source_sha256": "2b22197eda5aca89844fd00c3578de62153f606bc3d2c42d727e714f1fe70b38",
+      "source_bytes": 950,
+      "retained_body_sha256": "0082291ac8934b0560070073551191f725af9eaf054075cf62c6ac74a1cc7265",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.ResidualSplit",
+      "path": "ComparisonProof/ResidualSplit.lean",
+      "source_sha256": "2eadc631e9e0d86099dcd552ea8d53f6680d49dbf6cc9e193eaaed22bd788be2",
+      "source_bytes": 2002,
+      "retained_body_sha256": "988f2938732da2a26da597204fb9518f1c213dc1f9941fbe7fd79c08b0dfafba",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 78
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 78
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.FiniteClock",
+      "path": "ComparisonProof/FiniteClock.lean",
+      "source_sha256": "3827dbacfc1f7f1ec188cfd2c5f547b3064e1662911e2b9fc7b86aa4c7bd8b7c",
+      "source_bytes": 4506,
+      "retained_body_sha256": "0f5758640c915f0c318461bbb7d21805f555ae910fd138af2ba9320fc421a064",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 75
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 33
+        },
+        {
+          "start": 34,
+          "stop": 75
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.FiniteProduct",
+      "path": "ComparisonProof/FiniteProduct.lean",
+      "source_sha256": "9f2b11ad742ad042addd9897615628d5158d36e1f6ddd096da7cca26658ce532",
+      "source_bytes": 3313,
+      "retained_body_sha256": "c58ebc1b6029c1e16bfd673331971e3fe11978dfe68dbddd2ddd7a69869d225c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonCantorProduct",
+      "path": "Solutions/ComparisonCantorProduct.lean",
+      "source_sha256": "b5c74ac3d9f536a476d70b02c85b1a826cb4ff8aa789898ec143060b96582be0",
+      "source_bytes": 2668,
+      "retained_body_sha256": "f1a9bce5d30e68a05b2f6ccea0707f569b8217d0cab9c323825ac75516a1fa73",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 114
+        },
+        {
+          "start": 115,
+          "stop": 149
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 36
+        },
+        {
+          "start": 37,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 114
+        },
+        {
+          "start": 115,
+          "stop": 149
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonBinaryProduct",
+      "path": "Solutions/ComparisonBinaryProduct.lean",
+      "source_sha256": "06e74c573673cc282492ae705a54591be712a68f456a9817493f126ce62e466a",
+      "source_bytes": 3621,
+      "retained_body_sha256": "2e4aa6ff1d846498e56435687ae86ed5ad6e93e7fc7049949c80d84570df949e",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 116
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 116
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.SlidesFinite",
+      "path": "ComparisonProof/SlidesFinite.lean",
+      "source_sha256": "4fd15754f53c101c0e15bdcd10ac6ec579e388b4a3ee223c585b4e9dfd927560",
+      "source_bytes": 5241,
+      "retained_body_sha256": "cfcd3ae7ccc9885ef2b521ac78645dfe65af3757213ea9061b9dedb7b16975c8",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 104
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 104
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonFiniteAlphabet",
+      "path": "Solutions/ComparisonFiniteAlphabet.lean",
+      "source_sha256": "a9ee445b8185e9ca579379ec3304fc93085d2460e88251fa4d189cd450a64bf9",
+      "source_bytes": 601,
+      "retained_body_sha256": "bcf2861ee4b33fdccf05a00f0bad8f410c0c6268133fec9552d8c8c57e428b9b",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.ComparisonEndpoints",
+      "path": "ComparisonProof/ComparisonEndpoints.lean",
+      "source_sha256": "c17ea5d07c843906d47b80f528786a209009ebe054f3fa2d6551e47615aa6bdb",
+      "source_bytes": 3295,
+      "retained_body_sha256": "c609044491cdc6d8c60666183a329b70f5d08d49892ba3a6ba08937bb601b778",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 117
+        },
+        {
+          "start": 118,
+          "stop": 153
+        },
+        {
+          "start": 154,
+          "stop": 194
+        },
+        {
+          "start": 195,
+          "stop": 238
+        },
+        {
+          "start": 239,
+          "stop": 279
+        },
+        {
+          "start": 280,
+          "stop": 321
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 75
+        },
+        {
+          "start": 76,
+          "stop": 117
+        },
+        {
+          "start": 118,
+          "stop": 153
+        },
+        {
+          "start": 154,
+          "stop": 194
+        },
+        {
+          "start": 195,
+          "stop": 238
+        },
+        {
+          "start": 239,
+          "stop": 279
+        },
+        {
+          "start": 280,
+          "stop": 321
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPeriodDepth",
+      "path": "ComparisonProof/BenchPeriodDepth.lean",
+      "source_sha256": "180404e5fa228b684be54c7cdf0212be61de6618cc272615ad011d98dc37ad49",
+      "source_bytes": 5375,
+      "retained_body_sha256": "86f50655358b48c001ba99deb965d17769af90d2565fbf2b7250643ba5d55944",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 64
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 64
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchRayColors",
+      "path": "ComparisonProof/BenchRayColors.lean",
+      "source_sha256": "b8948159db306b58056f4d02aec3fa7f851f20db14b4bc6830d19bf51764890c",
+      "source_bytes": 7607,
+      "retained_body_sha256": "4ec5e2a054fe7b0eca7380980ac1b4735096fc64de0f32d04e865d95cdcbaa91",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchAxisColors",
+      "path": "ComparisonProof/BenchAxisColors.lean",
+      "source_sha256": "b0b53cb1cd4c43c45bc8ae19bff318bd63f0c70262760978f11ac03cd5057e7a",
+      "source_bytes": 6602,
+      "retained_body_sha256": "0307c95a8f2971ea687d527ab85083a32b794878859bc341d80fe24f89a5793d",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 69
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        },
+        {
+          "start": 38,
+          "stop": 69
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchRowWalkIntersection",
+      "path": "ComparisonProof/BenchRowWalkIntersection.lean",
+      "source_sha256": "250ff4e2890f4f7425a6f0055c6b7d1a558d7daf5c1a6e442feb64a5ba09585a",
+      "source_bytes": 2277,
+      "retained_body_sha256": "e5e1bcc7f990789084ac4f3710cc2e6aefb3797cedce3a37e9af32e1459e15d8",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 27
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchRowEnds",
+      "path": "ComparisonProof/BenchRowEnds.lean",
+      "source_sha256": "047e21bac4d430bbdded36ce47087a5c369448b1ffef10c27d447f10e7c161c9",
+      "source_bytes": 3893,
+      "retained_body_sha256": "81a2423f59fd8f611b396b84016e9b73047fea2c72d2afcd46e157e0d64f615e",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 88
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 88
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchRowWalk",
+      "path": "ComparisonProof/BenchRowWalk.lean",
+      "source_sha256": "0b3777576f1d992e5274d0047ee160e545ecd5af98dad281d12dbdff9c307180",
+      "source_bytes": 7887,
+      "retained_body_sha256": "6dec9763f5daa11d06afb4c1faf75be211d2731af4842eb40d92de26a5076518",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchRowWalkAligned",
+      "path": "ComparisonProof/BenchRowWalkAligned.lean",
+      "source_sha256": "7ae683755445c648f007ab67cf30f3a8f3b3a4cdc198ef3a5bf941457614f1af",
+      "source_bytes": 4513,
+      "retained_body_sha256": "9f33789ad225a3e7d7759dfe781cdd4b02d417a393518f54d761f43e6f59b5fd",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchOneMapLag",
+      "path": "ComparisonProof/BenchOneMapLag.lean",
+      "source_sha256": "8d6e097c0a6837208a1d10bd6729bba10fd8c9c60846762420f99fe0544256c3",
+      "source_bytes": 13516,
+      "retained_body_sha256": "96a1950c2d9c040a6eb49daa8dcc271a804ef7df908f8a957e3aa07717602da3",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchCofinalFinite",
+      "path": "ComparisonProof/BenchCofinalFinite.lean",
+      "source_sha256": "8f2a5b69d7347f11564f3f55627f1107e1235c57d3b830ea123d83fe88e987de",
+      "source_bytes": 9611,
+      "retained_body_sha256": "01ae11bb6d163d8702118e0f7de010d48d8078d66d36673713533bb402b7d5f6",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchSynchronizedCrops",
+      "path": "ComparisonProof/BenchSynchronizedCrops.lean",
+      "source_sha256": "14e0299d8cd7e8f937ecc4629dc7abbd1e93e1a5518b59f6536ebafac834d99b",
+      "source_bytes": 9989,
+      "retained_body_sha256": "c8e2def8b8eee7f2bc2e8a6020b500b544fb97045f6817f43ceb8a955c5587ef",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 105
+        },
+        {
+          "start": 106,
+          "stop": 165
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 105
+        },
+        {
+          "start": 106,
+          "stop": 165
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchRowWalkAction",
+      "path": "ComparisonProof/BenchRowWalkAction.lean",
+      "source_sha256": "94391e45c87981c4ecc5c611d26e7a28da2b814614b92b582935b02fb5fd2f16",
+      "source_bytes": 3277,
+      "retained_body_sha256": "fea85bdb6f2ca0c6f2f89217805c0ef43772631333aa5ceeb69adb71b3512b6f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 126
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 126
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchScaledCrops",
+      "path": "ComparisonProof/BenchScaledCrops.lean",
+      "source_sha256": "c7f909d3c71a176a6cd83e6b8ba64273cff42211e5b5149bde5ade5c181e52fb",
+      "source_bytes": 2448,
+      "retained_body_sha256": "ad8b8d263afcd38a629eea8a92c1b691f21d610d3322d22e6a46febdff480be2",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 76
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 76
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarBlocks",
+      "path": "ComparisonProof/BenchPlanarBlocks.lean",
+      "source_sha256": "ef0226dc15b56cbe201c44fddedc4383f9eb5e22aa63917e6faaa99ff288f814",
+      "source_bytes": 9226,
+      "retained_body_sha256": "503e30b56fa405f60481c834d10d50aac060719ed16926b9b91270a80bee0d6f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 79
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 79
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchScaledSection",
+      "path": "ComparisonProof/BenchScaledSection.lean",
+      "source_sha256": "15f35af5e79774422174f4b532ed2025713932ad05794aec4ab3853d901abbf5",
+      "source_bytes": 6082,
+      "retained_body_sha256": "475028ba079b4d338eedc2c18de08bc6ff53462bb922b88639fa4f2bc1cadf66",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchSchneiderDirection",
+      "path": "ComparisonProof/BenchSchneiderDirection.lean",
+      "source_sha256": "51ff38bfc657857155de03d5cfdd997b265fda53a3fed82145ccf12d1ba3af17",
+      "source_bytes": 6337,
+      "retained_body_sha256": "1416db935d9a4450c44222dd7ec9ef706b4bcdb5832204524140de04bb6577dd",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 123
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 123
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPeriodSaturation",
+      "path": "ComparisonProof/BenchPeriodSaturation.lean",
+      "source_sha256": "886e9731013e43adf4708ffccc50191193712a7ffb7844706c77f36004e742ea",
+      "source_bytes": 3103,
+      "retained_body_sha256": "c7bce0713660c0813cb3c47bc0ffd95d364a8cb5349c7640f8f11cf2e714316e",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 73
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchObservationStrata",
+      "path": "ComparisonProof/BenchObservationStrata.lean",
+      "source_sha256": "f1752364efe3123723c0e72af808fd3ce80ce3292b2d9ce64597ea5e2257e04d",
+      "source_bytes": 9113,
+      "retained_body_sha256": "d42b1e642aea5b4d8419ecd7028795f6244bc7131329e6e41ed6c049d2944dc7",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchInvariantCover",
+      "path": "ComparisonProof/BenchInvariantCover.lean",
+      "source_sha256": "b35e7d63735c2fceee6d3b713c21d326079e5ed31d88d9e1b780ae71a77ea327",
+      "source_bytes": 4576,
+      "retained_body_sha256": "328f817c8a775cfdc017a0da1bf2c00992d1036c8d32f10ad3a1493379fad906",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 85
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 85
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchSchneiderAssembly",
+      "path": "ComparisonProof/BenchSchneiderAssembly.lean",
+      "source_sha256": "f11591881ca867b5f8422ada5f092bb4a38f84fcdf4504ba1a4a5bb72b6364d7",
+      "source_bytes": 4424,
+      "retained_body_sha256": "3f722bb82ca14247f9d0736ebaa3ff818cd9852d65a7c6fb734d9937d473c95d",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        },
+        {
+          "start": 47,
+          "stop": 89
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        },
+        {
+          "start": 47,
+          "stop": 89
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchScaledAlignment",
+      "path": "ComparisonProof/BenchScaledAlignment.lean",
+      "source_sha256": "1978f3739b7c75234fd974029c9c2ecaeb7ab44b5359b172e09336c071886c0b",
+      "source_bytes": 5613,
+      "retained_body_sha256": "038ce1aada6b73dc4013a07bfe2996031a745cd1a5b4badbfd583d375064d90d",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 87
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 87
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchSchneiderCropDirection",
+      "path": "ComparisonProof/BenchSchneiderCropDirection.lean",
+      "source_sha256": "580b4c67be47b3418d21d6090ba30a9070541b7f456e07532bece2ec2162a350",
+      "source_bytes": 5156,
+      "retained_body_sha256": "d91af5854c5a74526f584e845da33dd41dab419710601253f773e003314a7465",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 89
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 89
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchHorizontalWalk",
+      "path": "ComparisonProof/BenchHorizontalWalk.lean",
+      "source_sha256": "c2a36406a20f7b80522365e47d22eb5a1bac06cdda6b67440ed281ebfabdd932",
+      "source_bytes": 8569,
+      "retained_body_sha256": "0d63bb7ec6f2ecbd5762dec2d0250d5949326573fa41ae959eb7da7cf01f94ee",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 131
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        },
+        {
+          "start": 39,
+          "stop": 80
+        },
+        {
+          "start": 81,
+          "stop": 131
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchAxisPermutation",
+      "path": "ComparisonProof/BenchAxisPermutation.lean",
+      "source_sha256": "ae7a372a7daaf9792223847daea2ac04241800afa37d6c9a07f50f16cb3ba2fa",
+      "source_bytes": 5681,
+      "retained_body_sha256": "8003af8040fb08eea394136f31d8175e4b31b6ba891a0667c3c10d2406c2f63a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 50
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 50
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchDiagonalRows",
+      "path": "ComparisonProof/BenchDiagonalRows.lean",
+      "source_sha256": "4e839611eff9aec03c21dfcb86ecf988b40a629b8b4fd8156bf22d7fd1794acd",
+      "source_bytes": 7089,
+      "retained_body_sha256": "630010385f3c0bc260e5f5762bae5dc2266d2e6e007e9a2784f3a70d5311e422",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 105
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 73
+        },
+        {
+          "start": 74,
+          "stop": 105
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchDiagonalDomain",
+      "path": "ComparisonProof/BenchDiagonalDomain.lean",
+      "source_sha256": "0f157adf831b7d94ad86ff01d3f8ffc744e3425bf873a31d989774cb0f4706bc",
+      "source_bytes": 3533,
+      "retained_body_sha256": "98566a661806d87969083e390219f16a4b41319d45f0f49e41daaaacd424165b",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 123
+        },
+        {
+          "start": 124,
+          "stop": 159
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 76
+        },
+        {
+          "start": 77,
+          "stop": 123
+        },
+        {
+          "start": 124,
+          "stop": 159
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchDiagonalDirection",
+      "path": "ComparisonProof/BenchDiagonalDirection.lean",
+      "source_sha256": "eb0d3941708043cfc89c9cd6f8b365ab1263bc608a7dbd870a85a9dfcc2a8213",
+      "source_bytes": 3400,
+      "retained_body_sha256": "576edb88dc9a29d5a1cca50680dbc04b48076c6cbf71956e8ea5a0877a2ffd07",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 93
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 93
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchDiagonalEndpoint",
+      "path": "ComparisonProof/BenchDiagonalEndpoint.lean",
+      "source_sha256": "1947e775800ef95f0a58799049afd17151d8f77186d50c186293a576798ea488",
+      "source_bytes": 2904,
+      "retained_body_sha256": "2c0e6eec5f2f9167b61d7b23d0da75340ff1a457abb724c85844673463ae3bb2",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 87
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        },
+        {
+          "start": 46,
+          "stop": 87
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedWide",
+      "path": "ComparisonProof/BenchMixedWide.lean",
+      "source_sha256": "3a7b7cd4b2a0875f3d094362f8c6500c5457b767b34d3a393ddca259d37e8a2e",
+      "source_bytes": 8734,
+      "retained_body_sha256": "5447b5d7ecfcc1246f89d7318343fecd7731a1dfdae38ec0460ac782b4701308",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 77
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 77
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedRadius",
+      "path": "ComparisonProof/BenchMixedRadius.lean",
+      "source_sha256": "a36df672861f46a6797ea03bcebea17d5a4afddedc5c2090d7cc96133484243f",
+      "source_bytes": 7646,
+      "retained_body_sha256": "3f06f867d65912054da66f149cc61507dddcb4ce63c1b1a39cd7705382135383",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedScheduler",
+      "path": "ComparisonProof/BenchMixedScheduler.lean",
+      "source_sha256": "6831fa614fbeddae4eb87c4de13b6b51a6d210cc6a214fa93bdbfa5c3f0f1803",
+      "source_bytes": 9218,
+      "retained_body_sha256": "b96b7ecd27f0c14b37aac55a41f4af22ae533fb61be8c1c98fb12374b2eb8392",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedBadColors",
+      "path": "ComparisonProof/BenchMixedBadColors.lean",
+      "source_sha256": "18bb4736e7a982e34c2b4ee79855ef906042d6c90cbd2a060f7e60835abe8028",
+      "source_bytes": 12094,
+      "retained_body_sha256": "307ed1e768afe7d9b4827a27551edf5f16d53ce06a84ce387c2ca568a5d17cc7",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedWords",
+      "path": "ComparisonProof/BenchMixedWords.lean",
+      "source_sha256": "a6a580cdf886b221a4137981a9631ced9d3e9b1e8a139ae3181b7bd350a9c5a3",
+      "source_bytes": 7460,
+      "retained_body_sha256": "35f6bae4d2c339367b8b9d001581224f19c4ee5b16b49db71041165163a1efdf",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedOrdinary",
+      "path": "ComparisonProof/BenchMixedOrdinary.lean",
+      "source_sha256": "840673513a188718a10f8dfe1385e46ecc4f56b6ee963e67e8a45401b7775adc",
+      "source_bytes": 7194,
+      "retained_body_sha256": "3dbeec81b9ac8058b934821ce9a83c4fd631c42dc397264b45fbd1cc14909cbb",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 38
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedRecords",
+      "path": "ComparisonProof/BenchMixedRecords.lean",
+      "source_sha256": "164e51b4018f5163f562f3d152e8ee9a27069496e9ff6475a7e677524c6afdf3",
+      "source_bytes": 5712,
+      "retained_body_sha256": "ca9ff22c73eb358f5d571cf3d5e3c89ef37a0f6eaa52e331683625db66e53bdd",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 37
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedEnumeration",
+      "path": "ComparisonProof/BenchMixedEnumeration.lean",
+      "source_sha256": "0e3715dbe006327ba59bc62e02bdeddea3b024a395c7d820aab6014c01196cea",
+      "source_bytes": 10833,
+      "retained_body_sha256": "0ec39d8d94d45cb3f2832d6de83707eee4e030e51e5d68a9c0d66c3a9e51cfcf",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedCrops",
+      "path": "ComparisonProof/BenchMixedCrops.lean",
+      "source_sha256": "eff39a7aac28cfc4de307d81868892a1bf29390f59bd1a3751d18ab5895fe584",
+      "source_bytes": 7400,
+      "retained_body_sha256": "2ce95cbcde5120775e401a9e2b829510f77748951e45a520dc71754629d4ec4f",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        },
+        {
+          "start": 45,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 133
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        },
+        {
+          "start": 45,
+          "stop": 82
+        },
+        {
+          "start": 83,
+          "stop": 133
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchMixedEndpoint",
+      "path": "ComparisonProof/BenchMixedEndpoint.lean",
+      "source_sha256": "5049492db3c355da19250fee0c10453ff19dad1c8684896530c76be6b0bc6716",
+      "source_bytes": 7071,
+      "retained_body_sha256": "0f306b12909731554537e46d7cc80c85743f7f62aafe8f54d9ad9bc70f4910c4",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 80
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 80
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchGreedyMarkers",
+      "path": "ComparisonProof/BenchGreedyMarkers.lean",
+      "source_sha256": "7580ec29751846172896f7e7285ede26d0c18ecdf0236bce856c72068a2e7ceb",
+      "source_bytes": 5123,
+      "retained_body_sha256": "fbfb7f67030ff5af77fc778ead6371c9663c25f734e851dfc7735b1bcc7b87dd",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarMarkers",
+      "path": "ComparisonProof/BenchPlanarMarkers.lean",
+      "source_sha256": "32a072e984dd0e2309edf812faf91d485febe8b071c4a2dfdb68ed45a1024827",
+      "source_bytes": 11055,
+      "retained_body_sha256": "f6c47d7783c26ae3a271c9cabb34ecdf2dcd1e4bb1c0f10253e491771ea2d683",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 77
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        },
+        {
+          "start": 42,
+          "stop": 77
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarTrajectory",
+      "path": "ComparisonProof/BenchPlanarTrajectory.lean",
+      "source_sha256": "da30c4927a7a7bc9fe13404fdba355bb043c0f5a27a19fa0864f4a49f20ab2e7",
+      "source_bytes": 4961,
+      "retained_body_sha256": "723c34c387a42cfabf30e41f0a92d3a3bcc25c5f2acd1d3df119278b99cab0f8",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarChartTransfer",
+      "path": "ComparisonProof/BenchPlanarChartTransfer.lean",
+      "source_sha256": "3248e2c1f4cd780e094baa907752b6996c5b5f59487ce17e431de1b20a5a26fd",
+      "source_bytes": 5718,
+      "retained_body_sha256": "e13d9b3a4011dd300f7b5085426d2b2fcfdcb831209b0e79d6c6ffd0f833ce0b",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 44
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarMarkerPacking",
+      "path": "ComparisonProof/BenchPlanarMarkerPacking.lean",
+      "source_sha256": "e65ad117ab7baa52b8a1178e14e57ddcd33d5fe5adae7cd5dacb7b0399d3f3a6",
+      "source_bytes": 2386,
+      "retained_body_sha256": "5d9241d46e93f60ab4d6943caada55b7ba1d18682812fd679c463c7c93177fd6",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 41
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchAlignedSchedule",
+      "path": "ComparisonProof/BenchAlignedSchedule.lean",
+      "source_sha256": "ea4f2c6c99e75093ccee952568fe79857b6a3856c5c702ac071afa21b77a13a2",
+      "source_bytes": 6201,
+      "retained_body_sha256": "951f6033a1b766522da3771706fc5b0750390f841cf7d0416ce622749ac7bdf2",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 80
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 80
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarMarkerFusion",
+      "path": "ComparisonProof/BenchPlanarMarkerFusion.lean",
+      "source_sha256": "9c21d2eff238c08d288256f9b97fa831280ffb29fc35b55f6717c7b9e72b2b12",
+      "source_bytes": 10468,
+      "retained_body_sha256": "2a03a75b968f5bb0605e7957243a62f0abacc158e6326df78ed82e5a6a75bee4",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 95
+        },
+        {
+          "start": 96,
+          "stop": 139
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 47
+        },
+        {
+          "start": 48,
+          "stop": 95
+        },
+        {
+          "start": 96,
+          "stop": 139
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchSchneiderCropAssembly",
+      "path": "ComparisonProof/BenchSchneiderCropAssembly.lean",
+      "source_sha256": "4ab7898c70292c62db6e87772a0878286ba011ae9491a95ed475b5549a52a674",
+      "source_bytes": 8888,
+      "retained_body_sha256": "0c709b00b207816c8fd40e8f5aede9b941654e620d3c40e2424455019311bf9c",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 50
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 50
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarMarkerSync",
+      "path": "ComparisonProof/BenchPlanarMarkerSync.lean",
+      "source_sha256": "197cde8add0a8701bda16a93de0d144b96e73db33f609cf9b27e5cbf86576db3",
+      "source_bytes": 8316,
+      "retained_body_sha256": "6ecf956d63a6534f5fb491b015774863e120499ea4fa4e4141b978706cd3ffb2",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        },
+        {
+          "start": 47,
+          "stop": 96
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        },
+        {
+          "start": 47,
+          "stop": 96
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchFiniteCycles",
+      "path": "ComparisonProof/BenchFiniteCycles.lean",
+      "source_sha256": "485b0e87fd7123a0e13865cfb368218cc4734aa94c391178898e7741f0eec461",
+      "source_bytes": 3822,
+      "retained_body_sha256": "d3f16703af8e94ea34293d1ffd776f56283243ea1e32501660d7fd9e5775e438",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 76
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 35
+        },
+        {
+          "start": 36,
+          "stop": 76
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPhaseColors",
+      "path": "ComparisonProof/BenchPhaseColors.lean",
+      "source_sha256": "4bb344330db339a3a6a0ecc00fb969c0cff3c0fd6a88acfdb571dadbc89676d8",
+      "source_bytes": 8689,
+      "retained_body_sha256": "3a34f1085f75d1f83a514b95e7dd7331a4bce924ea66cbc60d2f1371b784bdab",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 80
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 40
+        },
+        {
+          "start": 41,
+          "stop": 80
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchObservationColors",
+      "path": "ComparisonProof/BenchObservationColors.lean",
+      "source_sha256": "072145e5ce873e358d285e93df46369384b0f28e9b129fd92867f9bb9d84bd7c",
+      "source_bytes": 6693,
+      "retained_body_sha256": "9356b3a74ff50b1dbe22f2d1f3f5b992e954070a89ac5265c060ab2b1f180197",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 134
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 39
+        },
+        {
+          "start": 40,
+          "stop": 84
+        },
+        {
+          "start": 85,
+          "stop": 134
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchSaturationProjection",
+      "path": "ComparisonProof/BenchSaturationProjection.lean",
+      "source_sha256": "e597dc9374d86b1d2ef56eb6b946d3a054a1907c1fea5f8ffaa81b2084a8f348",
+      "source_bytes": 3303,
+      "retained_body_sha256": "7e4448d92524362292079dd4fef4889a346b57ab5da3aeb9015826f78e24125a",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 45
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchRankOneLag",
+      "path": "ComparisonProof/BenchRankOneLag.lean",
+      "source_sha256": "813fffeac9900bd89239af159fa8e510da089445ed7ca8536b80b42b634a38a4",
+      "source_bytes": 11203,
+      "retained_body_sha256": "cf9f50d407b633b0b50f9ec0106e92d333d9012e8429fb602a3bdb8a07e02468",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 121
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 34
+        },
+        {
+          "start": 35,
+          "stop": 83
+        },
+        {
+          "start": 84,
+          "stop": 121
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchPlanarCriterion",
+      "path": "ComparisonProof/BenchPlanarCriterion.lean",
+      "source_sha256": "628a6cba1e48502b6e66cbc35eb8171ca5f2893eb637677df122c62f2e3e2954",
+      "source_bytes": 5670,
+      "retained_body_sha256": "06939577742ab3947556c71f14b05289b7443357647bb253dc286ca5158d8f3e",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        },
+        {
+          "start": 47,
+          "stop": 89
+        },
+        {
+          "start": 90,
+          "stop": 135
+        },
+        {
+          "start": 136,
+          "stop": 174
+        },
+        {
+          "start": 175,
+          "stop": 215
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 46
+        },
+        {
+          "start": 47,
+          "stop": 89
+        },
+        {
+          "start": 90,
+          "stop": 135
+        },
+        {
+          "start": 136,
+          "stop": 174
+        },
+        {
+          "start": 175,
+          "stop": 215
+        }
+      ]
+    },
+    {
+      "module": "ComparisonProof.BenchSchneiderConclusion",
+      "path": "ComparisonProof/BenchSchneiderConclusion.lean",
+      "source_sha256": "380166728209abd9dacc531aedfbb093a08b8429f7b21c9cb42435640c6592a7",
+      "source_bytes": 2547,
+      "retained_body_sha256": "03df39b4c7f83c0eeb8462a03ccb662e48e32be5194587ff770d16f99ac922c0",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        },
+        {
+          "start": 44,
+          "stop": 88
+        },
+        {
+          "start": 89,
+          "stop": 132
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 43
+        },
+        {
+          "start": 44,
+          "stop": 88
+        },
+        {
+          "start": 89,
+          "stop": 132
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonPlanarObservations",
+      "path": "Solutions/ComparisonPlanarObservations.lean",
+      "source_sha256": "9faf4b6f04c1f977c8d74c0e562300751561a285ed810146aeee3a223fcca471",
+      "source_bytes": 1729,
+      "retained_body_sha256": "9d2f2693407e54c7e7a52953d3ddf27d259a122f40790a1bbdd5395345e2bc96",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 86
+        },
+        {
+          "start": 87,
+          "stop": 131
+        },
+        {
+          "start": 132,
+          "stop": 173
+        },
+        {
+          "start": 174,
+          "stop": 221
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 86
+        },
+        {
+          "start": 87,
+          "stop": 131
+        },
+        {
+          "start": 132,
+          "stop": 173
+        },
+        {
+          "start": 174,
+          "stop": 221
+        }
+      ]
+    },
+    {
+      "module": "Solutions.ComparisonFinalBenchmarks",
+      "path": "Solutions/ComparisonFinalBenchmarks.lean",
+      "source_sha256": "5caef3e48db9d2bf2fcefa39c7a9ad54afd1ed890ad95288d54084ef5b850ad1",
+      "source_bytes": 1632,
+      "retained_body_sha256": "b1ca786c17c2b8df3885136d50a12bce6a10adc01a3a93eb0bc3b2e0584d71fa",
+      "scope_depth": 1,
+      "import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 88
+        }
+      ],
+      "parser_import_spans": [
+        {
+          "start": 0,
+          "stop": 42
+        },
+        {
+          "start": 43,
+          "stop": 88
+        }
+      ]
+    }
+  ],
+  "imports": [
+    "Definitions.Def_Hypersmooth20261125",
+    "Definitions.Def_QuadrantBenchmarks20261127",
+    "Definitions.Def_QuadrantComparisons20261127",
+    "Definitions.Def_QuadrantResidual20261127",
+    "Definitions.Def_QuadrantShifts20261125",
+    "Definitions.Def_QuadrantSlides20261127",
+    "Mathlib.Algebra.BigOperators.Fin",
+    "Mathlib.Algebra.BigOperators.Group.List.Basic",
+    "Mathlib.Algebra.BigOperators.Pi",
+    "Mathlib.Algebra.Module.PID",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Floor.Semiring",
+    "Mathlib.Analysis.Normed.Module.FiniteDimension",
+    "Mathlib.Data.Countable.Basic",
+    "Mathlib.Data.DFinsupp.WellFounded",
+    "Mathlib.Data.Fin.Tuple.Basic",
+    "Mathlib.Data.Finset.Image",
+    "Mathlib.Data.Finset.Max",
+    "Mathlib.Data.Finset.Powerset",
+    "Mathlib.Data.Finset.Sort",
+    "Mathlib.Data.Finsupp.Encodable",
+    "Mathlib.Data.Fintype.EquivFin",
+    "Mathlib.Data.Fintype.Perm",
+    "Mathlib.Data.Fintype.Pi",
+    "Mathlib.Data.Fintype.Pigeonhole",
+    "Mathlib.Data.Int.Basic",
+    "Mathlib.Data.Int.LeastGreatest",
+    "Mathlib.Data.Nat.Find",
+    "Mathlib.Data.Nat.ModEq",
+    "Mathlib.Data.Nat.Nth",
+    "Mathlib.Data.Nat.Pairing",
+    "Mathlib.Data.Set.Card",
+    "Mathlib.Data.Set.Finite.Lattice",
+    "Mathlib.Data.Set.Finite.Lemmas",
+    "Mathlib.Dynamics.PeriodicPts.Defs",
+    "Mathlib.GroupTheory.FiniteAbelian.Basic",
+    "Mathlib.GroupTheory.OrderOfElement",
+    "Mathlib.GroupTheory.QuotientGroup.Defs",
+    "Mathlib.LinearAlgebra.Dimension.Constructions",
+    "Mathlib.LinearAlgebra.Dimension.Free",
+    "Mathlib.LinearAlgebra.Dimension.Localization",
+    "Mathlib.LinearAlgebra.Dimension.RankNullity",
+    "Mathlib.LinearAlgebra.Dimension.StrongRankCondition",
+    "Mathlib.LinearAlgebra.Dual.Lemmas",
+    "Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "Mathlib.LinearAlgebra.Finsupp.LinearCombination",
+    "Mathlib.LinearAlgebra.Isomorphisms",
+    "Mathlib.Logic.Encodable.Basic",
+    "Mathlib.Logic.Encodable.Pi",
+    "Mathlib.MeasureTheory.Constructions.BorelSpace.Order",
+    "Mathlib.MeasureTheory.Constructions.Polish.EmbeddingReal",
+    "Mathlib.MeasureTheory.Group.Arithmetic",
+    "Mathlib.MeasureTheory.MeasurableSpace.Constructions",
+    "Mathlib.Order.Interval.Finset.Basic",
+    "Mathlib.Order.Interval.Finset.Nat",
+    "Mathlib.Order.WellFoundedSet",
+    "Mathlib.RingTheory.Noetherian.Basic",
+    "Mathlib.Tactic",
+    "Mathlib.Tactic.FinCases",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Topology.Algebra.Order.Archimedean",
+    "Mathlib.Topology.Baire.BaireMeasurable",
+    "Mathlib.Topology.Baire.CompleteMetrizable",
+    "Mathlib.Topology.Compactness.Compact",
+    "Mathlib.Topology.Continuous",
+    "Mathlib.Topology.Instances.Rat",
+    "Mathlib.Topology.Instances.Real.Lemmas",
+    "Mathlib.Topology.Maps.Proper.CompactlyGenerated",
+    "Mathlib.Topology.MetricSpace.PiNat",
+    "Mathlib.Topology.NhdsWithin",
+    "Mathlib.Topology.Order.Compact"
+  ],
+  "published_preamble": "import Definitions.Def_QuadrantBenchmarks20261127\nset_option autoImplicit false\nopen HypersmoothCounterexamples HypersmoothCounterexamples.Comparisons",
+  "published_formal_statement": "theorem HypersmoothCounterexamples.Comparisons.residualDecompositionAndBounds\n    (d : \u2115) (hd : 2 \u2264 d) :\n    BorelEquiv (ShiftRel (d + 1) Bool) (SumRel (ShiftRel d Cantor) (ResidualRel (d + 1))) \u2227\n    \u00ac BorelReducible (ShiftRel d \u2115) (ResidualRel (d + 1)) \u2227\n    BorelReducible (ProdRel (ShiftRel d Bool) E1) (ResidualRel (d + 1)) \u2227\n    BorelStrict (ResidualRel (d + 1)) (ShiftRel (d + 1) Bool) \u2227\n    BorelReducible (ProdRel (ShiftRel d Cantor) E1) (ShiftRel (d + 1) Bool) \u2227\n    BorelEquiv (ProdRel (ShiftRel 2 Cantor) E1) (ShiftRel 2 Cantor) := by sorry",
+  "only_source_edits": "Lean-parsed import spans replaced by spaces; complete bodies retained",
+  "local_compile_seconds": 60.56,
+  "typecheck_seconds": 10.42,
+  "exact_target_type": true,
+  "standard_axioms_only": true,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "compiled_sha256": "66e9e5480867d6173d8e9330e7d97aa6f25eb63f9235b1cdce2354fc5ecfab82"
+}
